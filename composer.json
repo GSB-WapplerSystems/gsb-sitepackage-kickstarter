@@ -16,5 +16,26 @@
             "role": "Developer"
         }
     ],
-    "require": {}
+    "require": {
+        "itzbund/a11y-backend": "^1.5",
+        "itzbund/gsb-core": "^1.20",
+        "itzbund/gsb-feusermanagement": "^1.0",
+        "itzbund/gsb-frontend": "^1.18",
+        "itzbund/gsb-metadata-cleaner": "^1.0",
+        "itzbund/gsb-widgets": "^1.2",
+        "itzbund/gsb-distribution": "^1.10"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "allow-plugins": {
+            "typo3/cms-composer-installers": true,
+            "typo3/class-alias-loader": true
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "gsb_sitepackage",
+            "web-dir": ".build/public"
+        }
+    }
 }
