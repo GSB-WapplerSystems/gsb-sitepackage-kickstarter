@@ -1,0 +1,15 @@
+base: /
+languages:
+  -
+    title: English
+    enabled: true
+    locale: en_us
+    hreflang: ''
+    base: /
+    websiteTitle: ''
+    navigationTitle: ''
+    flag: global
+    languageId: 0
+rootPageId: 1
+sitePackage: gsb_sitepackage
+websiteTitle: ''
