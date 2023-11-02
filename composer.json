@@ -1,0 +1,20 @@
+{
+    "name": "itzbund/gsb-sitepackage",
+    "description": "GSB11 site package - All you need to define your GSB11-based web project.",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Itzbund\\GsbSitepackage\\": "Classes"
+        }
+    },
+    "authors": [
+        {
+            "name": "Thomas Bußmeyer",
+            "email": "thomas.bussmeyer@digitaspixelpark.com",
+            "homepage": "https://www.digitaspixelpark.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {}
+}
