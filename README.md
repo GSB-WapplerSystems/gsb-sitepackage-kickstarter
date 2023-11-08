@@ -1,3 +1,30 @@
+<a name="readme-top"></a>
+
+
+
+<!-- PROJECT SHIELDS -->
+
+<!-- PROJECT LOGO -->
+<br />
+<div align="center">
+  <a href="https://git.gsb-itzbund.de/gsb11extensions/gsb_core">
+    <img src="https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png?__blob=normal&v=1" alt="Logo" width="300">
+  </a>
+
+<h3 align="center">Government Side Builder (GSB)</h3>
+
+  <p align="center">
+    Die Content Management Lösung für die deutsche Bundesverwaltung - von der Verwaltung für die Verwaltung
+    <br />
+    <br />
+    <a href="https://demo.gsb-itzbund.de/">Demo ansehen</a>
+    ·
+    <a href="https://jira.powerofone.de/jira/secure/CreateIssue!default.jspa?pid=21636&issuetype=1">Fehler melden</a>
+    ·
+    <a href="https://jira.powerofone.de/jira/secure/CreateIssue.jspa?pid=21636&issuetype=10">Feature anfragen</a>
+  </p>
+</div>
+
 ## Voraussetzungen
 Um den Prozess komplett durchlaufen zu können, brauchst du ein paar Dinge
 - ddev installiert
@@ -58,7 +85,7 @@ The following steps set up a TYPO3 website using this package as a composer root
    ```sh
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build install && \
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build run build && \
-   ddev exec rm -R .build/public/_assets && \ 
+   ddev exec rm -R .build/public/_assets && \
    ddev composer install
    ```
 
@@ -67,8 +94,8 @@ The following steps set up a TYPO3 website using this package as a composer root
    ddev launch
    ```
 
-1. **Log into backend**  
+1. **Log into backend**
    Was ist das BE Passwort?
 
-1. **Git Remote Repository anbinden**  
+1. **Git Remote Repository anbinden**
    mit deinem neuen lokalen Repository verbinden
