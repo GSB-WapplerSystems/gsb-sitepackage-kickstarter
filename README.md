@@ -25,38 +25,40 @@
   </p>
 </div>
 
+Der GSB Sitepackage Kickstarter hilft dir bei den ersten Schritten mit dem GSB 11. Nach Abschluss der beschrieben Schritte hast du eine lauffähige lokale Entwicklungsummgebung des GSB 11 mit Beispielinhalten und du bist in der Lage Implementierungen in dein zentrales Mandanten-Gitlab Repository zu committen.
+
 ## Voraussetzungen
-Um den Prozess komplett durchlaufen zu können, brauchst du ein paar Dinge
-- ddev installiert
+Um den Prozess komplett durchlaufen zu können, brauchst du ein paar Dinge vorab:
+- [ddev][ddev-url] auf deinem Computer
 - Zugangsdaten (Nutzername, Passwort) zum GSB Gitlab
 - Deploytoken (Nutzername, Passwort) zum GSB Gitlab
 - Git Remote Adresse zu deinem Mandanten-Site-Package Repository
 
-## Installation
+## Lokale Installation
 
-The following steps set up a TYPO3 website using this package as a composer root package.
+Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Composer-Root-Paket ein.
 
-1. **Authenticate**
+1. **Authentifizierung mit dem GSB Gitlab**
    ```sh
    composer config -g gitlab-domains git.gsb-itzbund.de && \
    composer config -g repositories.6 composer https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/
    ```
-   Set username and passwod
+   Nutzername und Passwort setzen
    ```sh
    composer config -g gitlab-token.git.gsb-itzbund.de <user> <password>
    ```
 
-1. **Get source code**
+1. **GSB 11 Projekt erstellen**
    ```sh
    composer create-project itzbund/gsb-sitepackage:dev-main gsb11-mandant && cd gsb11-mandant
    ```
 
-1. **Start local environment**
+1. **Lokale Umgebung starten**
    ```sh
    ddev start
    ```
 
-1. **Setup TYPO3**
+1. **GSB 11 installieren**
    ```
    ddev exec cp .build/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
    ddev exec .build/bin/typo3 setup \
@@ -74,14 +76,14 @@ The following steps set up a TYPO3 website using this package as a composer root
    --project-name="GSB11"
    ```
 
-1. **Setup extensions and remove dummy content**
+1. **Extensions installieren**
    ```
    ddev exec .build/bin/typo3 extension:setup
    ddev composer remove itzbund/gsb-distribution
    ```
-   > NOTE: We remove the distribution since the page tree and assets have been loaded by setting up the extensions.
+   > HINWEIS: Wir entfernen die Distribution Extension, da die Beispielinhalte (Seitenbaum und Dateien) bereits durch die Einrichtung der Erweiterungen geladen wurden und nun nicht mehr benötigt wird.
 
-1. **Build and activate the Frontend**
+1. **Bauen und aktivieren des Frontend**
    ```sh
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build install && \
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build run build && \
@@ -89,13 +91,26 @@ The following steps set up a TYPO3 website using this package as a composer root
    ddev composer install
    ```
 
-1. **Launch project**
+1. **Project starten**
    ```sh
    ddev launch
    ```
 
-1. **Log into backend**
+1. **Im Redaktionsbackend einloggen**
    Was ist das BE Passwort?
 
 1. **Git Remote Repository anbinden**
-   mit deinem neuen lokalen Repository verbinden
+   ```sh
+   git remote set-url origin https://git.gsb-itzbund.de/gsb11/sitepackages/<Remote Adresse zu deinem Mandanten-Site-Package Repository>
+   ``````
+
+
+<!-- MARKDOWN LINKS & IMAGES -->
+<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+[ddev-url]: https://ddev.readthedocs.io/en/stable/
+[jira-backlog-url]: https://jira.powerofone.de/jira/secure/RapidBoard.jspa?rapidView=2924&projectKey=ITZBUNDPHP&view=planning&issueLimit=100
+[jira-bug-url]: https://jira.powerofone.de/jira/secure/CreateIssue!default.jspa?pid=21636&issuetype=1
+[jira-story-url]: https://jira.powerofone.de/jira/secure/CreateIssue.jspa?pid=21636&issuetype=10
+[kickstarter-url]: https://git.gsb-itzbund.de/gsb11/extensions/gsb_sitepackage
+[typo3-url]: https://get.typo3.org/
+[typo3-licenses-url]: https://typo3.org/project/licenses
