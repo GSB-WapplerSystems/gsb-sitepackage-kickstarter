@@ -25,7 +25,7 @@
   </p>
 </div>
 
-Der GSB Sitepackage Kickstarter hilft dir bei den ersten Schritten mit dem GSB 11. Nach Abschluss der beschrieben Schritte hast du eine lauffähige lokale Entwicklungsummgebung des GSB 11 mit Beispielinhalten und du bist in der Lage Implementierungen in dein zentrales Mandanten-Gitlab Repository zu committen.
+Der GSB Sitepackage Kickstarter hilft dir bei den ersten Schritten mit dem GSB 11. Nach Abschluss der beschriebenen Schritte hast du eine lauffähige lokale Entwicklungsummgebung des GSB 11 mit Beispielinhalten und du bist in der Lage Implementierungen in dein zentrales Mandanten-Gitlab Repository zu committen.
 
 ## Voraussetzungen
 Um den Prozess komplett durchlaufen zu können, brauchst du ein paar Dinge vorab:
