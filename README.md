@@ -99,9 +99,13 @@ Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Co
 1. **Im Redaktionsbackend einloggen**
    Was ist das BE Passwort?
 
-1. **Git Remote Repository anbinden**
+1. **Git initialisieren und Remote Repository anbinden**
    ```sh
-   git remote set-url origin https://git.gsb-itzbund.de/gsb11/sitepackages/<Remote Adresse zu deinem Mandanten-Site-Package Repository>
+   git init --initial-branch=main
+   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<Remote Adresse zu deinem Mandanten-Site-Package Repository>
+   git add .
+   git commit -m "Initial commit"
+   git push --set-upstream origin main
    ``````
 
 
