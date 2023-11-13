@@ -71,7 +71,7 @@ Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Co
    --username=db \
    --password=db \
    --admin-username=admin \
-   --admin-user-password=P§as$$word \
+   --admin-user-password=Pas§§wor1 \
    --admin-email='' \
    --project-name="GSB11"
    ```
