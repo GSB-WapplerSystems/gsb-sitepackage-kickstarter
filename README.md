@@ -108,18 +108,17 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    git push --set-upstream origin main
    ``````
 
-TODO
+1. **Configure your GSB 11 tenant** 🚀
 
+<!-- 
 1. **Login into the editor backend**
 TBD
 add Password
-
 1. **Remove extensions you don't need**
 TBD
- 
 1. **Configure your GSB**
 TBD
-
+-->
 
 ## Contribute
 As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB 11 happens mainly in the GSB 11 TYPO3 extensions.
