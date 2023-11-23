@@ -8,10 +8,10 @@
     <img src="https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png?__blob=normal&v=1" alt="Logo" width="300">
   </a>
 
-<h3 align="center">GSB Sitepackage Kickstarter</h3>
+<h3 align="center">GSB&nbsp;11 Sitepackage Kickstarter</h3>
 
   <p align="center">
-    Jumpstart your GSB 11 powered tenant development.
+    Jumpstart your GSB&nbsp;11 powered tenant development.
     <br>
     <br>
     <a href="https://demo.gsb-itzbund.de/">See the Demo</a>
@@ -25,23 +25,23 @@
 
 
 ## About
-The **GSB Sitepackage Kickstarter** will help you to get started with GSB 11 tenant development. After completing the steps below, you will have an local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
+The **GSB Sitepackage Kickstarter** will help you to get started with GSB&nbsp;11 tenant development. After completing the steps below, you will have an local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
 
 ## Prerequisites
 You need a few things upfront:
 
 - [ddev][ddev-url] installed on your computer
-- Login details (Username, Passwort) to GSB 11 GitLab
-- Deploytoken (Username, Passwort) to GSB 11 GitLab
+- Login details (Username, Passwort) to GSB&nbsp;11 GitLab
+- Deploytoken (Username, Passwort) to GSB&nbsp;11 GitLab
 - [SSH key setup][gitlab-ssh-url] to communicate with GitLab
 - Git remote address for your own tenant sitepackage git repository
 
 
 ## Installation
 
-Follow the steps to set up a GSB 11 website with this sitepackage as a composer root package.
+Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a composer root package.
 
-1. **Authenticate with GSB 11 GitLab**
+1. **Authenticate with GSB&nbsp;11 GitLab**
    ```sh
    composer config -g gitlab-domains git.gsb-itzbund.de && \
    composer config -g repositories.6 composer https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/
@@ -51,7 +51,7 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    composer config -g gitlab-token.git.gsb-itzbund.de <USER> <PASSWORD>
    ```
 
-1. **Create GSB 11 project**
+1. **Create GSB&nbsp;11 project**
    ```sh
    composer create-project itzbund/gsb-sitepackage:dev-main gsb11-mandant && cd gsb11-mandant
    ```
@@ -61,7 +61,7 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    ddev start
    ```
 
-1. **Install GSB 11**
+1. **Install GSB&nbsp;11**
    ```
    ddev exec cp .build/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
    ddev exec .build/bin/typo3 setup \
@@ -86,7 +86,7 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    ```
    > NOTICE: You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
 
-1. **Build and activate the GSB 11 Frontend**
+1. **Build and activate the GSB&nbsp;11 Frontend**
    ```sh
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build install && \
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build run build && \
@@ -108,7 +108,7 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    git push --set-upstream origin main
    ``````
 
-1. **Configure your GSB 11 tenant** 🚀
+1. **Configure your GSB&nbsp;11 tenant** 🚀
 
 <!-- 
 1. **Login into the editor backend**
@@ -121,7 +121,7 @@ TBD
 -->
 
 ## Contribute
-As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB 11 happens mainly in the GSB 11 TYPO3 extensions.
+As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB&nbsp;11 happens mainly in the GSB&nbsp;11 TYPO3 extensions.
 
 To get started, have a look at our [detailed contribution walkthrough](https://git.gsb-itzbund.de/gsb11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md).
 
