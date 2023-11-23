@@ -1,8 +1,5 @@
-<a name="readme-top"></a>
-
-
-
 <!-- PROJECT SHIELDS -->
+[![TYPO3 12](https://img.shields.io/badge/TYPO3-12-orange.svg)](https://get.typo3.org/version/12)
 
 <!-- PROJECT LOGO -->
 <br />
@@ -11,54 +8,60 @@
     <img src="https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png?__blob=normal&v=1" alt="Logo" width="300">
   </a>
 
-<h3 align="center">Government Side Builder (GSB)</h3>
+<h3 align="center">GSB Sitepackage Kickstarter</h3>
 
   <p align="center">
-    Die Content Management Lösung für die deutsche Bundesverwaltung - von der Verwaltung für die Verwaltung
-    <br />
-    <br />
-    <a href="https://demo.gsb-itzbund.de/">Demo ansehen</a>
+    Jumpstart your GSB 11 powered tenant development.
+    <br>
+    <br>
+    <a href="https://demo.gsb-itzbund.de/">See the Demo</a>
     ·
-    <a href="https://jira.powerofone.de/jira/secure/CreateIssue!default.jspa?pid=21636&issuetype=1">Fehler melden</a>
+    
     ·
-    <a href="https://jira.powerofone.de/jira/secure/CreateIssue.jspa?pid=21636&issuetype=10">Feature anfragen</a>
+    <br>
+    <small><small>(you'll need a username & password)</small></small>
   </p>
 </div>
 
-Der GSB Sitepackage Kickstarter hilft dir bei den ersten Schritten mit dem GSB 11. Nach Abschluss der beschriebenen Schritte hast du eine lauffähige lokale Entwicklungsummgebung des GSB 11 mit Beispielinhalten und du bist in der Lage Implementierungen in dein zentrales Mandanten-Gitlab Repository zu committen.
 
-## Voraussetzungen
-Um den Prozess komplett durchlaufen zu können, brauchst du ein paar Dinge vorab:
-- [ddev][ddev-url] auf deinem Computer
-- Zugangsdaten (Nutzername, Passwort) zum GSB Gitlab
-- Deploytoken (Nutzername, Passwort) zum GSB Gitlab
-- Git Remote Adresse zu deinem Mandanten-Site-Package Repository
+## About
+The **GSB Sitepackage Kickstarter** will help you to get started with GSB 11 tenant development. After completing the steps below, you will have an local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
 
-## Lokale Installation
+## Prerequisites
+You need a few things upfront:
 
-Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Composer-Root-Paket ein.
+- [ddev][ddev-url] installed on your computer
+- Login details (Username, Passwort) to GSB 11 GitLab
+- Deploytoken (Username, Passwort) to GSB 11 GitLab
+- [SSH key setup][gitlab-ssh-url] to communicate with GitLab
+- Git remote address for your own tenant sitepackage git repository
 
-1. **Authentifizierung mit dem GSB Gitlab**
+
+## Installation
+
+Follow the steps to set up a GSB 11 website with this sitepackage as a composer root package.
+
+1. **Authenticate with GSB 11 GitLab**
    ```sh
    composer config -g gitlab-domains git.gsb-itzbund.de && \
    composer config -g repositories.6 composer https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/
    ```
-   Nutzername und Passwort setzen
+   Set user and password
    ```sh
-   composer config -g gitlab-token.git.gsb-itzbund.de <user> <password>
+   composer config -g gitlab-token.git.gsb-itzbund.de <USER> <PASSWORD>
    ```
 
-1. **GSB 11 Projekt erstellen**
+1. **Create GSB 11 project**
    ```sh
    composer create-project itzbund/gsb-sitepackage:dev-main gsb11-mandant && cd gsb11-mandant
    ```
 
-1. **Lokale Umgebung starten**
+1. **Start local development environment**
    ```sh
    ddev start
    ```
 
-1. **GSB 11 installieren**
+1. **Install GSB 11**
    ```
    ddev exec cp .build/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
    ddev exec .build/bin/typo3 setup \
@@ -76,14 +79,14 @@ Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Co
    --project-name="GSB11"
    ```
 
-1. **Extensions installieren**
+1. **Install extensions**
    ```
    ddev exec .build/bin/typo3 extension:setup
    ddev composer remove itzbund/gsb-distribution
    ```
-   > HINWEIS: Wir entfernen die Distribution Extension, da die Beispielinhalte (Seitenbaum und Dateien) bereits durch die Einrichtung der Erweiterungen geladen wurden und nun nicht mehr benötigt wird.
+   > NOTICE: You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
 
-1. **Bauen und aktivieren des Frontend**
+1. **Build and activate the GSB 11 Frontend**
    ```sh
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build install && \
    ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build run build && \
@@ -91,30 +94,40 @@ Die folgenden Schritte richten eine GSB 11-Website mit diesem Sitepackage als Co
    ddev composer install
    ```
 
-1. **Project starten**
+1. **Launch project**
    ```sh
    ddev launch
    ```
 
-1. **Im Redaktionsbackend einloggen**
-   Was ist das BE Passwort?
-
 1. **Git initialisieren und Remote Repository anbinden**
    ```sh
    git init --initial-branch=main
-   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<Remote Adresse zu deinem Mandanten-Site-Package Repository>
+   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<REMOTE ADDRESS OF YOUR TENANT SITEPACKAGE REPOSITORY>
    git add .
    git commit -m "Initial commit"
    git push --set-upstream origin main
    ``````
 
+TODO
+
+1. **Login into the editor backend**
+TBD
+add Password
+
+1. **Remove extensions you don't need**
+TBD
+ 
+1. **Configure your GSB**
+TBD
+
+
+## Contribute
+As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB 11 happens mainly in the GSB 11 TYPO3 extensions.
+
+To get started, have a look at our [detailed contribution walkthrough](https://git.gsb-itzbund.de/gsb11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md).
+
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [ddev-url]: https://ddev.readthedocs.io/en/stable/
-[jira-backlog-url]: https://jira.powerofone.de/jira/secure/RapidBoard.jspa?rapidView=2924&projectKey=ITZBUNDPHP&view=planning&issueLimit=100
-[jira-bug-url]: https://jira.powerofone.de/jira/secure/CreateIssue!default.jspa?pid=21636&issuetype=1
-[jira-story-url]: https://jira.powerofone.de/jira/secure/CreateIssue.jspa?pid=21636&issuetype=10
-[kickstarter-url]: https://git.gsb-itzbund.de/gsb11/extensions/gsb_sitepackage
-[typo3-url]: https://get.typo3.org/
-[typo3-licenses-url]: https://typo3.org/project/licenses
+[gitlab-ssh-url]: https://docs.gitlab.com/ee/user/ssh.html
