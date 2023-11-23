@@ -99,10 +99,10 @@ Follow the steps to set up a GSB 11 website with this sitepackage as a composer 
    ddev launch
    ```
 
-1. **Git initialisieren und Remote Repository anbinden**
+1. **Initialize Git and add remote repository**
    ```sh
    git init --initial-branch=main
-   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<REMOTE ADDRESS OF YOUR TENANT SITEPACKAGE REPOSITORY>
+   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<NAME OF YOUR TENANT SITEPACKAGE REPOSITORY>
    git add .
    git commit -m "Initial commit"
    git push --set-upstream origin main
