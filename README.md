@@ -31,6 +31,7 @@ The **GSB Sitepackage Kickstarter** will help you to get started with GSB&nbsp;1
 You need a few things upfront:
 
 - [ddev][ddev-url] installed on your computer
+- [composer][composer-url] installed on your computer
 - Login details (Username, Passwort) to GSB&nbsp;11 GitLab
 - Deploytoken (Username, Passwort) to GSB&nbsp;11 GitLab
 - [SSH key setup][gitlab-ssh-url] to communicate with GitLab
@@ -128,5 +129,6 @@ To get started, have a look at our [detailed contribution walkthrough](https://g
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+[composer-url]: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
 [ddev-url]: https://ddev.readthedocs.io/en/stable/
 [gitlab-ssh-url]: https://docs.gitlab.com/ee/user/ssh.html
