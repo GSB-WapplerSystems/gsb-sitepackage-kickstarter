@@ -27,6 +27,9 @@
 ## About
 The **GSB Sitepackage Kickstarter** will help you to get started with GSB&nbsp;11 tenant development. After completing the steps below, you will have an local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
 
+## Tenant Factsheet
+Please have a first look into the [Tenant Factsheet](https://git.gsb-itzbund.de/gsb11/extensions/gsb_sitepackage/-/blob/main/FACTSHEET.md) upfront and use it as a reference for all questions regarding your tenant GSB 11 project.
+
 ## Prerequisites
 You need a few things upfront:
 
