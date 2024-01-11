@@ -1,3 +1,4 @@
+rootPageId: 1
 base: /
 languages:
   -
@@ -10,6 +11,4 @@ languages:
     navigationTitle: ''
     flag: global
     languageId: 0
-rootPageId: 1
 sitePackage: gsb_sitepackage
-websiteTitle: ''
