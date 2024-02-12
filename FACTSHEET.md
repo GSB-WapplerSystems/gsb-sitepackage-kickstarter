@@ -1,5 +1,5 @@
 # Tenant Factsheet
-The GSB 11 tenant factsheet is the first information point for the provision, configuration and customisation of the GSB 11. Further information can be found in the referenced documents.
+The GSB 11 tenant factsheet is the first information point for the provision, configuration and customisation of the GSB 11.
 
 ## Goals
 The aim of the client factsheet is to provide the client with an initial clear and concise source of information regarding the provision, configuration and customisation of GSB 11. The factsheet shows the configuration and customisation options and points out any restrictions with regard to provision, configuration and operation.
@@ -17,9 +17,9 @@ The potential target groups of the client factsheet can be the following stakeho
 - Each client versions their code on the GSB 11 Gitlab
 - TYPO3 core version is integrated as MAJOR.MINOR definition via gsb_core
 
-For the development of the GSB 11 distribution and the customised clients, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund under the management of Division II B 2. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for client development based on GitLab.
+For the development of the GSB 11 distribution and the customised clients, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for client development based on GitLab.
 
-The Azure development environment and GSB Hosting are closely linked. The following diagram shows the link or demarcation between ITZBund Hosting and the Azure development environment. It should be noted once again at this point that the development of the GSB 11 distribution and the client development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The client is included as a finished image in the Azure development environment.
+The Azure development environment and GSB Hosting are closely linked. It should be noted once again at this point that the development of the GSB 11 distribution and the client development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The client is included as a finished image in the Azure development environment.
 
 - Client development Customer: The actual client development takes place on the customer side or at the commissioned agency.
 - The customer can obtain a Kickstarter development environment (ddev) from the GitLab of the Azure development environment for this purpose.
@@ -50,7 +50,7 @@ What can be configured using TYPO3's simple graphical user interface (UI)?
 - Via the backend module "Site Management → Sites" which is visible in the UI
 
 ## Extension option 2 - Extension via a site package
-Extension option 2 includes all the options from option 1 and the following additional customisation options:
+Extension option 2 includes all the options from option 1.
 
 Extensions to GSB 11 are generally also possible for clients. But don't experiment and don't look for shortcuts that compromise the overall quality. Get in touch with us and we will define a joint solution that can perhaps also be shared with other users.
 
@@ -116,7 +116,7 @@ Adjustments can be made to the template and design system in the following place
 - (S)CSS in /Resources/Public/StyleSheets
   - Client-specific CSS definitions that supplement and/or overlay the GSB 11 stylesheet from the gsb_frontend extension.
   - Expected output path: /Resources/Public/StyleSheets
-  - Definition of the path via TypoScript in /Users/thobussm/Projects/itzbund/extensions/gsb_sitepackage/Configuration/TypoScript/setup.typoscript
+  - Definition of the path via TypoScript in /Configuration/TypoScript/setup.typoscript
   - The build process can be defined on a client-specific basis as long as the output path is adhered to.
 - JavaScript in /Resources/Public/JavaScripts
   - Overlay client-specific JavaScript definitions that supplement the GSB 11 stylesheet
@@ -181,8 +181,8 @@ Each site package is subjected to checks and tests after each commit:
 
 - Typoscript Linter
 - Conventional commits are checked.
-- Each commit on main triggers release on test system (see also release concept GSB 11 +++ DRAFT +++#BranchModel&Workflow)
-- Each release is merged to the branch "release" - this triggers the release process towards ITZBund (see also release concept GSB 11 +++ DRAFT +++#BranchModel&Workflow)
+- Each commit on main triggers release on test system
+- Each release is merged to the branch "release" - this triggers the release process towards ITZBund
 - The central sitepackage build pipeline expects an existing frontend build under the command npm run build.
 - Only listed Composer packages are allowed, especially TYPO3 packages.
 - Node packages are not regulated.
