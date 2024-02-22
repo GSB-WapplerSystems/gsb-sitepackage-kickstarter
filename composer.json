@@ -17,13 +17,13 @@
         }
     ],
     "require": {
-        "itzbund/a11y-backend": "^1.5",
-        "itzbund/gsb-core": "^1.20",
-        "itzbund/gsb-feusermanagement": "^1.0",
-        "itzbund/gsb-frontend": "^1.18",
-        "itzbund/gsb-metadata-cleaner": "^1.0",
+        "itzbund/a11y-backend": "^1.7",
+        "itzbund/gsb-core": "^1.26",
+        "itzbund/gsb-feusermanagement": "^1.1",
+        "itzbund/gsb-frontend": "^1.22",
+        "itzbund/gsb-metadata-cleaner": "^1.1",
         "itzbund/gsb-widgets": "^1.2",
-        "itzbund/gsb-distribution": "^1.10",
+        "itzbund/gsb-distribution": "^1.10"
     },
     "config": {
         "allow-plugins": {
