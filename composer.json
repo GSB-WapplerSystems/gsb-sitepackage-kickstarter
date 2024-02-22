@@ -24,7 +24,6 @@
         "itzbund/gsb-metadata-cleaner": "^1.0",
         "itzbund/gsb-widgets": "^1.2",
         "itzbund/gsb-distribution": "^1.10",
-        "b13/permission-sets": "^0.1 || dev-main"
     },
     "config": {
         "allow-plugins": {
