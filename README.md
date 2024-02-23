@@ -92,8 +92,6 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 
 1. **Build and activate the GSB&nbsp;11 Frontend**
    ```sh
-   ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build install && \
-   ddev npm --prefix .build/vendor/itzbund/gsb-frontend/Build run build && \
    ddev exec rm -R .build/public/_assets && \
    ddev composer install
    ```
@@ -114,7 +112,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 
 1. **Configure your GSB&nbsp;11 tenant** 🚀
 
-<!-- 
+<!--
 1. **Login into the editor backend**
 TBD
 add Password
