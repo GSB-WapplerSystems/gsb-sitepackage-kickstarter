@@ -2,6 +2,10 @@
 # https://docs.gitlab.com/ee/development/cicd/templates.html
 # This specific template is located at:
 # https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Composer.gitlab-ci.yml
+include:
+  - project: 'gsb11/gitlab-scripts'
+    ref: main
+    file: 'lint/lint:commit-msg.yml'
 
 # Publishes a tag/branch to Composer Packages of the current project
 publish:
