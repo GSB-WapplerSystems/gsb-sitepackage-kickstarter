@@ -25,10 +25,17 @@
         "itzbund/gsb-widgets": "^1.2",
         "itzbund/gsb-distribution": "^1.10"
     },
+	"repositories": [
+		{
+			"type": "composer",
+			"url": "https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/packages.json"
+		}
+	],
     "config": {
         "allow-plugins": {
             "typo3/cms-composer-installers": true,
-            "typo3/class-alias-loader": true
+            "typo3/class-alias-loader": true,
+            "captainhook/captainhook-phar": true
         },
         "bin-dir": ".build/bin",
 		"optimize-autoloader": true,
@@ -40,5 +47,10 @@
             "extension-key": "gsb_sitepackage",
             "web-dir": ".build/public"
         }
+    },
+    "require-dev": {
+        "captainhook/captainhook-phar": "^5.21",
+        "itzbund/captainhook-hooks": "^1.0",
+        "ramsey/conventional-commits": "^1.5"
     }
 }
