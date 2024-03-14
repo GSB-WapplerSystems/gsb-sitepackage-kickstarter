@@ -2,34 +2,34 @@
 The GSB 11 tenant factsheet is the first information point for the provision, configuration and customisation of the GSB 11.
 
 ## Goals
-The aim of the client factsheet is to provide the client with an initial clear and concise source of information regarding the provision, configuration and customisation of GSB 11. The factsheet shows the configuration and customisation options and points out any restrictions with regard to provision, configuration and operation.
+The aim of the tenant factsheet is to provide the developers with an initial clear and concise source of information regarding the provision, configuration and customisation of GSB 11. The factsheet shows the configuration and customisation options and points out any restrictions with regard to provision, configuration and operation.
 
-The potential target groups of the client factsheet can be the following stakeholders:
+The potential target groups of the tenant factsheet can be the following stakeholders:
 - User of GSB 11 (government agencies)
-- Service provider of Clients/government agencies
+- Service provider of government agencies
 - Internal ITZBund Ops (IV B 2)
 - Interface/API-Partner (Stellenanzeigen, Newsletter-Dienste etc.)
 
 ## General assumptions
 - Only ITZBund hosting projects are considered
 - For local development, ddev is supplied via the Sitepackage Kickstarter extension
-- Each client starts their development with the Kickstarter sitepackage
-- Each client versions their code on the GSB 11 Gitlab
+- Each tenant starts their development with the Kickstarter sitepackage
+- Each tenant versions their code on the GSB 11 Gitlab
 - TYPO3 core version is integrated as MAJOR.MINOR definition via gsb_core
 
-For the development of the GSB 11 distribution and the customised clients, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for client development based on GitLab.
+For the development of the GSB 11 distribution and the customised tenants, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for tenant development based on GitLab.
 
-The Azure development environment and GSB Hosting are closely linked. It should be noted once again at this point that the development of the GSB 11 distribution and the client development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The client is included as a finished image in the Azure development environment.
+The Azure development environment and GSB Hosting are closely linked. It should be noted once again at this point that the development of the GSB 11 distribution and the tenant development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The tenant is included as a finished image in the Azure development environment.
 
-- Client development Customer: The actual client development takes place on the customer side or at the commissioned agency.
+- Tenant development Customer: The actual tenant development takes place on the customer side or at the commissioned agency.
 - The customer can obtain a Kickstarter development environment (ddev) from the GitLab of the Azure development environment for this purpose.
-- Azure development environment ITZBund: The client code can be delivered by the customer via the GitLab of the Azure development environment.
-- The client code is checked, tested and integrated into the delivery item in this environment.
+- Azure development environment ITZBund: The tenant's code can be delivered by the customer via the GitLab of the Azure development environment.
+- The tenant code is checked, tested and integrated into the delivery item in this environment.
 - Hosting ITZBund: In the hosting environment, the delivery item is checked for security vulnerabilities and then deployed to ATU or, after approval, to production (deployment)
 
 ## Extension option 1 - Extension via configuration
 ### Configuration items
-Extension option 1 is intended to provide clients with a quick and easy way to configure and customise GSB 11. In this context, GSB 11 can be customised in the first step by simple configuration according to the individual requirements of the client.
+Extension option 1 is intended to provide tenants with a quick and easy way to configure and customise GSB 11. In this context, GSB 11 can be customised in the first step by simple configuration according to the individual requirements of the tenant.
 
 What can be configured using TYPO3's simple graphical user interface (UI)?
 - URL/Domain
@@ -52,12 +52,12 @@ What can be configured using TYPO3's simple graphical user interface (UI)?
 ## Extension option 2 - Extension via a site package
 Extension option 2 includes all the options from option 1.
 
-Extensions to GSB 11 are generally also possible for clients. But don't experiment and don't look for shortcuts that compromise the overall quality. Get in touch with us and we will define a joint solution that can perhaps also be shared with other users.
+Extensions to GSB 11 are generally also possible for tenants. But don't experiment and don't look for shortcuts that compromise the overall quality. Get in touch with us and we will define a joint solution that can perhaps also be shared with other users.
 
 > **Shared responsibility**
 >
 > The principle of shared responsibility applies to customisation using Sitepackage!
-> As the client developer, you are responsible for extensions or customisations to GSB 11. This applies in particular to things that have a negative impact on the security and performance of the overall system. The GSB 11 team ensures and monitors the performance of the basic system. If a client is negatively affected by client-specific customisations, you as the client developer are responsible for rectifying the problem.
+> As the tenant developer, you are responsible for extensions or customisations to GSB 11. This applies in particular to things that have a negative impact on the security and performance of the overall system. The GSB 11 team ensures and monitors the performance of the basic system. If a tenant is negatively affected by tenant-specific customisations, you as the tenant developer are responsible for rectifying the problem.
 
 ### Configuration items
 How and where can a developer make these settings from option 1 if a sitepackage is available?
@@ -89,8 +89,8 @@ How and where can a developer make these settings from option 1 if a sitepackage
 #### Goals & framework conditions
 - GSB 11 strives for a frontend stack that can be updated efficiently, i.e. only a few npm packages are used.
 - The standard design and template system of GSB 11 (GSB 11 Frontend) is based on Bootstrap 5, i.e. the markup of GSB 11 follows the Bootstrap specifications and has been supplemented by TYPO3-specific markup and fluid variables. The official Bootstrap documentation is therefore very helpful when customising the template and design system.
-- All GSB 11 extensions and thus also the components of the GSB 11 frontend use SemVer 2.0, which means that minor and patch releases of gsb_core and gsb_frontend can be imported into all clients without hesitation.
-- Client developers receive a changelog for each frontend component, which can be used to assess
+- All GSB 11 extensions and thus also the components of the GSB 11 frontend use SemVer 2.0, which means that minor and patch releases of gsb_core and gsb_frontend can be imported into all tenants without hesitation.
+- Tenant developers receive a changelog for each frontend component, which can be used to assess
   - whether a component is affected by a change
   - whether it is a breaking change for this component
   - which parts of the component are affected by the change, e.g. HTML, styles, assets, JavaScript, settings, markup.
@@ -102,10 +102,10 @@ The definition of the template and design system supplied with GSB 11 can be fou
 - gsb_core: TYPO3 Fluid Templates
 - gsb_frontend: (S)CSS, JavaScript
 
-In order to make client-specific customisations, it is NOT necessary to adapt these two extensions. All customisations are made in the client-specific sitepackage extension.
+In order to make tenant-specific customisations, it is NOT necessary to adapt these two extensions. All customisations are made in the tenant-specific sitepackage extension.
 - gsb_sitepackage
 
-GSB 11 provides a federal style guide-compliant and barrier-free template and design system. In order to benefit from GSB 11 in this area in the future, client-specific customisations must be made according to defined rules. Only then can it be ensured that updates, in particular patches according to SemVer 2.0 (see also GSB 11 patch concept), can be imported into the client version of GSB 11 without errors.
+GSB 11 provides a federal style guide-compliant and barrier-free template and design system. In order to benefit from GSB 11 in this area in the future, tenant-specific customisations must be made according to defined rules. Only then can it be ensured that updates, in particular patches according to SemVer 2.0 (see also GSB 11 patch concept), can be imported into the tenant version of GSB 11 without errors.
 
 Adjustments can be made to the template and design system in the following places:
 
@@ -114,15 +114,15 @@ Adjustments can be made to the template and design system in the following place
   - Adjustments to e.g. logo, colours.
   - Activation of feature toggles to activate certain functions (incl. templates), e.g. search.
 - (S)CSS in /Resources/Public/StyleSheets
-  - Client-specific CSS definitions that supplement and/or overlay the GSB 11 stylesheet from the gsb_frontend extension.
+  - Tenant-specific CSS definitions that supplement and/or overlay the GSB 11 stylesheet from the gsb_frontend extension.
   - Expected output path: /Resources/Public/StyleSheets
   - Definition of the path via TypoScript in /Configuration/TypoScript/setup.typoscript
-  - The build process can be defined on a client-specific basis as long as the output path is adhered to.
+  - The build process can be defined on a tenant-specific basis as long as the output path is adhered to.
 - JavaScript in /Resources/Public/JavaScripts
-  - Overlay client-specific JavaScript definitions that supplement the GSB 11 stylesheet
+  - Overlay tenant-specific JavaScript definitions that supplement the GSB 11 stylesheet
   - Output path: /Resources/Public/JavaScripts
 - package.json
-  - A client-specific node-based build stack can be defined.#
+  - A tenant-specific node-based build stack can be defined.#
   - MUST: npm run build is defined to build the frontend.
 - Fluid Templates
   - Fluid templates should NOT be overwritten, as this jeopardises the update capability of the gsb_core extension in particular.
@@ -136,7 +136,7 @@ Adjustments can be made to the template and design system in the following place
 ## Development Process
 ### Gitlab Organisation
 - Institution
-  - All client site packages are versioned at https://git.gsb-itzbund.de/gsb11/sitepackages.
+  - All tenant site packages are versioned at https://git.gsb-itzbund.de/gsb11/sitepackages.
   - A subgroup is created for each institution. Example https://git.gsb-itzbund.de/gsb11/sitepackages/itzbund.
   - A deploy token is created for each institution in the subgroup extension (https://git.gsb-itzbund.de/groups/gsb11/extensions/-/settings/repository) with username institution name (example: itzbund) and read_package_registry.
   - All tokens within GitLabs expire after 12 months.
@@ -149,15 +149,15 @@ Adjustments can be made to the template and design system in the following place
   - All user accounts expire after 12 months. (question)
   - All user accounts receive the Reporter role in the Gitlab Scripts repository so that the CI can be executed.
 - Tenant repository
-  - A repository for the sitepackage extension/config.yaml is created for each client below the subgroup of the institution.
+  - A repository for the sitepackage extension/config.yaml is created for each tenant below the subgroup of the institution.
   - The naming scheme of the repository is: MANDATENID (see release concept GSB 11).
 - Build und Deploy Pipelines
-  - The client sitepackage contains a .gitlab-ci.yml that integrates the central standard pipeline.
+  - The tenant sitepackage contains a .gitlab-ci.yml that integrates the central standard pipeline.
   - The artefacts are always given a version number according to SemVer 2.0 in the following scheme: SITEPACKAGE-MANDENTENID.
     - SITEPACKAGE is a SemVer version number.
     - MANDATENID is a string for identifying the tenant.
   - The pipeline builds
-    - Composer Package of the Sitepackage Extension. Storage in client repository.
+    - Composer Package of the Sitepackage Extension. Storage in tenant repository.
     - httpd container withComposer Package of the Sitepackage Extension. Storage in central container repository.
 
 - HelmCharts & Images
@@ -171,9 +171,9 @@ The most important rules are already checked locally. This is implemented using 
 
 After the commit and push to GSB 11 Gitlab, further checks and tests are carried out in sitepackage pipelines.
 
-The results of these tests are made available to the client development team on an ongoing basis.
+The results of these tests are made available to the tenant development team on an ongoing basis.
 
-The basic components of GSB 11 are subjected to a BSI web check at regular intervals. These components can therefore be regarded as tested. However, adjustments/additions to PHP classes and JavaScript within a client site package in particular can trigger the need for a new check (simplified partial web check). These additions are recognised upon delivery and client developers may be informed of this within the Gitlab pipeline or by email.
+The basic components of GSB 11 are subjected to a BSI web check at regular intervals. These components can therefore be regarded as tested. However, adjustments/additions to PHP classes and JavaScript within a tenant site package in particular can trigger the need for a new check (simplified partial web check). These additions are recognised upon delivery and tenant developers may be informed of this within the Gitlab pipeline or by email.
 
 
 ### Gitlab as Gatekeeper for Sitepackages
@@ -190,15 +190,15 @@ Each site package is subjected to checks and tests after each commit:
 Failure of the CI pipeline leads to notification via e-mail or other self-configured Gitlab connections/integrations.
 
 ## Infrastructure
-### Deployment of client test system on Azure
+### Deployment of tenant test system on Azure
 
 - Helm structure
-  - All service containers are identical per client. They may differ in the version/tag per client.
-  - All clients use the same gsb11-helm chart. They may differ in the version/tag per client (question).
+  - All service containers are identical per tenant. They may differ in the version/tag per tenant.
+  - All tenants use the same gsb11-helm chart. They may differ in the version/tag per tenant (question).
   - The gsb11-helm chart contains global values.
-  - A client uses the client-specific httpd image.
-  - There is a central repository for client-specific Helm values. The value file follows the naming scheme MANDENTENID.yaml
-- 1 test system Web access per client is provided (question)
+  - A tenant uses the clietenantnt-specific httpd image.
+  - There is a central repository for tenant-specific Helm values. The value file follows the naming scheme MANDENTENID.yaml
+- 1 test system Web access per tenant is provided (question)
 - Creation process: (question)
 - Naming scheme: (question)
 
