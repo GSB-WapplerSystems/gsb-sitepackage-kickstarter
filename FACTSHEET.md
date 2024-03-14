@@ -12,7 +12,7 @@ The potential target groups of the tenant factsheet can be the following stakeho
 
 ## General assumptions
 - Only ITZBund hosting projects are considered
-- For local development, ddev is supplied via the Sitepackage Kickstarter extension
+- For local development, ddev is supplied via the Sitepackage Kickstarter extension. ddev makes it easy to create a local development environment on all common operating systems incl. Windows. The environment is hosted in Docker containers, so shell commands only.
 - Each tenant starts their development with the Kickstarter sitepackage
 - Each tenant versions their code on the GSB 11 Gitlab
 - TYPO3 core version is integrated as MAJOR.MINOR definition via gsb_core
