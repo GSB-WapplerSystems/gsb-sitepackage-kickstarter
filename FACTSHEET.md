@@ -21,9 +21,9 @@ For the development of the GSB 11 distribution and the customised tenants, a Mic
 
 The Azure development environment and GSB Hosting are closely linked. It should be noted once again at this point that the development of the GSB 11 distribution and the tenant development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The tenant is included as a finished image in the Azure development environment.
 
-- Tenant development Customer: The actual tenant development takes place on the customer side or at the commissioned agency.
-- The customer can obtain a Kickstarter development environment (ddev) from the GitLab of the Azure development environment for this purpose.
-- Azure development environment ITZBund: The tenant's code can be delivered by the customer via the GitLab of the Azure development environment.
+- Tenant development: The actual tenant development takes place on the government agencies side or at the commissioned agency.
+- The tenant developer can obtain a Kickstarter development environment (ddev) from the GitLab of the Azure development environment for this purpose.
+- Azure development environment ITZBund: The tenant's code can be delivered via the GitLab of the Azure development environment.
 - The tenant code is checked, tested and integrated into the delivery item in this environment.
 - Hosting ITZBund: In the hosting environment, the delivery item is checked for security vulnerabilities and then deployed to ATU or, after approval, to production (deployment)
 
