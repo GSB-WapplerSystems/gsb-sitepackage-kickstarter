@@ -130,7 +130,7 @@ Adjustments can be made to the template and design system in the following place
   - Overwriting templates/partials is done according to standard TYPO3 procedures.
 
 ### Documentation extensions
-- Client-specific extensions to the documentation can be placed as Markdown files in the Documentation/ sitepackage extension folder.
+- Tenant-specific extensions to the documentation can be placed as Markdown files in the Documentation/ sitepackage extension folder.
 - Example: https://git.gsb-itzbund.de/gsb11/extensions/gsb_core/-/tree/main/Documentation?ref_type=heads
 
 ## Development Process
