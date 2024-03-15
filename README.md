@@ -67,8 +67,8 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 
 1. **Install GSB&nbsp;11**
    ```
-   ddev exec cp .build/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
-   ddev exec .build/bin/typo3 setup \
+   ddev exec cp .composer/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
+   ddev exec .composer/bin/typo3 setup \
    --no-interaction \
    --server-type=apache \
    --driver=mysqli \
@@ -85,16 +85,10 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 
 1. **Install extensions**
    ```
-   ddev exec .build/bin/typo3 extension:setup
+   ddev exec .composer/bin/typo3 extension:setup
    ddev composer remove itzbund/gsb-distribution
    ```
    > NOTICE: You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
-
-1. **Build and activate the GSB&nbsp;11 Frontend**
-   ```sh
-   ddev exec rm -R .build/public/_assets && \
-   ddev composer install
-   ```
 
 1. **Launch project**
    ```sh
