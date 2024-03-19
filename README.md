@@ -66,7 +66,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ```
 
 1. **Install GSB&nbsp;11**
-   ```
+   ```sh
    ddev exec cp .composer/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
    ddev exec .composer/bin/typo3 setup \
    --no-interaction \
@@ -80,11 +80,13 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    --admin-username=admin \
    --admin-user-password=Pas§§wor1 \
    --admin-email='' \
+   --create-site=no
    --project-name="GSB11"
    ```
+    > NOTICE: Please use a secure passwort
 
 1. **Install extensions**
-   ```
+   ```sh
    ddev exec .composer/bin/typo3 extension:setup
    ddev composer remove itzbund/gsb-distribution
    ```
@@ -94,6 +96,14 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ```sh
    ddev launch
    ```
+1. **Loggin Beckend**
+
+   visit https://gsb-sitepackage.ddev.site/typo3 in yout browser
+   or use the
+   ```sh
+   ddev launch /typo3
+   ```
+   > NOTICE: You defined Username and Password in step 4.
 
 1. **Initialize Git and add remote repository**
    ```sh
