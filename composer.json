@@ -90,7 +90,7 @@
         "phpstan:analyze": "php .composer/bin/phpstan analyse --no-progress",
         "phpstan:generatebaseline": "php .composer/bin/phpstan analyse --no-progress --generate-baseline",
         "typoscript:lint": "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript",
-        "yaml:lint": "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './.build/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+        "yaml:lint": "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './.build/*' -not -path './Build/*' \\( -name '*.yaml' -o -name '*.yml' \\) | xargs -r php .composer/bin/yaml-lint"
     },
     "scripts-descriptions": {
         "composer:normalize": "Normalize composer.json",
