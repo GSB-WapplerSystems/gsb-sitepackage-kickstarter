@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "21051173ac340cac662ed11ce8e51703",
+    "content-hash": "e6f7e5cadb38b76fb738d553d8664392",
     "packages": [
         {
             "name": "b13/container",
@@ -1474,16 +1474,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.8.2-rc.4",
+            "version": "1.8.2-rc.5",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "76e19344fdc8113af997bed4a7c2a126f0192bdc"
+                "reference": "0ff8cfe9ac5df4f8ab3e7a87e64b12591885fabd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=76e19344fdc8113af997bed4a7c2a126f0192bdc",
-                "reference": "76e19344fdc8113af997bed4a7c2a126f0192bdc",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=0ff8cfe9ac5df4f8ab3e7a87e64b12591885fabd",
+                "reference": "0ff8cfe9ac5df4f8ab3e7a87e64b12591885fabd",
                 "shasum": ""
             },
             "require": {
@@ -1782,16 +1782,16 @@
         },
         {
             "name": "itzbund/gsb-feusermanagement",
-            "version": "1.2.0",
+            "version": "1.2.1-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_feusermanagement.git",
-                "reference": "356c7f451fd47ba57b69941ec9517685104048be"
+                "reference": "c60826098268d86fbef6d370bcc4e2debb72869c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=356c7f451fd47ba57b69941ec9517685104048be",
-                "reference": "356c7f451fd47ba57b69941ec9517685104048be",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=c60826098268d86fbef6d370bcc4e2debb72869c",
+                "reference": "c60826098268d86fbef6d370bcc4e2debb72869c",
                 "shasum": ""
             },
             "require": {
@@ -1908,12 +1908,12 @@
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_frontend.git",
-                "reference": "c56fb31835defbedfa9e01abb913dacc3e220798"
+                "reference": "f8506537afc7b761123a25960df54bbf0ec31b23"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=c56fb31835defbedfa9e01abb913dacc3e220798",
-                "reference": "c56fb31835defbedfa9e01abb913dacc3e220798",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=f8506537afc7b761123a25960df54bbf0ec31b23",
+                "reference": "f8506537afc7b761123a25960df54bbf0ec31b23",
                 "shasum": ""
             },
             "require": {
@@ -2018,16 +2018,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.2.0",
+            "version": "1.3.1-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "a7b5c26cb8c1e8f50d9fd63f11b60f7036df45d3"
+                "reference": "8a5c4711444bd680d624862cc611564927f22b07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=a7b5c26cb8c1e8f50d9fd63f11b60f7036df45d3",
-                "reference": "a7b5c26cb8c1e8f50d9fd63f11b60f7036df45d3",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=8a5c4711444bd680d624862cc611564927f22b07",
+                "reference": "8a5c4711444bd680d624862cc611564927f22b07",
                 "shasum": ""
             },
             "require": {
@@ -2138,16 +2138,16 @@
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "1.3.2-rc.4",
+            "version": "1.3.2-rc.5",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
-                "reference": "ffe1d1f638d467f39da2c5d41a387b375c977b68"
+                "reference": "88ebfa073b584a136cb560542278a2ea0e258dd8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=ffe1d1f638d467f39da2c5d41a387b375c977b68",
-                "reference": "ffe1d1f638d467f39da2c5d41a387b375c977b68",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=88ebfa073b584a136cb560542278a2ea0e258dd8",
+                "reference": "88ebfa073b584a136cb560542278a2ea0e258dd8",
                 "shasum": ""
             },
             "require": {
@@ -15534,7 +15534,9 @@
         "typo3/testing-framework": 20,
         "itzbund/a11y-backend": 5,
         "itzbund/gsb-core": 5,
+        "itzbund/gsb-feusermanagement": 5,
         "itzbund/gsb-frontend": 5,
+        "itzbund/gsb-metadata-cleaner": 5,
         "itzbund/gsb-widgets": 5
     },
     "prefer-stable": false,
