@@ -43,6 +43,17 @@ You need a few things upfront:
 
 ## Installation
 
+---
+**NOTE**
+
+We use Linux and macOS in our team, so the Windows setup may not work without errors.
+
+If you are developing on Windows, use ddev in WSL2 and enter the following commands in the Linux shell.
+
+If you notice an error, please [contribute](#contribute) your solution.
+
+---
+
 Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a composer root package.
 
 1. **Authenticate with GSB&nbsp;11 GitLab**
