@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c153aba4062d3a7650ad70a41c14c3a9",
+    "content-hash": "7ea71551a71ab2a592695e96915555ea",
     "packages": [
         {
             "name": "b13/container",
@@ -1911,16 +1911,16 @@
         },
         {
             "name": "itzbund/gsb-frontend",
-            "version": "1.27.0",
+            "version": "1.27.1-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_frontend.git",
-                "reference": "bdded36645163eec00dc8f07b56e06d38722bf6e"
+                "reference": "a5629f002d4a570e34146e978c794546717ca25c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=bdded36645163eec00dc8f07b56e06d38722bf6e",
-                "reference": "bdded36645163eec00dc8f07b56e06d38722bf6e",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=a5629f002d4a570e34146e978c794546717ca25c",
+                "reference": "a5629f002d4a570e34146e978c794546717ca25c",
                 "shasum": ""
             },
             "require": {
@@ -15078,7 +15078,8 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "typo3/testing-framework": 20
+        "typo3/testing-framework": 20,
+        "itzbund/gsb-frontend": 5
     },
     "prefer-stable": false,
     "prefer-lowest": false,
