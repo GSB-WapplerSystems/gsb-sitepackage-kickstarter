@@ -1,7 +1,7 @@
 {
     "name": "itzbund/gsb-sitepackage",
     "description": "GSB 11 site package - All you need to define your GSB-11-based web project.",
-    "license": "GPL-2.0-or-later",
+    "license": "GPL-3.0-or-later",
     "type": "typo3-cms-extension",
     "authors": [
         {
