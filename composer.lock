@@ -1404,16 +1404,16 @@
         },
         {
             "name": "ichhabrecht/content-defender",
-            "version": "3.4.5",
+            "version": "3.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/IchHabRecht/content_defender.git",
-                "reference": "803156f8e15c18063b814d9acc4be02cfda20865"
+                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/803156f8e15c18063b814d9acc4be02cfda20865",
-                "reference": "803156f8e15c18063b814d9acc4be02cfda20865",
+                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/50b072c8477d779aac00ebc10d6b52d8edfd9099",
+                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099",
                 "shasum": ""
             },
             "require": {
@@ -1475,22 +1475,22 @@
             ],
             "support": {
                 "issues": "https://github.com/IchHabRecht/content_defender/issues",
-                "source": "https://github.com/IchHabRecht/content_defender/tree/3.4.5"
+                "source": "https://github.com/IchHabRecht/content_defender/tree/3.4.3"
             },
-            "time": "2024-04-28T23:07:19+00:00"
+            "time": "2024-04-29T07:35:37+00:00"
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.8.3-rc.4",
+            "version": "1.8.3-rc.5",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "46927ffbd927d405b3894b662fb7f56a7c4b0075"
+                "reference": "81fa7b587b9894758943bec89f1ebb426f1476de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=46927ffbd927d405b3894b662fb7f56a7c4b0075",
-                "reference": "46927ffbd927d405b3894b662fb7f56a7c4b0075",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=81fa7b587b9894758943bec89f1ebb426f1476de",
+                "reference": "81fa7b587b9894758943bec89f1ebb426f1476de",
                 "shasum": ""
             },
             "require": {
@@ -1617,16 +1617,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "1.32.0-rc.2",
+            "version": "1.32.0-rc.4",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "f3e35a5a4ee679751ed262a3ded5b89dd683a7f3"
+                "reference": "53ba1582c81c502814183f2495db3ffb20ca10cb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=f3e35a5a4ee679751ed262a3ded5b89dd683a7f3",
-                "reference": "f3e35a5a4ee679751ed262a3ded5b89dd683a7f3",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=53ba1582c81c502814183f2495db3ffb20ca10cb",
+                "reference": "53ba1582c81c502814183f2495db3ffb20ca10cb",
                 "shasum": ""
             },
             "require": {
@@ -2145,16 +2145,16 @@
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "1.3.3-rc.4",
+            "version": "1.3.3-rc.5",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
-                "reference": "c07ffc9a7ec2796735e19eb4767810c36024bcf5"
+                "reference": "a60def8b5b2f1e3d7a42ffa15ab0b38d27174d66"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=c07ffc9a7ec2796735e19eb4767810c36024bcf5",
-                "reference": "c07ffc9a7ec2796735e19eb4767810c36024bcf5",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=a60def8b5b2f1e3d7a42ffa15ab0b38d27174d66",
+                "reference": "a60def8b5b2f1e3d7a42ffa15ab0b38d27174d66",
                 "shasum": ""
             },
             "require": {
@@ -2618,16 +2618,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "1.28.0",
+            "version": "1.29.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "cd06d6b1a1b3c75b0b83f97577869fd85a3cd4fb"
+                "reference": "536889f2b340489d328f5ffb7b02bb6b183ddedc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/cd06d6b1a1b3c75b0b83f97577869fd85a3cd4fb",
-                "reference": "cd06d6b1a1b3c75b0b83f97577869fd85a3cd4fb",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/536889f2b340489d328f5ffb7b02bb6b183ddedc",
+                "reference": "536889f2b340489d328f5ffb7b02bb6b183ddedc",
                 "shasum": ""
             },
             "require": {
@@ -2659,9 +2659,9 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/1.28.0"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/1.29.0"
             },
-            "time": "2024-04-03T18:51:33+00:00"
+            "time": "2024-05-06T12:04:23+00:00"
         },
         {
             "name": "pixelant/interest",
