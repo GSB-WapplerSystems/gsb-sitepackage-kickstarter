@@ -14,7 +14,7 @@
     "require": {
         "helhum/config-loader": "^0.12.5",
         "itzbund/a11y-backend": "^1.8",
-        "itzbund/gsb-core": "^2.0",
+        "itzbund/gsb-core": "^1.8 || ^2.0",
         "itzbund/gsb-feusermanagement": "^1.2",
         "itzbund/gsb-frontend": "^1.27",
         "itzbund/gsb-metadata-cleaner": "^1.3",
