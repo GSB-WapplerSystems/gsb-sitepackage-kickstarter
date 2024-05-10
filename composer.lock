@@ -1911,16 +1911,16 @@
         },
         {
             "name": "itzbund/gsb-frontend",
-            "version": "1.27.1-rc.3",
+            "version": "1.27.1-rc.4",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_frontend.git",
-                "reference": "d649df04b7ed56ee014fe2a934e79afdb024a586"
+                "reference": "3b748d44b0fe8eb9c931ced2d30a5f746e7d4454"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=d649df04b7ed56ee014fe2a934e79afdb024a586",
-                "reference": "d649df04b7ed56ee014fe2a934e79afdb024a586",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=3b748d44b0fe8eb9c931ced2d30a5f746e7d4454",
+                "reference": "3b748d44b0fe8eb9c931ced2d30a5f746e7d4454",
                 "shasum": ""
             },
             "require": {
