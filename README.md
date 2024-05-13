@@ -59,7 +59,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 1. **Authenticate with GSB&nbsp;11 GitLab**
    ```sh
    composer config -g gitlab-domains git.gsb-itzbund.de && \
-   composer config -g repositories.6 composer https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/
+   composer config -g repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/
    ```
    Set user and password
    ```sh
@@ -79,20 +79,20 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 1. **Install GSB&nbsp;11**
    ```sh
    ddev exec cp .composer/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
-   ddev exec .composer/bin/typo3 setup \
+   ddev exec .composer/bin/typo3 setup --force \
    --no-interaction \
    --server-type=apache \
    --driver=mysqli \
-   --host=db \
-   --port=3306 \
-   --dbname=db \
    --username=db \
    --password=db \
+   --port=3306 \
+   --host=db \
+   --dbname=db \
    --admin-username=admin \
    --admin-user-password=Pas§§wor1 \
    --admin-email='' \
-   --create-site=no
-   --project-name="GSB11"
+   --project-name="GSB11" \
+   --create-site="https://gsb-sitepackage.ddev.site"
    ```
     > NOTICE: Please use a secure passwort
 
