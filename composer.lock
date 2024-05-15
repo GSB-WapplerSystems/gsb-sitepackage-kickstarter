@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "21a967dedfd915c048eef971377e7093",
+    "content-hash": "421bb37050d1979f5bfdde52850a8bec",
     "packages": [
         {
             "name": "b13/container",
@@ -1481,16 +1481,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.8.4-rc.1",
+            "version": "1.9.0-rc.2",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "47d9f1a0df9d1c06d8c4864398ccd7f3a94597e4"
+                "reference": "6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=47d9f1a0df9d1c06d8c4864398ccd7f3a94597e4",
-                "reference": "47d9f1a0df9d1c06d8c4864398ccd7f3a94597e4",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de",
+                "reference": "6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de",
                 "shasum": ""
             },
             "require": {
@@ -1911,16 +1911,16 @@
         },
         {
             "name": "itzbund/gsb-frontend",
-            "version": "1.27.1-rc.6",
+            "version": "1.28.0-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_frontend.git",
-                "reference": "18e0cf9cf6b887c0e1c3a6a586a8a89d270b6884"
+                "reference": "f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=18e0cf9cf6b887c0e1c3a6a586a8a89d270b6884",
-                "reference": "18e0cf9cf6b887c0e1c3a6a586a8a89d270b6884",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de",
+                "reference": "f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de",
                 "shasum": ""
             },
             "require": {
@@ -2145,16 +2145,16 @@
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "1.3.4-rc.1",
+            "version": "1.3.4-rc.3",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
-                "reference": "2c57bb8bc11899641ff8e529efbd54991bfaf9ac"
+                "reference": "888205023c441659780e161350d1c133e64d6891"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=2c57bb8bc11899641ff8e529efbd54991bfaf9ac",
-                "reference": "2c57bb8bc11899641ff8e529efbd54991bfaf9ac",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=888205023c441659780e161350d1c133e64d6891",
+                "reference": "888205023c441659780e161350d1c133e64d6891",
                 "shasum": ""
             },
             "require": {
