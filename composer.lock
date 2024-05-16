@@ -1481,16 +1481,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.9.0-rc.2",
+            "version": "1.9.0-rc.3",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de"
+                "reference": "a1edc82f58f81692607d30e48860bcff0e5f5bcb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de",
-                "reference": "6cf80e598a57e2c1fcb7a2c0017c3e2512efe6de",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=a1edc82f58f81692607d30e48860bcff0e5f5bcb",
+                "reference": "a1edc82f58f81692607d30e48860bcff0e5f5bcb",
                 "shasum": ""
             },
             "require": {
@@ -1789,16 +1789,16 @@
         },
         {
             "name": "itzbund/gsb-feusermanagement",
-            "version": "1.2.2",
+            "version": "1.2.3-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_feusermanagement.git",
-                "reference": "c12ec86ffdd33f38ec2d56798830142ecc5d5ce8"
+                "reference": "4dadd5ecd39c8534d02b7a6202765ca584cc6889"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=c12ec86ffdd33f38ec2d56798830142ecc5d5ce8",
-                "reference": "c12ec86ffdd33f38ec2d56798830142ecc5d5ce8",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=4dadd5ecd39c8534d02b7a6202765ca584cc6889",
+                "reference": "4dadd5ecd39c8534d02b7a6202765ca584cc6889",
                 "shasum": ""
             },
             "require": {
@@ -1911,16 +1911,16 @@
         },
         {
             "name": "itzbund/gsb-frontend",
-            "version": "1.28.0-rc.1",
+            "version": "1.28.0-rc.2",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_frontend.git",
-                "reference": "f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de"
+                "reference": "18e8909384f243f08ac2c61ac98fa38c02a39209"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de",
-                "reference": "f0d5eb6d4ec96aa82a6a44096c4ad0e8cd6899de",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/18/packages/composer/archives/itzbund/gsb-frontend.zip?sha=18e8909384f243f08ac2c61ac98fa38c02a39209",
+                "reference": "18e8909384f243f08ac2c61ac98fa38c02a39209",
                 "shasum": ""
             },
             "require": {
@@ -2013,7 +2013,7 @@
                 {
                     "name": "Matthias Peltzer",
                     "role": "Developer",
-                    "email": "matthias.peltzer@digitaspixelpark.com"
+                    "email": "matthias.peltzer@digitas.com"
                 },
                 {
                     "name": "Michael Busch",
@@ -2025,16 +2025,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.2",
+            "version": "1.3.3-rc.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "37b5f7f64c9450ff3274db7c35868623a4f5e225"
+                "reference": "48273f2be53ba9783880606422155b95ef6c1b15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=37b5f7f64c9450ff3274db7c35868623a4f5e225",
-                "reference": "37b5f7f64c9450ff3274db7c35868623a4f5e225",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=48273f2be53ba9783880606422155b95ef6c1b15",
+                "reference": "48273f2be53ba9783880606422155b95ef6c1b15",
                 "shasum": ""
             },
             "require": {
@@ -2145,16 +2145,16 @@
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "1.3.4-rc.3",
+            "version": "1.3.4-rc.4",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
-                "reference": "888205023c441659780e161350d1c133e64d6891"
+                "reference": "30333aa3b5ea8544353953020829f9828fae6b0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=888205023c441659780e161350d1c133e64d6891",
-                "reference": "888205023c441659780e161350d1c133e64d6891",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=30333aa3b5ea8544353953020829f9828fae6b0c",
+                "reference": "30333aa3b5ea8544353953020829f9828fae6b0c",
                 "shasum": ""
             },
             "require": {
@@ -15076,7 +15076,9 @@
     "stability-flags": {
         "typo3/testing-framework": 20,
         "itzbund/a11y-backend": 5,
+        "itzbund/gsb-feusermanagement": 5,
         "itzbund/gsb-frontend": 5,
+        "itzbund/gsb-metadata-cleaner": 5,
         "itzbund/gsb-widgets": 5
     },
     "prefer-stable": false,
