@@ -15,10 +15,6 @@
     <br>
     <br>
     <a href="https://demo.gsb-itzbund.de/">See the Demo</a>
-    ·
-    
-    ·
-    <br>
     <small><small>(you'll need a username & password)</small></small>
   </p>
 </div>
