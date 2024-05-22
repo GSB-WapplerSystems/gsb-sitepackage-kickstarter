@@ -64,7 +64,8 @@
         "allow-plugins": true,
         "bin-dir": ".composer/bin",
         "gitlab-domains": [
-            "gitlab.itzbund.de"
+			"gitlab.opencode.de",
+            "git.itzbund.de"
         ],
         "gitlab-protocol": "https",
         "sort-packages": true,

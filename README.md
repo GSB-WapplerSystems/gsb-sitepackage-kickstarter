@@ -29,11 +29,13 @@ Please have a first look into the [Tenant Factsheet](https://gitlab.opencode.de/
 You need a few things upfront:
 
 - [ddev][ddev-url] installed on your computer
+- php version 8.2 installed on your computer including the [required extensions][typo3-requirements-url]
 - [composer][composer-url] installed on your computer
-- Login details (Username, Password) to GSB&nbsp;11 GitLab
-- Deploy token (Username, Password) to GSB&nbsp;11 GitLab
-- [SSH key setup][gitlab-ssh-url] to communicate with GitLab
-- Git remote address for your own tenant sitepackage Git repository
+- Login details (Username, Password) to GSB&nbsp;11 GitLab or OpenCoDE
+- (GSB&nbsp;11 GitLab only) Deploy token (Username, Password) to GSB&nbsp;11 GitLab
+- (GSB&nbsp;11 GitLab only) [SSH key setup][gitlab-ssh-url] to communicate with GitLab
+- (GSB&nbsp;11 GitLab only / tenant development only) Git remote address for your own tenant sitepackage Git repository
+
 
 ## Preparation if you use OpenCoDE
 
@@ -51,7 +53,7 @@ You need a few things upfront:
 
    Set user and password (use your personal access token as password)
    ```sh
-   composer config -g gitlab-token.gitlab.opencode.de <USER> <PASSWORD>
+   composer config -g gitlab-token.gitlab.opencode.de <PASSWORD>
    ```
 
 ## Preparation if you use git.gsb-itzbund.de
@@ -64,7 +66,7 @@ You need a few things upfront:
 
    Set user and password
    ```sh
-   composer config -g gitlab-token.git.gsb-itzbund.de <USER> <PASSWORD>
+   composer config -g gitlab-token.git.gsb-itzbund.de <PASSWORD>
    ```
 
 ## Installation
@@ -92,7 +94,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ddev start
    ```
 
-1. **git.gsb-itzbund.de only! Add Additional Extension**
+1. **GSB&nbsp;11 GitLab only only! Add Additional Extension**
 
    Template including "Styleguide des Bundes"
 
@@ -134,7 +136,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ddev exec .composer/bin/typo3 extension:setup
    ```
 
-   > NOTICE: You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
+   **GSB&nbsp;11 GitLab only! (optional)** You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
    ```sh
    ddev composer remove itzbund/gsb-distribution
    ```
@@ -153,7 +155,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ```
    > NOTICE: You defined Username and Password in step 4 "Install GSB 11".
 
-1. **git.gsb-itzbund.de only! Initialize Git and add remote repository**
+1. **GSB&nbsp;11 GitLab only! Initialize Git and add remote repository**
    ```sh
    git init --initial-branch=main
    git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<NAME OF YOUR TENANT SITEPACKAGE REPOSITORY>
@@ -184,3 +186,4 @@ To get started, have a look at our [detailed contribution walkthrough](https://g
 [composer-url]: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
 [ddev-url]: https://ddev.readthedocs.io/en/stable/
 [gitlab-ssh-url]: https://docs.gitlab.com/ee/user/ssh.html
+[typo3-requirements-url]: https://docs.typo3.org/m/typo3/tutorial-getting-started/12.4/en-us/SystemRequirements/Index.html
