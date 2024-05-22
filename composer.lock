@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f7768e8dc621963cdcc86e349395da44",
+    "content-hash": "d5546c4d0e070aaad7bba13a3185ce11",
     "packages": [
         {
             "name": "b13/container",
@@ -1481,15 +1481,15 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "v1.9.0",
+            "version": "1.9.0",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
                 "reference": "e36e2c6761f8fbff5a9e5e2d1b4798d1e788ff6b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fa11y_backend/repository/archive.zip?sha=e36e2c6761f8fbff5a9e5e2d1b4798d1e788ff6b",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=e36e2c6761f8fbff5a9e5e2d1b4798d1e788ff6b",
                 "reference": "e36e2c6761f8fbff5a9e5e2d1b4798d1e788ff6b",
                 "shasum": ""
             },
@@ -1532,13 +1532,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "web-dir": ".composer",
+                    "extension-key": "a11y_backend",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
+                },
                 "branch-alias": {
                     "dev-main": "1.x-dev"
-                },
-                "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "extension-key": "a11y_backend",
-                    "web-dir": ".composer"
                 }
             },
             "autoload": {
@@ -1548,44 +1548,44 @@
                 }
             },
             "scripts": {
-                "composer:normalize": [
-                    "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
-                ],
-                "composer:psr-verify": [
-                    "@composer dumpautoload --optimize --strict-psr"
-                ],
-                "composer:validate": [
-                    "@composer validate --strict"
-                ],
                 "json:lint": [
                     "find . ! -path '*.composer/*' ! -path '*Build/*' ! -path '*node_modules/*' -name '*.json' | xargs -r php .composer/bin/jsonlint -q"
-                ],
-                "phpcs:analyze": [
-                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
                 ],
                 "phpcs:fix": [
                     "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --using-cache no --diff"
                 ],
+                "yaml:lint": [
+                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                ],
+                "phpcs:analyze": [
+                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
+                ],
                 "phpmd:analyze": [
                     "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml"
-                ],
-                "phpmd:generatebaseline": [
-                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
                 ],
                 "phpstan:analyze": [
                     "php .composer/bin/phpstan analyse --no-progress"
                 ],
-                "phpstan:generatebaseline": [
-                    "php .composer/bin/phpstan analyse --no-progress --generate-baseline"
-                ],
                 "typoscript:lint": [
                     "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript"
                 ],
-                "yaml:lint": [
-                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
+                "composer:normalize": [
+                    "@composer normalize --dry-run --no-check-lock"
+                ],
+                "composer:psr-verify": [
+                    "@composer dumpautoload --optimize --strict-psr"
+                ],
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
+                ],
+                "phpmd:generatebaseline": [
+                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
+                ],
+                "phpstan:generatebaseline": [
+                    "php .composer/bin/phpstan analyse --no-progress --generate-baseline"
                 ]
             },
             "license": [
@@ -1613,24 +1613,19 @@
                     "email": "christian.rath-ulrich@digitaspixelpark.com"
                 }
             ],
-            "description": "A11y Backend",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend/-/tree/v1.9.0",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend/-/issues"
-            },
-            "time": "2024-05-21T10:42:49+00:00"
+            "description": "A11y Backend"
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "v2.0.0",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
                 "reference": "4b1268146808f653679bc95978b79c512fb2dbc5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_core/repository/archive.zip?sha=4b1268146808f653679bc95978b79c512fb2dbc5",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=4b1268146808f653679bc95978b79c512fb2dbc5",
                 "reference": "4b1268146808f653679bc95978b79c512fb2dbc5",
                 "shasum": ""
             },
@@ -1709,13 +1704,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "web-dir": ".composer",
+                    "extension-key": "gsb_core",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
+                },
                 "branch-alias": {
                     "dev-main": "2.x-dev"
-                },
-                "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "extension-key": "gsb_core",
-                    "web-dir": ".composer"
                 }
             },
             "autoload": {
@@ -1725,44 +1720,44 @@
                 }
             },
             "scripts": {
-                "composer:normalize": [
-                    "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
-                ],
-                "composer:psr-verify": [
-                    "@composer dumpautoload --optimize --strict-psr"
-                ],
-                "composer:validate": [
-                    "@composer validate --strict"
-                ],
                 "json:lint": [
                     "find . ! -path '*.composer/*' ! -path '*Build/*' ! -path '*node_modules/*' -name '*.json' | xargs -r php .composer/bin/jsonlint -q"
-                ],
-                "phpcs:analyze": [
-                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
                 ],
                 "phpcs:fix": [
                     "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --using-cache no --diff"
                 ],
+                "yaml:lint": [
+                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                ],
+                "phpcs:analyze": [
+                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
+                ],
                 "phpmd:analyze": [
                     "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml"
-                ],
-                "phpmd:generatebaseline": [
-                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
                 ],
                 "phpstan:analyze": [
                     "php .composer/bin/phpstan analyse --no-progress"
                 ],
-                "phpstan:generatebaseline": [
-                    "php .composer/bin/phpstan analyse --no-progress --generate-baseline"
-                ],
                 "typoscript:lint": [
                     "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript"
                 ],
-                "yaml:lint": [
-                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
+                "composer:normalize": [
+                    "@composer normalize --dry-run --no-check-lock"
+                ],
+                "composer:psr-verify": [
+                    "@composer dumpautoload --optimize --strict-psr"
+                ],
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
+                ],
+                "phpmd:generatebaseline": [
+                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
+                ],
+                "phpstan:generatebaseline": [
+                    "php .composer/bin/phpstan analyse --no-progress --generate-baseline"
                 ]
             },
             "license": [
@@ -1790,24 +1785,19 @@
                     "email": "christian.rath-ulrich@digitaspixelpark.com"
                 }
             ],
-            "description": "GSB Core. This is Part of the Goverment Site Build (GSB) 11. Der GSB 11 ist eine Maßnahme der Dienstekonsolidierung Bund (DKB) des Bundesministeriums des Innern und für Heimat (BMI) und wird im Auftrag des Informationstechnikzentrums Bund (ITZBund) durchgeführt.",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/tree/v2.0.0",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/issues"
-            },
-            "time": "2024-05-21T10:42:05+00:00"
+            "description": "GSB Core. This is Part of the Goverment Site Build (GSB) 11. Der GSB 11 ist eine Maßnahme der Dienstekonsolidierung Bund (DKB) des Bundesministeriums des Innern und für Heimat (BMI) und wird im Auftrag des Informationstechnikzentrums Bund (ITZBund) durchgeführt."
         },
         {
             "name": "itzbund/gsb-feusermanagement",
-            "version": "v1.3.0",
+            "version": "1.3.0",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_feusermanagement.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_feusermanagement.git",
                 "reference": "8576571aacb6acc479b419572dd92d3394898610"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_feusermanagement/repository/archive.zip?sha=8576571aacb6acc479b419572dd92d3394898610",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=8576571aacb6acc479b419572dd92d3394898610",
                 "reference": "8576571aacb6acc479b419572dd92d3394898610",
                 "shasum": ""
             },
@@ -1846,13 +1836,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "web-dir": ".composer",
+                    "extension-key": "gsb_feusermanagement",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
+                },
                 "branch-alias": {
                     "dev-main": "1.x-dev"
-                },
-                "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "extension-key": "gsb_feusermanagement",
-                    "web-dir": ".composer"
                 }
             },
             "autoload": {
@@ -1862,44 +1852,44 @@
                 }
             },
             "scripts": {
-                "composer:normalize": [
-                    "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
-                ],
-                "composer:psr-verify": [
-                    "@composer dumpautoload --optimize --strict-psr"
-                ],
-                "composer:validate": [
-                    "@composer validate --strict"
-                ],
                 "json:lint": [
                     "find . ! -path '*.composer/*' ! -path '*Build/*' ! -path '*node_modules/*' -name '*.json' | xargs -r php .composer/bin/jsonlint -q"
-                ],
-                "phpcs:analyze": [
-                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
                 ],
                 "phpcs:fix": [
                     "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --using-cache no --diff"
                 ],
+                "yaml:lint": [
+                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                ],
+                "phpcs:analyze": [
+                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
+                ],
                 "phpmd:analyze": [
                     "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml"
-                ],
-                "phpmd:generatebaseline": [
-                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
                 ],
                 "phpstan:analyze": [
                     "php .composer/bin/phpstan analyse Classes/ --no-progress --memory-limit=2G"
                 ],
-                "phpstan:generatebaseline": [
-                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline --memory-limit=2G"
-                ],
                 "typoscript:lint": [
                     "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript"
                 ],
-                "yaml:lint": [
-                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
+                "composer:normalize": [
+                    "@composer normalize --dry-run --no-check-lock"
+                ],
+                "composer:psr-verify": [
+                    "@composer dumpautoload --optimize --strict-psr"
+                ],
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
+                ],
+                "phpmd:generatebaseline": [
+                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
+                ],
+                "phpstan:generatebaseline": [
+                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline --memory-limit=2G"
                 ]
             },
             "license": [
@@ -1908,33 +1898,28 @@
             "authors": [
                 {
                     "name": "Christian Rath-Ulrich",
-                    "email": "christian.rath-ulrich@digitaspixelpark.com",
-                    "role": "Developer"
+                    "role": "Developer",
+                    "email": "christian.rath-ulrich@digitaspixelpark.com"
                 },
                 {
                     "name": "Kai Ole Hartwig",
-                    "email": "o.hartwig@moselwal.de",
-                    "role": "Developer"
+                    "role": "Developer",
+                    "email": "o.hartwig@moselwal.de"
                 }
             ],
-            "description": "GSB Frontend User Managment",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_feusermanagement/-/tree/v1.3.0",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_feusermanagement/-/issues"
-            },
-            "time": "2024-05-21T10:23:04+00:00"
+            "description": "GSB Frontend User Managment"
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "v1.3.3",
+            "version": "1.3.3",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_metadata_cleaner.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
                 "reference": "7553f616cc013c70ce1e179d2a1d2a7e2d9e24f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_metadata_cleaner/repository/archive.zip?sha=7553f616cc013c70ce1e179d2a1d2a7e2d9e24f8",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=7553f616cc013c70ce1e179d2a1d2a7e2d9e24f8",
                 "reference": "7553f616cc013c70ce1e179d2a1d2a7e2d9e24f8",
                 "shasum": ""
             },
@@ -1972,13 +1957,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "web-dir": ".composer",
+                    "extension-key": "gsb_metadata_cleaner",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
+                },
                 "branch-alias": {
                     "dev-main": "1.x-dev"
-                },
-                "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "extension-key": "gsb_metadata_cleaner",
-                    "web-dir": ".composer"
                 }
             },
             "autoload": {
@@ -1988,44 +1973,44 @@
                 }
             },
             "scripts": {
-                "composer:normalize": [
-                    "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
-                ],
-                "composer:psr-verify": [
-                    "@composer dumpautoload --optimize --strict-psr"
-                ],
-                "composer:validate": [
-                    "@composer validate --strict"
-                ],
                 "json:lint": [
                     "find . ! -path '*.composer/*' ! -path '*Build/*' ! -path '*node_modules/*' -name '*.json' | xargs -r php .composer/bin/jsonlint -q"
-                ],
-                "phpcs:analyze": [
-                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
                 ],
                 "phpcs:fix": [
                     "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --using-cache no --diff"
                 ],
+                "yaml:lint": [
+                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                ],
+                "phpcs:analyze": [
+                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
+                ],
                 "phpmd:analyze": [
                     "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml"
-                ],
-                "phpmd:generatebaseline": [
-                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
                 ],
                 "phpstan:analyze": [
                     "php .composer/bin/phpstan analyse Classes/ --no-progress"
                 ],
-                "phpstan:generatebaseline": [
-                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline"
-                ],
                 "typoscript:lint": [
                     "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript"
                 ],
-                "yaml:lint": [
-                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
+                "composer:normalize": [
+                    "@composer normalize --dry-run --no-check-lock"
+                ],
+                "composer:psr-verify": [
+                    "@composer dumpautoload --optimize --strict-psr"
+                ],
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
+                ],
+                "phpmd:generatebaseline": [
+                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
+                ],
+                "phpstan:generatebaseline": [
+                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline"
                 ]
             },
             "license": [
@@ -2034,32 +2019,27 @@
             "authors": [
                 {
                     "name": "Kai Ole Hartwig",
-                    "email": "o.hartwig@moselwal.de",
-                    "role": "Developer"
+                    "role": "Developer",
+                    "email": "o.hartwig@moselwal.de"
                 },
                 {
                     "name": "Patrick Schriner",
                     "email": "patrick.schriner@diemedialen.de"
                 }
             ],
-            "description": "GSB Metadata Cleaner",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_metadata_cleaner/-/tree/v1.3.3",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_metadata_cleaner/-/issues"
-            },
-            "time": "2024-05-21T10:21:47+00:00"
+            "description": "GSB Metadata Cleaner"
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "v1.4.0",
+            "version": "1.4.0",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_widgets.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
                 "reference": "36b140d70a23d502d9628defaf6a1e1d9b35a7e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_widgets/repository/archive.zip?sha=36b140d70a23d502d9628defaf6a1e1d9b35a7e0",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=36b140d70a23d502d9628defaf6a1e1d9b35a7e0",
                 "reference": "36b140d70a23d502d9628defaf6a1e1d9b35a7e0",
                 "shasum": ""
             },
@@ -2098,13 +2078,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "web-dir": ".composer",
+                    "extension-key": "gsb_widgets",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
+                },
                 "branch-alias": {
                     "dev-main": "1.x-dev"
-                },
-                "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "extension-key": "gsb_widgets",
-                    "web-dir": ".composer"
                 }
             },
             "autoload": {
@@ -2114,55 +2094,50 @@
                 }
             },
             "scripts": {
-                "composer:normalize": [
-                    "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
-                ],
-                "composer:psr-verify": [
-                    "@composer dumpautoload --optimize --strict-psr"
-                ],
-                "composer:validate": [
-                    "@composer validate --strict"
-                ],
                 "json:lint": [
                     "find . ! -path '*.composer/*' ! -path '*Build/*' ! -path '*node_modules/*' -name '*.json' | xargs -r php .composer/bin/jsonlint -q"
-                ],
-                "phpcs:analyze": [
-                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
                 ],
                 "phpcs:fix": [
                     "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --using-cache no --diff"
                 ],
+                "yaml:lint": [
+                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                ],
+                "phpcs:analyze": [
+                    "php .composer/bin/php-cs-fixer fix --config .php-cs-fixer.dist.php -v --dry-run --using-cache no --diff"
+                ],
                 "phpmd:analyze": [
                     "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml"
-                ],
-                "phpmd:generatebaseline": [
-                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
                 ],
                 "phpstan:analyze": [
                     "php .composer/bin/phpstan analyse Classes/ --no-progress"
                 ],
-                "phpstan:generatebaseline": [
-                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline"
-                ],
                 "typoscript:lint": [
                     "php .composer/bin/typoscript-lint -c .typoscript-lint.yml --ansi -n --fail-on-warnings -vvv Configuration/TypoScript"
                 ],
-                "yaml:lint": [
-                    "rm -rf Build/node_modules && find . -not -path './.composer/*' -not -path './Build/*' -name '*.yaml' -o -name '*.yml' | xargs -r php .composer/bin/yaml-lint"
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
+                "composer:normalize": [
+                    "@composer normalize --dry-run --no-check-lock"
+                ],
+                "composer:psr-verify": [
+                    "@composer dumpautoload --optimize --strict-psr"
+                ],
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
+                ],
+                "phpmd:generatebaseline": [
+                    "php .composer/bin/phpmd Classes/ text cleancode,codesize,controversial,design,naming,unusedcode --baseline-file phpmd.baseline.xml --generate-baseline"
+                ],
+                "phpstan:generatebaseline": [
+                    "php .composer/bin/phpstan analyse Classes/ --no-progress --generate-baseline"
                 ]
             },
             "license": [
                 "GPL-3.0-or-later"
             ],
-            "description": "GSB Widgets",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_widgets/-/tree/v1.4.0",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_widgets/-/issues"
-            },
-            "time": "2024-05-21T10:27:03+00:00"
+            "description": "GSB Widgets"
         },
         {
             "name": "lolli42/finediff",
@@ -10892,15 +10867,15 @@
         },
         {
             "name": "itzbund/captainhook-hooks",
-            "version": "v1.0.1",
+            "version": "1.0.1",
             "source": {
                 "type": "git",
-                "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks.git",
+                "url": "git@git.gsb-itzbund.de:gsb11/extensions/captainhook-hooks.git",
                 "reference": "80abb3d65c139769999b119744d6ed504e1b58f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fcaptainhook-hooks/repository/archive.zip?sha=80abb3d65c139769999b119744d6ed504e1b58f9",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/54/packages/composer/archives/itzbund/captainhook-hooks.zip?sha=80abb3d65c139769999b119744d6ed504e1b58f9",
                 "reference": "80abb3d65c139769999b119744d6ed504e1b58f9",
                 "shasum": ""
             },
@@ -10919,17 +10894,17 @@
                 }
             },
             "scripts": {
+                "composer:validate": [
+                    "@composer validate --strict"
+                ],
                 "composer:normalize": [
                     "@composer normalize --dry-run --no-check-lock"
-                ],
-                "composer:normalize:fix": [
-                    "@composer normalize --no-check-lock"
                 ],
                 "composer:psr-verify": [
                     "@composer dumpautoload --optimize --strict-psr"
                 ],
-                "composer:validate": [
-                    "@composer validate --strict"
+                "composer:normalize:fix": [
+                    "@composer normalize --no-check-lock"
                 ]
             },
             "license": [
@@ -10941,12 +10916,7 @@
                     "email": "thorsten.hersam@hakobu.de"
                 }
             ],
-            "description": "CaptainHook hooks for GSB11",
-            "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks/-/tree/v1.0.1",
-                "issues": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks/-/issues"
-            },
-            "time": "2024-03-01T08:51:08+00:00"
+            "description": "CaptainHook hooks for GSB11"
         },
         {
             "name": "jawira/case-converter",
