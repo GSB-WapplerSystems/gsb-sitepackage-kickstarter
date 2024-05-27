@@ -3,8 +3,9 @@
 # More info at https://github.com/italia/publiccode.yml
 
 publiccodeYmlVersion: '0.2'
-name: gsb_sitepackage
+name: Government Site Builder 11 - Extension:gsb_sitepackage
 applicationSuite: Government Site Builder 11
+logo: 'https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png'
 url: 'https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_sitepackage'
 releaseDate: '2024-05-07'
 developmentStatus: development
