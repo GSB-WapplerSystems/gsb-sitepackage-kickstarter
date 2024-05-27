@@ -67,7 +67,7 @@ You need a few things upfront:
 1. **Authenticate with GSB&nbsp;11 GitLab**
    ```sh
    composer config -g gitlab-domains git.gsb-itzbund.de && \
-   composer config -g repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/
+   composer config -g repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json
    ```
 
    Set user and password
