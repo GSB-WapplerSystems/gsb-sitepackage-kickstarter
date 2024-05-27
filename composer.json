@@ -49,12 +49,6 @@
         "typo3/coding-standards": "^0.7",
         "typo3/testing-framework": "dev-main"
     },
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://git.gsb-itzbund.de/api/v4/group/6/-/packages/composer/packages.json"
-        }
-    ],
     "autoload": {
         "psr-4": {
             "Itzbund\\GsbSitepackage\\": "Classes"
@@ -64,7 +58,7 @@
         "allow-plugins": true,
         "bin-dir": ".composer/bin",
         "gitlab-domains": [
-			"gitlab.opencode.de",
+            "gitlab.opencode.de",
             "git.itzbund.de"
         ],
         "gitlab-protocol": "https",
