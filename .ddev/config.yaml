@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 name: gsb-sitepackage
 type: typo3
 docroot: .build/public
@@ -17,7 +21,7 @@ use_dns_when_possible: true
 composer_version: "2"
 web_environment: []
 webimage_extra_packages: [cron, exiftool]
-nodejs_version: "16"
+nodejs_version: "20"
 
 # Key features of ddev's config.yaml:
 

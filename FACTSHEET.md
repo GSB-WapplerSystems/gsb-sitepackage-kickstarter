@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Tenant Factsheet
 The GSB 11 tenant factsheet is the first information point for the provision, configuration and customisation of the GSB 11.
 

@@ -10,3 +10,7 @@ include:
   - project: 'gsb11/gitlab-scripts'
     ref: main
     file: 'default-extension.yml'
+
+build:extension:backend:
+  before_script:
+    - composer config repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json
