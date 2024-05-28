@@ -100,7 +100,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ddev start
    ```
 
-1. **GSB&nbsp;11 GitLab only only! Add Additional Extension**
+1. **GSB&nbsp;11 GitLab only! Add Additional Extension**
 
    Template including "Styleguide des Bundes"
 
