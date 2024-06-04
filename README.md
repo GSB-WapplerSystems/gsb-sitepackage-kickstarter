@@ -10,7 +10,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://git.gsb-itzbund.de/gsb11extensions/gsb_core">
+  <a href="https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter">
     <img src="https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png?__blob=normal&v=1" alt="Logo" width="300">
   </a>
 
@@ -45,7 +45,7 @@ You need a few things upfront:
 
 ## Preparation if you use OpenCoDE
 
-1. **Authenticate with GSB&nbsp;11 GitLab**
+1. **Authenticate with OpenCoDE**
    ```sh
    composer config -g gitlab-domains gitlab.opencode.de && \
    composer config -g repositories.gsb-sitepackage vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git
@@ -100,7 +100,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ddev start
    ```
 
-1. **GSB&nbsp;11 GitLab only only! Add Additional Extension**
+1. **GSB&nbsp;11 GitLab only! Add Additional Extension**
 
    Template including "Styleguide des Bundes"
 
