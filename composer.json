@@ -69,6 +69,9 @@
         "typo3/cms": {
             "extension-key": "gsb_sitepackage",
             "web-dir": ".build/public"
+        },
+        "itzbund/gsb-core": {
+            "isSitePackage": true
         }
     },
     "scripts": {
