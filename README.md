@@ -182,6 +182,19 @@ TBD
 TBD
 -->
 
+## Notes
+
+For further information, please refer to the readmes of the extensions. A list of available extensions is included in the Mandate Factsheet.
+
+
+### Development
+
+Explanations about caching in GSB 11 and the CI/CD pipelines in development are stored in the GSB 11 GitLab documentation project.
+
+To successfully release a mandate version of GSB 11, the site package must be developed with trunk-based development, with `main` being the standard branch. A merge into `release` triggers a stable release. The branches `main` and `release` are mandatory.
+
+
+
 ## Contribute
 As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB&nbsp;11 happens mainly in the GSB&nbsp;11 TYPO3 extensions.
 
