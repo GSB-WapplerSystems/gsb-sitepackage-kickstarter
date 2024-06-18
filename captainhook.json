@@ -1,4 +1,7 @@
 {
+	"config": {
+		"bootstrap": ".composer/vendor/autoload.php"
+	},
 	"commit-msg": {
 		"enabled": true,
 		"actions": [
