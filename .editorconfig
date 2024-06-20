@@ -12,6 +12,10 @@ indent_size = 4
 insert_final_newline = true
 trim_trailing_whitespace = true
 
+# Settings for HTML files
+[*.html]
+indent_size = unset
+
 # TS/JS-Files
 [*.{ts,js}]
 indent_size = 2
@@ -60,7 +64,7 @@ indent_size = 2
 indent_style = tab
 
 # Ignore paths
-[{devops/chart/Chart.lock,README.md,LICENSE,LICENSES/**,CHANGELOG.md,FACTSHEET.md,Documentation/html_output/MERGED.html,public/fileadmin/**}]
+[{devops/chart/Chart.lock,README.md,LICENSE,LICENSES/**,CHANGELOG.md,FACTSHEET.md,Documentation/html_output/MERGED.html,public/fileadmin/**,Resources/Public/**}]
 charset = unset
 end_of_line = unset
 insert_final_newline = unset
