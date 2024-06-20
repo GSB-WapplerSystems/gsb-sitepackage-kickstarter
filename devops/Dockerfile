@@ -9,7 +9,7 @@
 #
 # You should have received a copy of the GNU General Public License along with this program; if not, write to the Free
 # Software Foundation, 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
-FROM registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.1@sha256:2c467b882b289394b841266f16a44321fa1ccb1e9854549509897b9406db7f0b
+FROM registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.2@sha256:4e22d69a4e9f6ced9180543d44b31f832fb0215dc227645dbb3b965ffd4eb33e
 
 ARG BUILD_VERSION
 ARG BUILD_DATE
