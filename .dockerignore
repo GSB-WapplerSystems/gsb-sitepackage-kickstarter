@@ -1,0 +1,10 @@
+*
+!config/
+!public/
+!var/
+!vendor/
+!Documentation/
+!LICENSE
+# TODO test whether composer.json and composer.lock is needed at runtime
+!composer.json
+!composer.lock

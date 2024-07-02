@@ -1,16 +1,12 @@
+---
 stages:
-  - build
   - lint
+  - clone
+  - prepare
+  - build-app
+  - build
   - test
-  - semver
   - release
-  - trigger
 
 include:
-  - project: 'gsb11/gitlab-scripts'
-    ref: main
-    file: 'default-extension.yml'
-
-build:extension:backend:
-  before_script:
-    - composer config repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json
+  - component: ${CI_SERVER_HOST}/gsb11/gitlab-ci-cd-components/gsb-site-package/build@1.4.0
