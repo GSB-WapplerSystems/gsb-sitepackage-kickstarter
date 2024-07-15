@@ -103,5 +103,11 @@
 		"phpstan:generatebaseline": "Generate baseline for PHPStan",
 		"typoscript:lint": "Lint TypoScript files",
 		"yaml:lint": "Lint YAML files"
+	},
+	"repositories": {
+		"63": {
+			"type": "composer",
+			"url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
+		}
 	}
 }
