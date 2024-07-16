@@ -14,7 +14,7 @@ FROM registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.8@sha256:699213d97
 ARG BUILD_VERSION
 ARG BUILD_DATE
 
-LABEL org.opencontainers.image.base.name="registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.0"
+LABEL org.opencontainers.image.base.name="registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.8"
 LABEL org.opencontainers.created="$BUILD_DATE"
 LABEL org.opencontainers.description="HTTPD Container GSB 11 (PHP 8.2 / Apache 2)"
 LABEL org.opencontainers.image.documentation="https://git.gsb-itzbund.de/gsb11/devops/images/gsb/gsb11"
