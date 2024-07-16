@@ -9,12 +9,12 @@
 #
 # You should have received a copy of the GNU General Public License along with this program; if not, write to the Free
 # Software Foundation, 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
-FROM registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.7@sha256:81ef940676125c95b6a2031cfb82ec50c6b0d15383c96fff48d67688ca047a84
+FROM registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.8@sha256:699213d97fcedd739e9c4336a3f23ac172fb038d344df10be8289bf0cf51a5e7
 
 ARG BUILD_VERSION
 ARG BUILD_DATE
 
-LABEL org.opencontainers.image.base.name="registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.0"
+LABEL org.opencontainers.image.base.name="registry.gsb-itzbund.de/gsb11/devops/images/gsb/base:1.1.8"
 LABEL org.opencontainers.created="$BUILD_DATE"
 LABEL org.opencontainers.description="HTTPD Container GSB 11 (PHP 8.2 / Apache 2)"
 LABEL org.opencontainers.image.documentation="https://git.gsb-itzbund.de/gsb11/devops/images/gsb/gsb11"

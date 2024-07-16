@@ -47,7 +47,8 @@ You need a few things upfront:
 
 1. **Authenticate with OpenCoDE**
    ```sh
-   composer config -g gitlab-domains gitlab.opencode.de && \
+   composer config -g gitlab-domains gitlab.opencode.de
+   composer config --unset repositories.63
    composer config -g repositories.gsb-sitepackage vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git
    composer config -g repositories.a11y-backend vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend.git
    composer config -g repositories.captainhook-hooks vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks.git
@@ -66,7 +67,7 @@ You need a few things upfront:
 
 1. **Authenticate with GSB&nbsp;11 GitLab**
    ```sh
-   composer config -g gitlab-domains git.gsb-itzbund.de && \
+   composer config -g gitlab-domains git.gsb-itzbund.de
    composer config -g repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json
    ```
 
