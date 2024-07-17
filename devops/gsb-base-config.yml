@@ -1,3 +1,0 @@
----
-# renovate: datasource=gitlab-tags depName=gsb11/gsb-base-config
-version: v3.29.1
