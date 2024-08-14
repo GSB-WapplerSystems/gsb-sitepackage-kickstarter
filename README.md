@@ -48,7 +48,6 @@ You need a few things upfront:
 1. **Authenticate with OpenCoDE**
    ```sh
    composer config -g gitlab-domains gitlab.opencode.de
-   composer config --unset repositories.63
    composer config -g repositories.gsb-sitepackage vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git
    composer config -g repositories.a11y-backend vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend.git
    composer config -g repositories.captainhook-hooks vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks.git
@@ -94,8 +93,28 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
 1. **Create GSB&nbsp;11 project**
    ```sh
    composer create-project itzbund/gsb-sitepackage gsb11-mandant && cd gsb11-mandant
-   ```
+   ``` 
+   **If this command fails, try this workaround.**
 
+    ```sh
+   cd gsb11-mandant
+   composer config --unset repositories.63
+   composer install
+   
+   ```
+   **OR**
+   remove the folowing from the composer.json
+      ```json
+       "repositories": {
+            "63": {
+                "type": "composer",
+                "url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
+            }
+        }
+   
+       
+    than run composer install
+   ``` 
 1. **Start local development environment**
    ```sh
    ddev start
