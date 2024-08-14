@@ -1,12 +1,4 @@
 ---
-stages:
-  - lint
-  - clone
-  - prepare
-  - build-app
-  - build
-  - test
-  - release
-
+stages: [lint, qa, clone, prepare, build-app, build, test, release]
 include:
-  - component: ${CI_SERVER_HOST}/gsb11/gitlab-ci-cd-components/gsb-site-package/build@2.3.32
+  - component: ${CI_SERVER_HOST}/gsb11/gitlab-ci-cd-components/gsb-site-package/build@2.4.22
