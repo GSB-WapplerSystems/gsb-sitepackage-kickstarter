@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "31d9a1b24cea30b882675b880250d96e",
+    "content-hash": "c77246086771b9f1b21aaa8fd050bb96",
     "packages": [
         {
             "name": "b13/container",
@@ -1481,16 +1481,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.11.0",
+            "version": "1.11.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "6c9c24a4b807dde84a3fb6c9c0a0ac116ea9e179"
+                "reference": "d315733055d3baf9365c14b32894817cf6608780"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=6c9c24a4b807dde84a3fb6c9c0a0ac116ea9e179",
-                "reference": "6c9c24a4b807dde84a3fb6c9c0a0ac116ea9e179",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=d315733055d3baf9365c14b32894817cf6608780",
+                "reference": "d315733055d3baf9365c14b32894817cf6608780",
                 "shasum": ""
             },
             "require": {
@@ -1618,16 +1618,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "2.7.0",
+            "version": "2.8.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "98dcd73d728a3f17c21ff97e1f0235d8040d4c3d"
+                "reference": "90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=98dcd73d728a3f17c21ff97e1f0235d8040d4c3d",
-                "reference": "98dcd73d728a3f17c21ff97e1f0235d8040d4c3d",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91",
+                "reference": "90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91",
                 "shasum": ""
             },
             "require": {
@@ -1796,16 +1796,16 @@
         },
         {
             "name": "itzbund/gsb-feusermanagement",
-            "version": "1.3.5",
+            "version": "1.3.6",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_feusermanagement.git",
-                "reference": "66db95d822a6483c4599f23bd929b25baeff4567"
+                "reference": "13be912c1f461d035c5b8c804073fa9d5abdd4ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=66db95d822a6483c4599f23bd929b25baeff4567",
-                "reference": "66db95d822a6483c4599f23bd929b25baeff4567",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/25/packages/composer/archives/itzbund/gsb-feusermanagement.zip?sha=13be912c1f461d035c5b8c804073fa9d5abdd4ef",
+                "reference": "13be912c1f461d035c5b8c804073fa9d5abdd4ef",
                 "shasum": ""
             },
             "require": {
@@ -1918,16 +1918,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.6",
+            "version": "1.3.7",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "833a58622c3dca1b8179d1bd68986beb72061542"
+                "reference": "bdf8a5efbeefa472bd594e67fb48e6d9cf0d410f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=833a58622c3dca1b8179d1bd68986beb72061542",
-                "reference": "833a58622c3dca1b8179d1bd68986beb72061542",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=bdf8a5efbeefa472bd594e67fb48e6d9cf0d410f",
+                "reference": "bdf8a5efbeefa472bd594e67fb48e6d9cf0d410f",
                 "shasum": ""
             },
             "require": {
@@ -2038,16 +2038,16 @@
         },
         {
             "name": "itzbund/gsb-widgets",
-            "version": "1.5.7",
+            "version": "1.5.8",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_widgets.git",
-                "reference": "24d72f275c9f93bd263faf75bceaf56b53a249eb"
+                "reference": "4d6e02d905f97c0bdcdbfdae730f8367c8b2b180"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=24d72f275c9f93bd263faf75bceaf56b53a249eb",
-                "reference": "24d72f275c9f93bd263faf75bceaf56b53a249eb",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/21/packages/composer/archives/itzbund/gsb-widgets.zip?sha=4d6e02d905f97c0bdcdbfdae730f8367c8b2b180",
+                "reference": "4d6e02d905f97c0bdcdbfdae730f8367c8b2b180",
                 "shasum": ""
             },
             "require": {
@@ -2280,16 +2280,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v4.19.3",
+            "version": "v4.19.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "220f5b3661e56ed118c37d6d4920fc14ef4d44d5"
+                "reference": "715f4d25e225bc47b293a8b997fe6ce99bf987d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/220f5b3661e56ed118c37d6d4920fc14ef4d44d5",
-                "reference": "220f5b3661e56ed118c37d6d4920fc14ef4d44d5",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/715f4d25e225bc47b293a8b997fe6ce99bf987d2",
+                "reference": "715f4d25e225bc47b293a8b997fe6ce99bf987d2",
                 "shasum": ""
             },
             "require": {
@@ -2330,9 +2330,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v4.19.3"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v4.19.4"
             },
-            "time": "2024-09-29T14:01:32+00:00"
+            "time": "2024-09-29T15:01:53+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
