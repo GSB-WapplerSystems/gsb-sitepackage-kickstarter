@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fb76df39a1b1f24f464587d183fa66c3",
+    "content-hash": "edc38eacdd7847e64dbf946b281c404a",
     "packages": [
         {
             "name": "b13/container",
@@ -13680,21 +13680,21 @@
         },
         {
             "name": "rector/rector",
-            "version": "1.2.5",
+            "version": "1.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "e98aa793ca3fcd17e893cfaf9103ac049775d339"
+                "reference": "6ca85da28159dbd3bb36211c5104b7bc91278e99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/e98aa793ca3fcd17e893cfaf9103ac049775d339",
-                "reference": "e98aa793ca3fcd17e893cfaf9103ac049775d339",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/6ca85da28159dbd3bb36211c5104b7bc91278e99",
+                "reference": "6ca85da28159dbd3bb36211c5104b7bc91278e99",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.2|^8.0",
-                "phpstan/phpstan": "^1.12.2"
+                "phpstan/phpstan": "^1.12.5"
             },
             "conflict": {
                 "rector/rector-doctrine": "*",
@@ -13727,7 +13727,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/1.2.5"
+                "source": "https://github.com/rectorphp/rector/tree/1.2.6"
             },
             "funding": [
                 {
@@ -13735,7 +13735,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-08T17:43:24+00:00"
+            "time": "2024-10-03T08:56:44+00:00"
         },
         {
             "name": "saschaegerer/phpstan-typo3",
@@ -15214,16 +15214,16 @@
         },
         {
             "name": "ssch/typo3-rector",
-            "version": "v2.8.0",
+            "version": "v2.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sabbelasichon/typo3-rector.git",
-                "reference": "1f43fc631dd653ae6a6b6de5098cd8cb0234b067"
+                "reference": "2fdea7cab8a0f7742d2a1f6ac280457002c4b4ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/1f43fc631dd653ae6a6b6de5098cd8cb0234b067",
-                "reference": "1f43fc631dd653ae6a6b6de5098cd8cb0234b067",
+                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/2fdea7cab8a0f7742d2a1f6ac280457002c4b4ce",
+                "reference": "2fdea7cab8a0f7742d2a1f6ac280457002c4b4ce",
                 "shasum": ""
             },
             "require": {
@@ -15326,7 +15326,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-30T15:39:40+00:00"
+            "time": "2024-10-04T13:49:37+00:00"
         },
         {
             "name": "symfony/css-selector",
@@ -15880,10 +15880,10 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
+    "platform": {},
+    "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }
