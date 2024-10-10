@@ -47,7 +47,7 @@
 		"ssch/typo3-rector": "2.9.2",
 		"symfony/yaml": "7.1.5",
 		"typo3/coding-standards": "0.8.0",
-		"typo3/testing-framework": "8.2.2"
+		"typo3/testing-framework": "8.2.3"
 	},
 	"autoload": {
 		"psr-4": {
