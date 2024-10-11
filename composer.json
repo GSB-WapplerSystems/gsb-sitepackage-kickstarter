@@ -49,6 +49,12 @@
 		"typo3/coding-standards": "0.8.0",
 		"typo3/testing-framework": "8.2.3"
 	},
+	"repositories": {
+		"63": {
+			"type": "composer",
+			"url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
+		}
+	},
 	"autoload": {
 		"psr-4": {
 			"Itzbund\\GsbSitepackage\\": "Classes"
@@ -66,12 +72,12 @@
 		"vendor-dir": ".composer/vendor"
 	},
 	"extra": {
+		"itzbund/gsb-core": {
+			"isSitePackage": true
+		},
 		"typo3/cms": {
 			"extension-key": "gsb_sitepackage",
 			"web-dir": ".build/public"
-		},
-		"itzbund/gsb-core": {
-			"isSitePackage": true
 		}
 	},
 	"scripts": {
@@ -103,11 +109,5 @@
 		"phpstan:generatebaseline": "Generate baseline for PHPStan",
 		"typoscript:lint": "Lint TypoScript files",
 		"yaml:lint": "Lint YAML files"
-	},
-	"repositories": {
-		"63": {
-			"type": "composer",
-			"url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
-		}
 	}
 }
