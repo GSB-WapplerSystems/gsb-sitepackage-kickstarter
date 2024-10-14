@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "caba46f31241084b2d994fdf18c6e704",
+    "content-hash": "f29bd36953d2ebc27ee42b935d8af357",
     "packages": [
         {
             "name": "b13/container",
@@ -1618,16 +1618,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "2.8.0",
+            "version": "2.8.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91"
+                "reference": "c6444865547705c9ef91c4a349cc34a3ff551cdd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91",
-                "reference": "90102c071b6a99c58c3b00bf70e9dc9a3f0d1c91",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=c6444865547705c9ef91c4a349cc34a3ff551cdd",
+                "reference": "c6444865547705c9ef91c4a349cc34a3ff551cdd",
                 "shasum": ""
             },
             "require": {
@@ -1641,7 +1641,7 @@
                 "typo3/cms-backend": "^12.4",
                 "typo3/cms-belog": "^12.4",
                 "typo3/cms-beuser": "^12.4",
-                "typo3/cms-core": "12.4.16 || 12.4.19 || 12.4.20",
+                "typo3/cms-core": "^12.4",
                 "typo3/cms-dashboard": "^12.4",
                 "typo3/cms-extbase": "^12.4",
                 "typo3/cms-extensionmanager": "^12.4",
@@ -2511,16 +2511,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "1.32.0",
+            "version": "1.33.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "6ca22b154efdd9e3c68c56f5d94670920a1c19a4"
+                "reference": "82a311fd3690fb2bf7b64d5c98f912b3dd746140"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/6ca22b154efdd9e3c68c56f5d94670920a1c19a4",
-                "reference": "6ca22b154efdd9e3c68c56f5d94670920a1c19a4",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/82a311fd3690fb2bf7b64d5c98f912b3dd746140",
+                "reference": "82a311fd3690fb2bf7b64d5c98f912b3dd746140",
                 "shasum": ""
             },
             "require": {
@@ -2552,9 +2552,9 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/1.32.0"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/1.33.0"
             },
-            "time": "2024-09-26T07:23:32+00:00"
+            "time": "2024-10-13T11:25:22+00:00"
         },
         {
             "name": "pixelant/interest",
