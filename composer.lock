@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "57a76d204b17adae2c3b7452e6b3e7f0",
+    "content-hash": "fe9da7270d2d7936ed3e3d3d855abe53",
     "packages": [
         {
             "name": "b13/container",
@@ -2527,20 +2527,19 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "35b11c6721cfd0cb63898b0a6b1141b9a34c30d5"
+                "reference": "40a8338638da605da6849fe31fbbfb5e16c750d9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=35b11c6721cfd0cb63898b0a6b1141b9a34c30d5",
-                "reference": "35b11c6721cfd0cb63898b0a6b1141b9a34c30d5",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=40a8338638da605da6849fe31fbbfb5e16c750d9",
+                "reference": "40a8338638da605da6849fe31fbbfb5e16c750d9",
                 "shasum": ""
             },
             "require": {
-                "b13/container": "^2.3",
                 "b13/host-variants": "^1.2",
                 "b13/permission-sets": "^0.1",
                 "cweagans/composer-patches": "^1.7",
@@ -2594,6 +2593,7 @@
             },
             "suggest": {
                 "itzbund/gsb-distribution": "Imports demo content and pages.",
+                "itzbund/gsb-feusermanagement": "Contains the front-end user administration.",
                 "itzbund/gsb-frontend": "Contains the style guide incl. necessary fonts. Only available for the federal administration!",
                 "itzbund/gsb-solr": "Search incl. specially customised indexer. Is required if a search or dynamic list is to be used on the page.",
                 "itzbund/gsb-widgets": "Widgets for the backend dashboard.",
