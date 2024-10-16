@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "09eb61378bdc6743b3a1cd13ecb946ee",
+    "content-hash": "f54fb2ece53cdf4cc81bd8315d537b3e",
     "packages": [
         {
             "name": "b13/container",
@@ -15079,16 +15079,16 @@
         },
         {
             "name": "ssch/typo3-rector",
-            "version": "v2.10.0",
+            "version": "v2.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sabbelasichon/typo3-rector.git",
-                "reference": "acef33234cf4660e6f008ea36e56d5913def5a5b"
+                "reference": "7193380a96e5dc99a4b1ef97961f27d931b07854"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/acef33234cf4660e6f008ea36e56d5913def5a5b",
-                "reference": "acef33234cf4660e6f008ea36e56d5913def5a5b",
+                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/7193380a96e5dc99a4b1ef97961f27d931b07854",
+                "reference": "7193380a96e5dc99a4b1ef97961f27d931b07854",
                 "shasum": ""
             },
             "require": {
@@ -15191,7 +15191,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-15T20:55:01+00:00"
+            "time": "2024-10-15T23:53:20+00:00"
         },
         {
             "name": "symfony/css-selector",
