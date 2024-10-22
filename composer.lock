@@ -4,44 +4,43 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "349b2a901cc41c3aa3949119a846f9a0",
+    "content-hash": "146f504b2f35de285cc2fafb19a11a9a",
     "packages": [
         {
             "name": "b13/container",
-            "version": "2.3.6",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/b13/container.git",
-                "reference": "abaab9486ccc2a145080d2c604510aec3421914a"
+                "reference": "e7960d15cd005b1a620eaa98ef6e52b81e3e299b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/b13/container/zipball/abaab9486ccc2a145080d2c604510aec3421914a",
-                "reference": "abaab9486ccc2a145080d2c604510aec3421914a",
+                "url": "https://api.github.com/repos/b13/container/zipball/e7960d15cd005b1a620eaa98ef6e52b81e3e299b",
+                "reference": "e7960d15cd005b1a620eaa98ef6e52b81e3e299b",
                 "shasum": ""
             },
             "require": {
-                "doctrine/dbal": "~2.13.1 || ~3.4",
-                "typo3/cms-backend": "^11.5 || ^12.4 || ^10.4"
+                "typo3/cms-backend": "^11.5 || ^12.4 || ^13.4"
             },
             "replace": {
                 "typo3-ter/container": "self.version"
             },
             "require-dev": {
                 "b13/container-example": "dev-master",
-                "codeception/codeception": "^5.0 || ^4.1",
-                "codeception/module-asserts": "^3.0 || ^1.0",
-                "codeception/module-db": "^3.0 || ^1.0",
-                "codeception/module-webdriver": "^3.1 || ^1.0",
-                "friendsofphp/php-cs-fixer": "~3.9.0",
-                "ichhabrecht/content-defender": "^3.2",
-                "phpstan/phpstan": "^1.4.8",
-                "typo3/cms-fluid-styled-content": "^11.5 || ^12.4",
-                "typo3/cms-info": "^11.5 || ^12.4",
-                "typo3/cms-install": "^11.5 || ^12.4",
-                "typo3/cms-workspaces": "^11.5 || ^12.4",
-                "typo3/coding-standards": "^0.5.0",
-                "typo3/testing-framework": "^7"
+                "codeception/codeception": "^4.1 || ^5.1",
+                "codeception/module-asserts": "^1.0 || ^3.0",
+                "codeception/module-db": "^1.0 || ^3.1",
+                "codeception/module-webdriver": "^1.0 || ^4.0",
+                "friendsofphp/php-cs-fixer": "^3.51",
+                "phpstan/phpstan": "^1.10",
+                "phpunit/phpunit": "9.6 || ^10.5",
+                "typo3/cms-fluid-styled-content": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-info": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-install": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-workspaces": "^11.5 || ^12.4 || ^13.4",
+                "typo3/coding-standards": "^0.5.5",
+                "typo3/testing-framework": "^7.0 || ^8.0"
             },
             "type": "typo3-cms-extension",
             "extra": {
@@ -65,9 +64,9 @@
             "homepage": "https://b13.com",
             "support": {
                 "issues": "https://github.com/b13/container/issues",
-                "source": "https://github.com/b13/container/tree/2.3.6"
+                "source": "https://github.com/b13/container/tree/3.0.0"
             },
-            "time": "2024-03-28T17:28:19+00:00"
+            "time": "2024-10-15T13:55:52+00:00"
         },
         {
             "name": "b13/host-variants",
@@ -1240,16 +1239,16 @@
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.0.3",
+            "version": "2.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "6ea8dd08867a2a42619d65c3deb2c0fcbf81c8f8"
+                "reference": "f9c436286ab2892c7db7be8c8da4ef61ccf7b455"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/6ea8dd08867a2a42619d65c3deb2c0fcbf81c8f8",
-                "reference": "6ea8dd08867a2a42619d65c3deb2c0fcbf81c8f8",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/f9c436286ab2892c7db7be8c8da4ef61ccf7b455",
+                "reference": "f9c436286ab2892c7db7be8c8da4ef61ccf7b455",
                 "shasum": ""
             },
             "require": {
@@ -1303,7 +1302,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.0.3"
+                "source": "https://github.com/guzzle/promises/tree/2.0.4"
             },
             "funding": [
                 {
@@ -1319,7 +1318,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-07-18T10:29:17+00:00"
+            "time": "2024-10-17T10:06:22+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
@@ -1736,16 +1735,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.11.1",
+            "version": "1.12.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "8d34f68c30a61ed2b7ad6912ae8bdd6193b74e1f"
+                "reference": "5befcad89cf543a00acbf7495d30785c68d779d4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=8d34f68c30a61ed2b7ad6912ae8bdd6193b74e1f",
-                "reference": "8d34f68c30a61ed2b7ad6912ae8bdd6193b74e1f",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=5befcad89cf543a00acbf7495d30785c68d779d4",
+                "reference": "5befcad89cf543a00acbf7495d30785c68d779d4",
                 "shasum": ""
             },
             "require": {
@@ -1873,16 +1872,16 @@
         },
         {
             "name": "itzbund/gsb-clustered-caching",
-            "version": "1.2.1",
+            "version": "1.2.2",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_clustered_caching.git",
-                "reference": "8f3e8aa6f910fdd69c43edae5076db805ed30337"
+                "reference": "fdcf7e486f7fc7d96533821305033063f41a38c5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=8f3e8aa6f910fdd69c43edae5076db805ed30337",
-                "reference": "8f3e8aa6f910fdd69c43edae5076db805ed30337",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=fdcf7e486f7fc7d96533821305033063f41a38c5",
+                "reference": "fdcf7e486f7fc7d96533821305033063f41a38c5",
                 "shasum": ""
             },
             "require": {
@@ -1989,20 +1988,20 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "2.8.1",
+            "version": "2.9.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "c6444865547705c9ef91c4a349cc34a3ff551cdd"
+                "reference": "b1721c618f52ca844aaf757e1ed72e422e279c58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=c6444865547705c9ef91c4a349cc34a3ff551cdd",
-                "reference": "c6444865547705c9ef91c4a349cc34a3ff551cdd",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=b1721c618f52ca844aaf757e1ed72e422e279c58",
+                "reference": "b1721c618f52ca844aaf757e1ed72e422e279c58",
                 "shasum": ""
             },
             "require": {
-                "b13/container": "^2.3",
+                "b13/container": "^3.0",
                 "b13/permission-sets": "^0.1",
                 "ichhabrecht/content-defender": "^3.4.0",
                 "php": "^8.1",
@@ -2167,16 +2166,16 @@
         },
         {
             "name": "itzbund/gsb-csp",
-            "version": "1.0.8",
+            "version": "1.0.9",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_csp.git",
-                "reference": "56d6a04e66773e0c7b8f1cf6049809b29c09c059"
+                "reference": "bd84e7b0d2f64e7b665cbc3d0dbeb787dd85b55e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=56d6a04e66773e0c7b8f1cf6049809b29c09c059",
-                "reference": "56d6a04e66773e0c7b8f1cf6049809b29c09c059",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=bd84e7b0d2f64e7b665cbc3d0dbeb787dd85b55e",
+                "reference": "bd84e7b0d2f64e7b665cbc3d0dbeb787dd85b55e",
                 "shasum": ""
             },
             "require": {
@@ -2291,16 +2290,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.7",
+            "version": "1.3.8",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "c0757d634624bef9a3ce08e7820a2a4c6aa98367"
+                "reference": "c70a15d191b29bc9b7f9c045cb3867d48626eb40"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=c0757d634624bef9a3ce08e7820a2a4c6aa98367",
-                "reference": "c0757d634624bef9a3ce08e7820a2a4c6aa98367",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=c70a15d191b29bc9b7f9c045cb3867d48626eb40",
+                "reference": "c70a15d191b29bc9b7f9c045cb3867d48626eb40",
                 "shasum": ""
             },
             "require": {
@@ -2411,16 +2410,16 @@
         },
         {
             "name": "itzbund/gsb-nginx-proxy",
-            "version": "1.2.6",
+            "version": "1.2.7",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_nginx_proxy.git",
-                "reference": "1959223b38f9b81bf74c3bc9df9eeb1cc03a1af7"
+                "reference": "2c3cb5cea36036a42ebae1053d230320cbaf9e09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=1959223b38f9b81bf74c3bc9df9eeb1cc03a1af7",
-                "reference": "1959223b38f9b81bf74c3bc9df9eeb1cc03a1af7",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=2c3cb5cea36036a42ebae1053d230320cbaf9e09",
+                "reference": "2c3cb5cea36036a42ebae1053d230320cbaf9e09",
                 "shasum": ""
             },
             "require": {
@@ -2527,16 +2526,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.2.1",
+            "version": "1.2.2",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "40a8338638da605da6849fe31fbbfb5e16c750d9"
+                "reference": "3c307ff7797ce626eafb660d173969b3049a8993"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=40a8338638da605da6849fe31fbbfb5e16c750d9",
-                "reference": "40a8338638da605da6849fe31fbbfb5e16c750d9",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=3c307ff7797ce626eafb660d173969b3049a8993",
+                "reference": "3c307ff7797ce626eafb660d173969b3049a8993",
                 "shasum": ""
             },
             "require": {
@@ -2548,7 +2547,7 @@
                 "ichhabrecht/content-defender": "^3.4.0",
                 "itzbund/a11y-backend": "^1.10",
                 "itzbund/gsb-clustered-caching": "^1.1",
-                "itzbund/gsb-core": "^2.8",
+                "itzbund/gsb-core": "^2.9",
                 "itzbund/gsb-csp": "^1.0",
                 "itzbund/gsb-metadata-cleaner": "^1.3",
                 "itzbund/gsb-nginx-proxy": "^1.2",
@@ -6759,21 +6758,21 @@
         },
         {
             "name": "typo3/class-alias-loader",
-            "version": "v1.1.4",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3/class-alias-loader.git",
-                "reference": "f6fc1f5fb04c42195e8e663b43aced4919ef318f"
+                "reference": "cf2aebabe1886474da7194e1531900039263b3e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3/class-alias-loader/zipball/f6fc1f5fb04c42195e8e663b43aced4919ef318f",
-                "reference": "f6fc1f5fb04c42195e8e663b43aced4919ef318f",
+                "url": "https://api.github.com/repos/TYPO3/class-alias-loader/zipball/cf2aebabe1886474da7194e1531900039263b3e0",
+                "reference": "cf2aebabe1886474da7194e1531900039263b3e0",
                 "shasum": ""
             },
             "require": {
                 "composer-plugin-api": "^1.0 || ^2.0",
-                "php": ">=5.3.7"
+                "php": ">=7.1"
             },
             "replace": {
                 "helhum/class-alias-loader": "*"
@@ -6815,9 +6814,9 @@
             ],
             "support": {
                 "issues": "https://github.com/TYPO3/class-alias-loader/issues",
-                "source": "https://github.com/TYPO3/class-alias-loader/tree/v1.1.4"
+                "source": "https://github.com/TYPO3/class-alias-loader/tree/v1.2.0"
             },
-            "time": "2022-08-07T14:48:42+00:00"
+            "time": "2024-10-11T08:11:39+00:00"
         },
         {
             "name": "typo3/cms-adminpanel",
