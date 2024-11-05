@@ -11,25 +11,33 @@ SPDX-License-Identifier: GPL-3.0-or-later
 <br />
 <div align="center">
   <a href="https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter">
-    <img src="https://produkt.gsb.bund.de/SiteGlobals/Frontend/Images/logo.png?__blob=normal&v=1" alt="Logo" width="300">
+    <img src="https://www.itzbund.de/SiteGlobals/Frontend/Images/logo.svg?__blob=normal&v=18" alt="Logo" width="300">
   </a>
-
-<h3 align="center">GSB&nbsp;11 Sitepackage Kickstarter</h3>
-
   <p align="center">
-    Jumpstart your GSB&nbsp;11 powered tenant development.
-    <br>
-    <br>
-    <a href="https://demo.gsb-itzbund.de/">See the Demo</a>
-    <small><small>(you'll need a username & password)</small></small>
+    Jumpstart your GSB11 powered tenant development.
   </p>
 </div>
 
-## About
-The **GSB Sitepackage Kickstarter** will help you to get started with GSB&nbsp;11 tenant development. After completing the steps below, you will have a local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
+# GSB11 Sitepackage Kickstarter
+The **GSB11 Sitepackage Kickstarter** will help you to get started with GSB11 tenant development. After completing the steps below, you will have a local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
+
+## What do I get?
+
+The purpose of the GSB11 Sitepackage Kickstarter is to provide developers with an easy entry into tenant development according to Option 2. See [Tenant Factsheet](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md).
+
+Included after a successful setup are the core components of GSB11:
+- Basic configuration and core development components (gsb-core)
+- Accessibility improvements through a11y_backend
+- Enhanced user management and security adjustments (gsb-feusermanagement)
+- Prevention of phishing by removing metadata when uploading files (gsb-metadata-cleaner)
+- Display of favorites on the dashboard through gsb-widgets
+
+## What is missing?
+
+The accessible frontend according to the federal style guide (gsb_frontend) is not published and is only accessible to authorities. Access can be requested at https://produkt.gsb.bund.de/kontakt. Pre-filled pages with showcases on how certain content is managed gsb_destribution.
 
 ## Tenant Factsheet
-Please have a first look into the [Tenant Factsheet](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md) upfront and use it as a reference for all questions regarding your tenant GSB 11 project.
+Please have a first look into the [Tenant Factsheet](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md) upfront and use it as a reference for all questions regarding your tenant GSB11 project.
 
 ## Prerequisites
 You need a few things upfront:
@@ -37,13 +45,9 @@ You need a few things upfront:
 - [ddev][ddev-url] installed on your computer
 - php version 8.2 installed on your computer including the [required extensions][typo3-requirements-url]
 - [composer][composer-url] installed on your computer
-- Login details (Username, Password) to GSB&nbsp;11 GitLab or OpenCoDE
-- (GSB&nbsp;11 GitLab only) Deploy token (Username, Password) to GSB&nbsp;11 GitLab
-- (GSB&nbsp;11 GitLab only) [SSH key setup][gitlab-ssh-url] to communicate with GitLab
-- (GSB&nbsp;11 GitLab only / tenant development only) Git remote address for your own tenant sitepackage Git repository
+- Login details (Username, Password) to OpenCoDE
 
-
-## Preparation if you use OpenCoDE
+## Preparation
 
 1. **Authenticate with OpenCoDE**
    ```sh
@@ -62,35 +66,22 @@ You need a few things upfront:
    composer config -g gitlab-token.gitlab.opencode.de <PASSWORD>
    ```
 
-## Preparation if you use git.gsb-itzbund.de
-
-1. **Authenticate with GSB&nbsp;11 GitLab**
-   ```sh
-   composer config -g gitlab-domains git.gsb-itzbund.de
-   composer config -g repositories.63 composer https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json
-   ```
-
-   Set user and password
-   ```sh
-   composer config -g gitlab-token.git.gsb-itzbund.de <PASSWORD>
-   ```
-
 ## Installation
 
----
-**NOTE**
 
-We use Linux and macOS in our team, so the Windows setup may not work without errors.
+> **NOTE**
+>
+> - We use Linux and macOS in our team, so the Windows setup may not work without errors.
+>
+> - If you are developing on Windows, use ddev in WSL2 and enter the following commands in the Linux shell.
+>
+> - If you notice an error, please [contribute](#contribute) your solution.
 
-If you are developing on Windows, use ddev in WSL2 and enter the following commands in the Linux shell.
 
-If you notice an error, please [contribute](#contribute) your solution.
 
----
+Follow the steps to set up a GSB11 website with this sitepackage as a composer root package.
 
-Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a composer root package.
-
-1. **Create GSB&nbsp;11 project**
+1. **Create GSB11 project**
    ```sh
    composer create-project itzbund/gsb-sitepackage gsb11-mandant && cd gsb11-mandant
    ``` 
@@ -119,22 +110,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ```sh
    ddev start
    ```
-
-1. **GSB&nbsp;11 GitLab only! Add Additional Extension**
-
-   Template including "Styleguide des Bundes"
-
-    ```sh
-    composer require itzbund/gsb-frontend
-    ```
-
-   Demo Content
-
-    ```sh
-    composer require itzbund/gsb-distribution
-    ```
-
-1. **Install GSB&nbsp;11**
+1. **Install GSB11**
    ```sh
    ddev exec cp .composer/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
    ddev exec .composer/bin/typo3 setup --force \
@@ -152,7 +128,8 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    --project-name="GSB11" \
    --create-site="https://gsb-sitepackage.ddev.site"
    ```
-   > NOTICE:
+   > **NOTE**
+   >
    > This configuration is used exclusively in the local development environment.
    > **The configuration is discarded in the deployment process!**
    > Please use a secure password
@@ -162,7 +139,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ddev exec .composer/bin/typo3 extension:setup
    ```
 
-   **GSB&nbsp;11 GitLab only! (optional)** You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
+   **GSB11 GitLab only! (optional)** You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
    ```sh
    ddev composer remove itzbund/gsb-distribution
    ```
@@ -179,9 +156,11 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    ```sh
    ddev launch /typo3
    ```
-   > NOTICE: You defined Username and Password in step 4 "Install GSB 11".
+   > NOTE
+   >
+   > You defined Username and Password in step 4 "Install GSB11".
 
-1. **GSB&nbsp;11 GitLab only! Initialize Git and add remote repository**
+1. **GSB11 GitLab only! Initialize Git and add remote repository**
    ```sh
    git init --initial-branch=main
    git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<NAME OF YOUR TENANT SITEPACKAGE REPOSITORY>
@@ -190,7 +169,7 @@ Follow the steps to set up a GSB&nbsp;11 website with this sitepackage as a comp
    git push --set-upstream origin main
    ```
 
-1. **Configure your GSB&nbsp;11 tenant** 🚀
+1. **Configure your GSB11 tenant** 🚀
 
 <!--
 1. **Login into the editor backend**
@@ -202,21 +181,17 @@ TBD
 TBD
 -->
 
-## Notes
+## Additional details
 
 For further information, please refer to the readmes of the extensions. A list of available extensions is included in the Mandate Factsheet.
-
-
 ### Development
+Explanations about caching in GSB11 and the CI/CD pipelines in development are stored in the GSB11 GitLab documentation project.
 
-Explanations about caching in GSB 11 and the CI/CD pipelines in development are stored in the GSB 11 GitLab documentation project.
-
-To successfully release a mandate version of GSB 11, the site package must be developed with trunk-based development, with `main` being the standard branch. A merge into `release` triggers a stable release. The branches `main` and `release` are mandatory.
-
+To successfully release a mandate version of GSB11, the site package must be developed with trunk-based development, with `main` being the standard branch. A merge into `release` triggers a stable release. The branches `main` and `release` are mandatory.
 
 
 ## Contribute
-As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB&nbsp;11 happens mainly in the GSB&nbsp;11 TYPO3 extensions.
+As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB11 happens mainly in the GSB11 TYPO3 extensions.
 
 To get started, have a look at our [detailed contribution walkthrough](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md).
 
@@ -225,4 +200,4 @@ To get started, have a look at our [detailed contribution walkthrough](https://g
 [composer-url]: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
 [ddev-url]: https://ddev.readthedocs.io/en/stable/
 [gitlab-ssh-url]: https://docs.gitlab.com/ee/user/ssh.html
-[typo3-requirements-url]: https://docs.typo3.org/m/typo3/tutorial-getting-started/12.4/en-us/SystemRequirements/Index.html
+[typo3-requirements-url]: https://get.typo3.org/version/12#system-requirements
