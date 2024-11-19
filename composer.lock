@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "841f5249569ea2caccb1f5d46a66e672",
+    "content-hash": "a5a03fbda72f31fc23b7b54d121524eb",
     "packages": [
         {
             "name": "b13/container",
@@ -2290,16 +2290,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.9",
+            "version": "1.3.10",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "9dd37b0ea431519bed41efc4edb492624753a16d"
+                "reference": "87c36317e97b94cb78a6fa704379928bc18ed2dd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=9dd37b0ea431519bed41efc4edb492624753a16d",
-                "reference": "9dd37b0ea431519bed41efc4edb492624753a16d",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=87c36317e97b94cb78a6fa704379928bc18ed2dd",
+                "reference": "87c36317e97b94cb78a6fa704379928bc18ed2dd",
                 "shasum": ""
             },
             "require": {
@@ -2526,16 +2526,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.3.0",
+            "version": "1.3.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "4cb6a5f1ebd5a8939bb1bee59a7f0386c417b4a0"
+                "reference": "88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=4cb6a5f1ebd5a8939bb1bee59a7f0386c417b4a0",
-                "reference": "4cb6a5f1ebd5a8939bb1bee59a7f0386c417b4a0",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd",
+                "reference": "88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd",
                 "shasum": ""
             },
             "require": {
