@@ -59,6 +59,13 @@ You need a few things upfront:
    composer config -g repositories.gsb-feusermanagement vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_feusermanagement.git
    composer config -g repositories.gsb-metadata-cleaner vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_metadata_cleaner.git
    composer config -g repositories.gsb-widgets vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_widgets.git
+   composer config -g repositories.itzbund_mandatory vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/itzbund_mandatory.git
+   composer config -g repositories.gsb_solr vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_solr.git
+   composer config -g repositories.gsb_clustered_caching vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_clustered_caching.git
+   composer config -g repositories.gsb-csp vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-csp.git
+   composer config -g repositories.gsb-ngninx-proxy vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-ngninx-proxy.git
+   composer config -g repositories.siteconfig_impexp vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp.git
+
    ```
 
    Set user and password (use your personal access token as password)
@@ -83,13 +90,14 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
 
 1. **Create GSB11 project**
    ```sh
-   composer create-project itzbund/gsb-sitepackage gsb11-mandant && cd gsb11-mandant
+   git clone https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git gsb11-mandant && cd gsb11-mandant
    ``` 
    **If this command fails, try this workaround.**
 
     ```sh
    cd gsb11-mandant
    composer config --unset repositories.63
+   rm composer.lock
    composer install
    
    ```
@@ -102,10 +110,9 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
                 "url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
             }
         }
-   
-       
-    than run composer install
    ``` 
+    than run composer install
+    
 1. **Start local development environment**
    ```sh
    ddev start
@@ -139,16 +146,13 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
    ddev exec .composer/bin/typo3 extension:setup
    ```
 
-   **GSB11 GitLab only! (optional)** You can remove the Distribution Extension. The dummy content (page tree and files) is already loaded. The extension is now obsolete.
-   ```sh
-   ddev composer remove itzbund/gsb-distribution
-   ```
+   
 
 1. **Launch project**
    ```sh
    ddev launch
    ```
-
+you may need to configure $GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] to gsb-sitepackage.ddev.site
 1. **Login Backend**
 
    Visit https://gsb-sitepackage.ddev.site/typo3 in your browser
