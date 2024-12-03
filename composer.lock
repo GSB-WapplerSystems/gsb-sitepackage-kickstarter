@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b4ef7559eb2ee357d530923b5a0898c4",
+    "content-hash": "eb4aa7d1b1194901a9e18b5b2ffe4de0",
     "packages": [
         {
             "name": "b13/container",
-            "version": "3.1.0",
+            "version": "3.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/b13/container.git",
-                "reference": "f8a3c91880214a71f7bbeafec48b393fe0751e51"
+                "reference": "2c785b45d57d7cb088be15e5ed29cb1b78ce9aac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/b13/container/zipball/f8a3c91880214a71f7bbeafec48b393fe0751e51",
-                "reference": "f8a3c91880214a71f7bbeafec48b393fe0751e51",
+                "url": "https://api.github.com/repos/b13/container/zipball/2c785b45d57d7cb088be15e5ed29cb1b78ce9aac",
+                "reference": "2c785b45d57d7cb088be15e5ed29cb1b78ce9aac",
                 "shasum": ""
             },
             "require": {
@@ -45,10 +45,10 @@
             "type": "typo3-cms-extension",
             "extra": {
                 "typo3/cms": {
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
-                    "web-dir": ".Build/Web",
                     "app-dir": ".Build",
-                    "extension-key": "container"
+                    "web-dir": ".Build/Web",
+                    "extension-key": "container",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
                 }
             },
             "autoload": {
@@ -64,9 +64,9 @@
             "homepage": "https://b13.com",
             "support": {
                 "issues": "https://github.com/b13/container/issues",
-                "source": "https://github.com/b13/container/tree/3.1.0"
+                "source": "https://github.com/b13/container/tree/3.1.1"
             },
-            "time": "2024-11-08T16:27:00+00:00"
+            "time": "2024-11-28T16:52:16+00:00"
         },
         {
             "name": "b13/host-variants",
@@ -1658,49 +1658,44 @@
         },
         {
             "name": "ichhabrecht/content-defender",
-            "version": "3.4.3",
+            "version": "3.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/IchHabRecht/content_defender.git",
-                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099"
+                "reference": "54d2a177ef48b81e4773d95561c6d5c0288147cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/50b072c8477d779aac00ebc10d6b52d8edfd9099",
-                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099",
+                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/54d2a177ef48b81e4773d95561c6d5c0288147cc",
+                "reference": "54d2a177ef48b81e4773d95561c6d5c0288147cc",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.4 || ^8.0",
-                "typo3/cms-backend": "^10.4 || ^11.5 || ^12.4",
-                "typo3/cms-core": "^10.4 || ^11.5 || ^12.4"
-            },
-            "conflict": {
-                "psr/container": "<1.1",
-                "typo3/testing-framework": ">=7.0.0 <7.0.4"
+                "php": "^8.1",
+                "typo3/cms-backend": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-core": "^11.5 || ^12.4 || ^13.4"
             },
             "replace": {
                 "typo3-ter/content-defender": "self.version"
             },
             "require-dev": {
-                "doctrine/dbal": "^2.11 || ^3.8",
                 "php-parallel-lint/php-parallel-lint": "^1.4",
                 "phpspec/prophecy": "^1.12.1",
                 "phpspec/prophecy-phpunit": "^2.0",
-                "phpunit/phpunit": "^8.4 || ^9.0",
-                "typo3/cms-fluid-styled-content": "^10.4 || ^11.5 || ^12.4",
-                "typo3/cms-indexed-search": "^10.4 || ^11.5 || ^12.4",
-                "typo3/cms-workspaces": "^10.4 || ^11.5 || ^12.4",
-                "typo3/minimal": "^10.4 || ^11.5 || ^12.0",
-                "typo3/testing-framework": "^6.16 || ^7.0.2"
+                "phpunit/phpunit": "^10.5",
+                "typo3/cms-fluid-styled-content": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-indexed-search": "^11.5 || ^12.4 || ^13.4",
+                "typo3/cms-workspaces": "^11.5 || ^12.4 || ^13.4",
+                "typo3/minimal": "^11.5 || ^12.0 || ^13.0",
+                "typo3/testing-framework": "^7.0.4 || ^8.2.3"
             },
             "type": "typo3-cms-extension",
             "extra": {
                 "typo3/cms": {
-                    "extension-key": "content_defender",
-                    "cms-package-dir": "{$vendor-dir}/typo3/cms",
                     "app-dir": ".Build",
-                    "web-dir": ".Build/public"
+                    "web-dir": ".Build/public",
+                    "extension-key": "content_defender",
+                    "cms-package-dir": "{$vendor-dir}/typo3/cms"
                 }
             },
             "autoload": {
@@ -1729,22 +1724,22 @@
             ],
             "support": {
                 "issues": "https://github.com/IchHabRecht/content_defender/issues",
-                "source": "https://github.com/IchHabRecht/content_defender/tree/3.4.3"
+                "source": "https://github.com/IchHabRecht/content_defender/tree/3.5.0"
             },
-            "time": "2024-04-29T07:35:37+00:00"
+            "time": "2024-12-01T21:53:36+00:00"
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "56cf8724a03d70dbd88acce5fb7261207d6c12de"
+                "reference": "1b075e2a9387674053b5d85ab8495cc8d34946ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=56cf8724a03d70dbd88acce5fb7261207d6c12de",
-                "reference": "56cf8724a03d70dbd88acce5fb7261207d6c12de",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=1b075e2a9387674053b5d85ab8495cc8d34946ea",
+                "reference": "1b075e2a9387674053b5d85ab8495cc8d34946ea",
                 "shasum": ""
             },
             "require": {
@@ -1872,16 +1867,16 @@
         },
         {
             "name": "itzbund/gsb-clustered-caching",
-            "version": "1.2.4",
+            "version": "1.2.5",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_clustered_caching.git",
-                "reference": "fcd7ba2118b192ecb827e86640be1ab2bdd16963"
+                "reference": "88391792e07a55ac2cfc687f32ea5cdeae23e978"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=fcd7ba2118b192ecb827e86640be1ab2bdd16963",
-                "reference": "fcd7ba2118b192ecb827e86640be1ab2bdd16963",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=88391792e07a55ac2cfc687f32ea5cdeae23e978",
+                "reference": "88391792e07a55ac2cfc687f32ea5cdeae23e978",
                 "shasum": ""
             },
             "require": {
@@ -1988,16 +1983,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "2.11.0",
+            "version": "3.1.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "37989edb13d7ba8e8111e199853d8a361a5fa990"
+                "reference": "361a8cfd14a188250dfc04634a0bc4d0f95b42f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=37989edb13d7ba8e8111e199853d8a361a5fa990",
-                "reference": "37989edb13d7ba8e8111e199853d8a361a5fa990",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=361a8cfd14a188250dfc04634a0bc4d0f95b42f3",
+                "reference": "361a8cfd14a188250dfc04634a0bc4d0f95b42f3",
                 "shasum": ""
             },
             "require": {
@@ -2166,16 +2161,16 @@
         },
         {
             "name": "itzbund/gsb-csp",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_csp.git",
-                "reference": "837138600353f8562cb1152c10049143f1aa2d17"
+                "reference": "191feb7cf1223c6090ff67b4f44eb0d3d419554e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=837138600353f8562cb1152c10049143f1aa2d17",
-                "reference": "837138600353f8562cb1152c10049143f1aa2d17",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=191feb7cf1223c6090ff67b4f44eb0d3d419554e",
+                "reference": "191feb7cf1223c6090ff67b4f44eb0d3d419554e",
                 "shasum": ""
             },
             "require": {
@@ -2290,16 +2285,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.10",
+            "version": "1.3.11",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "87c36317e97b94cb78a6fa704379928bc18ed2dd"
+                "reference": "e95a424bbfd616d849886fb07ed8d69097b3c596"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=87c36317e97b94cb78a6fa704379928bc18ed2dd",
-                "reference": "87c36317e97b94cb78a6fa704379928bc18ed2dd",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=e95a424bbfd616d849886fb07ed8d69097b3c596",
+                "reference": "e95a424bbfd616d849886fb07ed8d69097b3c596",
                 "shasum": ""
             },
             "require": {
@@ -2410,16 +2405,16 @@
         },
         {
             "name": "itzbund/gsb-nginx-proxy",
-            "version": "1.2.9",
+            "version": "1.2.10",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_nginx_proxy.git",
-                "reference": "8190b37bd42f91d4331ae07045605d62134ef5cc"
+                "reference": "7879089762530182b4ec123f1d1f81b7986b0a5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=8190b37bd42f91d4331ae07045605d62134ef5cc",
-                "reference": "8190b37bd42f91d4331ae07045605d62134ef5cc",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=7879089762530182b4ec123f1d1f81b7986b0a5e",
+                "reference": "7879089762530182b4ec123f1d1f81b7986b0a5e",
                 "shasum": ""
             },
             "require": {
@@ -2526,16 +2521,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.3.1",
+            "version": "1.4.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd"
+                "reference": "824439fd03f51c6c893c235899c7c79bc565de1f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd",
-                "reference": "88b4cb8946b51b0dd2acc5131a45e5d19aaf23cd",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=824439fd03f51c6c893c235899c7c79bc565de1f",
+                "reference": "824439fd03f51c6c893c235899c7c79bc565de1f",
                 "shasum": ""
             },
             "require": {
@@ -2547,11 +2542,11 @@
                 "ichhabrecht/content-defender": "^3.4.0",
                 "itzbund/a11y-backend": "^1.10",
                 "itzbund/gsb-clustered-caching": "^1.1",
-                "itzbund/gsb-core": "^2.9",
+                "itzbund/gsb-core": "^3.0",
                 "itzbund/gsb-csp": "^1.0.10",
                 "itzbund/gsb-metadata-cleaner": "^1.3",
                 "itzbund/gsb-nginx-proxy": "^1.2",
-                "leuchtfeuer/secure-downloads": "6.0.4",
+                "leuchtfeuer/secure-downloads": "6.1.0",
                 "php": "^8.2",
                 "symfony/serializer-pack": "^1.3",
                 "typo3/cms-adminpanel": "^12.4",
@@ -2606,22 +2601,22 @@
         },
         {
             "name": "leuchtfeuer/secure-downloads",
-            "version": "v6.0.4",
+            "version": "v6.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Leuchtfeuer/typo3-secure-downloads.git",
-                "reference": "ff5abf700c9d9fd019fe9bbc5fe93f2bc5009e79"
+                "reference": "ca58b785ca720f26b559d5fca2a35b01f0c3f689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Leuchtfeuer/typo3-secure-downloads/zipball/ff5abf700c9d9fd019fe9bbc5fe93f2bc5009e79",
-                "reference": "ff5abf700c9d9fd019fe9bbc5fe93f2bc5009e79",
+                "url": "https://api.github.com/repos/Leuchtfeuer/typo3-secure-downloads/zipball/ca58b785ca720f26b559d5fca2a35b01f0c3f689",
+                "reference": "ca58b785ca720f26b559d5fca2a35b01f0c3f689",
                 "shasum": ""
             },
             "require": {
                 "ext-pdo": "*",
                 "firebase/php-jwt": "^6.1",
-                "php": "^8.1",
+                "php": ">= 8.1 < 8.4",
                 "typo3/cms-backend": "^12.4",
                 "typo3/cms-core": "^12.4",
                 "typo3/cms-extbase": "^12.4",
@@ -2641,15 +2636,15 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
+                "typo3/cms": {
+                    "app-dir": ".Build",
+                    "web-dir": ".Build/public",
+                    "extension-key": "secure_downloads"
+                },
                 "typo3/class-alias-loader": {
                     "class-alias-maps": [
                         "Migrations/Code/ClassAliasMap.php"
                     ]
-                },
-                "typo3/cms": {
-                    "extension-key": "secure_downloads",
-                    "app-dir": ".Build",
-                    "web-dir": ".Build/public"
                 }
             },
             "autoload": {
@@ -2688,7 +2683,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2024-09-17T13:16:25+00:00"
+            "time": "2024-11-28T07:19:47+00:00"
         },
         {
             "name": "lolli42/finediff",
@@ -3055,30 +3050,30 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.0.0",
+            "version": "1.33.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "c00d78fb6b29658347f9d37ebe104bffadf36299"
+                "reference": "82a311fd3690fb2bf7b64d5c98f912b3dd746140"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/c00d78fb6b29658347f9d37ebe104bffadf36299",
-                "reference": "c00d78fb6b29658347f9d37ebe104bffadf36299",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/82a311fd3690fb2bf7b64d5c98f912b3dd746140",
+                "reference": "82a311fd3690fb2bf7b64d5c98f912b3dd746140",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.4 || ^8.0"
+                "php": "^7.2 || ^8.0"
             },
             "require-dev": {
                 "doctrine/annotations": "^2.0",
-                "nikic/php-parser": "^5.3.0",
+                "nikic/php-parser": "^4.15",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/extension-installer": "^1.0",
-                "phpstan/phpstan": "^2.0",
-                "phpstan/phpstan-phpunit": "^2.0",
-                "phpstan/phpstan-strict-rules": "^2.0",
-                "phpunit/phpunit": "^9.6",
+                "phpstan/phpstan": "^1.5",
+                "phpstan/phpstan-phpunit": "^1.1",
+                "phpstan/phpstan-strict-rules": "^1.0",
+                "phpunit/phpunit": "^9.5",
                 "symfony/process": "^5.2"
             },
             "type": "library",
@@ -3096,21 +3091,21 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.0.0"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/1.33.0"
             },
-            "time": "2024-10-13T11:29:49+00:00"
+            "time": "2024-10-13T11:25:22+00:00"
         },
         {
             "name": "pixelant/interest",
             "version": "2.1.2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/pixelant/interest.git",
+                "url": "https://github.com/FriendsOfTYPO3/interest.git",
                 "reference": "35aa079c07186cdb31118dcfd4645028f2f7a225"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pixelant/interest/zipball/35aa079c07186cdb31118dcfd4645028f2f7a225",
+                "url": "https://api.github.com/repos/FriendsOfTYPO3/interest/zipball/35aa079c07186cdb31118dcfd4645028f2f7a225",
                 "reference": "35aa079c07186cdb31118dcfd4645028f2f7a225",
                 "shasum": ""
             },
@@ -3150,13 +3145,13 @@
             },
             "type": "typo3-cms-extension",
             "extra": {
-                "branch-alias": {
-                    "dev-master": "0.0.x-dev"
-                },
                 "typo3/cms": {
                     "app-dir": ".Build",
-                    "extension-key": "interest",
-                    "web-dir": ".Build/public"
+                    "web-dir": ".Build/public",
+                    "extension-key": "interest"
+                },
+                "branch-alias": {
+                    "dev-master": "0.0.x-dev"
                 }
             },
             "autoload": {
@@ -3182,8 +3177,8 @@
                 "typo3"
             ],
             "support": {
-                "issues": "https://github.com/pixelant/interest/issues",
-                "source": "https://github.com/pixelant/interest/tree/2.1.2"
+                "issues": "https://github.com/FriendsOfTYPO3/interest/issues",
+                "source": "https://github.com/FriendsOfTYPO3/interest/tree/2.1.2"
             },
             "time": "2024-03-12T14:56:35+00:00"
         },
@@ -6140,16 +6135,16 @@
         },
         {
             "name": "symfony/serializer",
-            "version": "v7.1.8",
+            "version": "v7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/serializer.git",
-                "reference": "6066de113408496e1e3d4bf9e21fb209d344768b"
+                "reference": "3f5ed9f5e6c02e3853109190ba38408f5e1d2dd0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/serializer/zipball/6066de113408496e1e3d4bf9e21fb209d344768b",
-                "reference": "6066de113408496e1e3d4bf9e21fb209d344768b",
+                "url": "https://api.github.com/repos/symfony/serializer/zipball/3f5ed9f5e6c02e3853109190ba38408f5e1d2dd0",
+                "reference": "3f5ed9f5e6c02e3853109190ba38408f5e1d2dd0",
                 "shasum": ""
             },
             "require": {
@@ -6163,7 +6158,6 @@
                 "symfony/dependency-injection": "<6.4",
                 "symfony/property-access": "<6.4",
                 "symfony/property-info": "<6.4",
-                "symfony/type-info": "<7.1.5",
                 "symfony/uid": "<6.4",
                 "symfony/validator": "<6.4",
                 "symfony/yaml": "<6.4"
@@ -6175,7 +6169,7 @@
                 "symfony/cache": "^6.4|^7.0",
                 "symfony/config": "^6.4|^7.0",
                 "symfony/console": "^6.4|^7.0",
-                "symfony/dependency-injection": "^6.4|^7.0",
+                "symfony/dependency-injection": "^7.2",
                 "symfony/error-handler": "^6.4|^7.0",
                 "symfony/filesystem": "^6.4|^7.0",
                 "symfony/form": "^6.4|^7.0",
@@ -6186,7 +6180,7 @@
                 "symfony/property-access": "^6.4|^7.0",
                 "symfony/property-info": "^6.4|^7.0",
                 "symfony/translation-contracts": "^2.5|^3",
-                "symfony/type-info": "^7.1.5",
+                "symfony/type-info": "^7.1",
                 "symfony/uid": "^6.4|^7.0",
                 "symfony/validator": "^6.4|^7.0",
                 "symfony/var-dumper": "^6.4|^7.0",
@@ -6219,7 +6213,7 @@
             "description": "Handles serializing and deserializing data structures, including object graphs, into array structures or other formats like XML and JSON.",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/serializer/tree/v7.1.8"
+                "source": "https://github.com/symfony/serializer/tree/v7.2.0"
             },
             "funding": [
                 {
@@ -6235,7 +6229,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-11-09T09:16:45+00:00"
+            "time": "2024-11-25T15:21:05+00:00"
         },
         {
             "name": "symfony/serializer-pack",
@@ -6614,16 +6608,16 @@
         },
         {
             "name": "symfony/var-dumper",
-            "version": "v7.1.8",
+            "version": "v7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "7bb01a47b1b00428d32b5e7b4d3b2d1aa58d3db8"
+                "reference": "c6a22929407dec8765d6e2b6ff85b800b245879c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/7bb01a47b1b00428d32b5e7b4d3b2d1aa58d3db8",
-                "reference": "7bb01a47b1b00428d32b5e7b4d3b2d1aa58d3db8",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/c6a22929407dec8765d6e2b6ff85b800b245879c",
+                "reference": "c6a22929407dec8765d6e2b6ff85b800b245879c",
                 "shasum": ""
             },
             "require": {
@@ -6639,7 +6633,7 @@
                 "symfony/http-kernel": "^6.4|^7.0",
                 "symfony/process": "^6.4|^7.0",
                 "symfony/uid": "^6.4|^7.0",
-                "twig/twig": "^3.0.4"
+                "twig/twig": "^3.12"
             },
             "bin": [
                 "Resources/bin/var-dump-server"
@@ -6677,7 +6671,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v7.1.8"
+                "source": "https://github.com/symfony/var-dumper/tree/v7.2.0"
             },
             "funding": [
                 {
@@ -6693,7 +6687,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-11-08T15:46:42+00:00"
+            "time": "2024-11-08T15:48:14+00:00"
         },
         {
             "name": "symfony/var-exporter",
@@ -7169,20 +7163,23 @@
         },
         {
             "name": "typo3/cms-cli",
-            "version": "3.1.1",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TYPO3/cms-cli.git",
-                "reference": "d8947732ff5a6dc52829e88cb1c761124475c0e8"
+                "reference": "e7ad171e5abf790db17296d33268e1a620452558"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TYPO3/cms-cli/zipball/d8947732ff5a6dc52829e88cb1c761124475c0e8",
-                "reference": "d8947732ff5a6dc52829e88cb1c761124475c0e8",
+                "url": "https://api.github.com/repos/TYPO3/cms-cli/zipball/e7ad171e5abf790db17296d33268e1a620452558",
+                "reference": "e7ad171e5abf790db17296d33268e1a620452558",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.0 || ^8.0"
+            },
+            "conflict": {
+                "phpstan/phpdoc-parser": "<1.0 || >=2.0"
             },
             "bin": [
                 "typo3"
@@ -7196,9 +7193,9 @@
             "homepage": "https://typo3.org",
             "support": {
                 "issues": "https://github.com/TYPO3/cms-cli/issues",
-                "source": "https://github.com/TYPO3/cms-cli/tree/3.1.1"
+                "source": "https://github.com/TYPO3/cms-cli/tree/3.1.2"
             },
-            "time": "2023-08-15T10:14:53+00:00"
+            "time": "2024-11-13T12:02:24+00:00"
         },
         {
             "name": "typo3/cms-composer-installers",
@@ -7439,15 +7436,15 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
-                    "extension-key": "dashboard",
                     "Package": {
                         "serviceProvider": "TYPO3\\CMS\\Dashboard\\ServiceProvider",
                         "partOfFactoryDefault": true
-                    }
+                    },
+                    "extension-key": "dashboard"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -7569,9 +7566,6 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
                         "protected": true,
@@ -7579,6 +7573,9 @@
                         "partOfMinimalUsableSystem": true
                     },
                     "extension-key": "extensionmanager"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -7629,9 +7626,6 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
                         "protected": true,
@@ -7639,6 +7633,9 @@
                         "partOfMinimalUsableSystem": true
                     },
                     "extension-key": "filelist"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -7871,14 +7868,14 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
                         "partOfFactoryDefault": true
                     },
                     "extension-key": "form"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -8125,17 +8122,17 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
-                        "serviceProvider": "TYPO3\\CMS\\Install\\ServiceProvider",
                         "protected": true,
+                        "serviceProvider": "TYPO3\\CMS\\Install\\ServiceProvider",
                         "partOfFactoryDefault": true,
                         "partOfMinimalUsableSystem": true
                     },
                     "extension-key": "install"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -8190,11 +8187,11 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "extension-key": "linkvalidator"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -8487,14 +8484,14 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
                         "partOfFactoryDefault": true
                     },
                     "extension-key": "reports"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
@@ -8548,14 +8545,14 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "Package": {
                         "partOfFactoryDefault": true
                     },
                     "extension-key": "rte_ckeditor"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
