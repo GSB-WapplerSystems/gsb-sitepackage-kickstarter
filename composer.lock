@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f40a5e81526d66d082a9b19b53040682",
+    "content-hash": "9ff397bc4a11155a2af453a70e378a52",
     "packages": [
         {
             "name": "b13/container",
@@ -1658,36 +1658,41 @@
         },
         {
             "name": "ichhabrecht/content-defender",
-            "version": "3.5.0",
+            "version": "3.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/IchHabRecht/content_defender.git",
-                "reference": "54d2a177ef48b81e4773d95561c6d5c0288147cc"
+                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/54d2a177ef48b81e4773d95561c6d5c0288147cc",
-                "reference": "54d2a177ef48b81e4773d95561c6d5c0288147cc",
+                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/50b072c8477d779aac00ebc10d6b52d8edfd9099",
+                "reference": "50b072c8477d779aac00ebc10d6b52d8edfd9099",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.1",
-                "typo3/cms-backend": "^11.5 || ^12.4 || ^13.4",
-                "typo3/cms-core": "^11.5 || ^12.4 || ^13.4"
+                "php": "^7.4 || ^8.0",
+                "typo3/cms-backend": "^10.4 || ^11.5 || ^12.4",
+                "typo3/cms-core": "^10.4 || ^11.5 || ^12.4"
+            },
+            "conflict": {
+                "psr/container": "<1.1",
+                "typo3/testing-framework": ">=7.0.0 <7.0.4"
             },
             "replace": {
                 "typo3-ter/content-defender": "self.version"
             },
             "require-dev": {
+                "doctrine/dbal": "^2.11 || ^3.8",
                 "php-parallel-lint/php-parallel-lint": "^1.4",
                 "phpspec/prophecy": "^1.12.1",
                 "phpspec/prophecy-phpunit": "^2.0",
-                "phpunit/phpunit": "^10.5",
-                "typo3/cms-fluid-styled-content": "^11.5 || ^12.4 || ^13.4",
-                "typo3/cms-indexed-search": "^11.5 || ^12.4 || ^13.4",
-                "typo3/cms-workspaces": "^11.5 || ^12.4 || ^13.4",
-                "typo3/minimal": "^11.5 || ^12.0 || ^13.0",
-                "typo3/testing-framework": "^7.0.4 || ^8.2.3"
+                "phpunit/phpunit": "^8.4 || ^9.0",
+                "typo3/cms-fluid-styled-content": "^10.4 || ^11.5 || ^12.4",
+                "typo3/cms-indexed-search": "^10.4 || ^11.5 || ^12.4",
+                "typo3/cms-workspaces": "^10.4 || ^11.5 || ^12.4",
+                "typo3/minimal": "^10.4 || ^11.5 || ^12.0",
+                "typo3/testing-framework": "^6.16 || ^7.0.2"
             },
             "type": "typo3-cms-extension",
             "extra": {
@@ -1724,9 +1729,9 @@
             ],
             "support": {
                 "issues": "https://github.com/IchHabRecht/content_defender/issues",
-                "source": "https://github.com/IchHabRecht/content_defender/tree/3.5.0"
+                "source": "https://github.com/IchHabRecht/content_defender/tree/3.4.3"
             },
-            "time": "2024-12-01T21:53:36+00:00"
+            "time": "2024-04-29T07:35:37+00:00"
         },
         {
             "name": "itzbund/a11y-backend",
@@ -1983,22 +1988,22 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "3.1.0",
+            "version": "3.1.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "361a8cfd14a188250dfc04634a0bc4d0f95b42f3"
+                "reference": "df9295651af5bdd3c66a662cca022a51bebdb0b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=361a8cfd14a188250dfc04634a0bc4d0f95b42f3",
-                "reference": "361a8cfd14a188250dfc04634a0bc4d0f95b42f3",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=df9295651af5bdd3c66a662cca022a51bebdb0b2",
+                "reference": "df9295651af5bdd3c66a662cca022a51bebdb0b2",
                 "shasum": ""
             },
             "require": {
                 "b13/container": "^3.0",
                 "b13/permission-sets": "^0.1",
-                "ichhabrecht/content-defender": "^3.4.0",
+                "ichhabrecht/content-defender": "3.4.3",
                 "php": "^8.1",
                 "pixelant/interest": "^2.1.2",
                 "symfony/serializer-pack": "^1.3",
@@ -2521,16 +2526,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.5.0",
+            "version": "1.5.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "566bca5f90ce734666ee9c4e40d88b460132e88f"
+                "reference": "9a016e06028a848abbf87c315276dfe6c2bb19b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=566bca5f90ce734666ee9c4e40d88b460132e88f",
-                "reference": "566bca5f90ce734666ee9c4e40d88b460132e88f",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=9a016e06028a848abbf87c315276dfe6c2bb19b5",
+                "reference": "9a016e06028a848abbf87c315276dfe6c2bb19b5",
                 "shasum": ""
             },
             "require": {
@@ -2542,7 +2547,7 @@
                 "ichhabrecht/content-defender": "^3.4.0",
                 "itzbund/a11y-backend": "1.12.3",
                 "itzbund/gsb-clustered-caching": "1.2.5",
-                "itzbund/gsb-core": "3.1.0",
+                "itzbund/gsb-core": "3.1.1",
                 "itzbund/gsb-csp": "1.1.1",
                 "itzbund/gsb-metadata-cleaner": "1.3.11",
                 "itzbund/gsb-nginx-proxy": "1.2.10",
@@ -8603,11 +8608,11 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
-                "branch-alias": {
-                    "dev-main": "12.4.x-dev"
-                },
                 "typo3/cms": {
                     "extension-key": "scheduler"
+                },
+                "branch-alias": {
+                    "dev-main": "12.4.x-dev"
                 }
             },
             "autoload": {
