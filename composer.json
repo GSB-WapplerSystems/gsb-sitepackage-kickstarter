@@ -20,7 +20,7 @@
 		"codeception/module-db": "3.1.4",
 		"doctrine/dbal": "3.9.3",
 		"ergebnis/composer-normalize": "2.45.0",
-		"friendsofphp/php-cs-fixer": "3.66.1",
+		"friendsofphp/php-cs-fixer": "3.66.2",
 		"helmich/typo3-typoscript-lint": "3.2.1",
 		"itzbund/captainhook-hooks": "1.0.1",
 		"michielroos/typo3scan": "1.7.7",
