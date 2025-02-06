@@ -17,7 +17,7 @@
 	"require-dev": {
 		"codeception/codeception": "5.1.2",
 		"codeception/module-asserts": "3.0.0",
-		"codeception/module-db": "3.2.0",
+		"codeception/module-db": "3.2.1",
 		"doctrine/dbal": "3.9.4",
 		"ergebnis/composer-normalize": "2.45.0",
 		"friendsofphp/php-cs-fixer": "3.68.5",
