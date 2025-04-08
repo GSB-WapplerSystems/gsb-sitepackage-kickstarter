@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f968173ca86e657fba3feee9e4dfa45",
+    "content-hash": "cd14c186326c3807810663c68db7733a",
     "packages": [
         {
             "name": "b13/container",
@@ -1653,16 +1653,16 @@
         },
         {
             "name": "ichhabrecht/content-defender",
-            "version": "3.5.2",
+            "version": "3.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/IchHabRecht/content_defender.git",
-                "reference": "f75aacd81e413748f40f39f1eb459e9d76ee756f"
+                "reference": "dab78e79e3c53f13924a82ae9bbfa9141989d37d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/f75aacd81e413748f40f39f1eb459e9d76ee756f",
-                "reference": "f75aacd81e413748f40f39f1eb459e9d76ee756f",
+                "url": "https://api.github.com/repos/IchHabRecht/content_defender/zipball/dab78e79e3c53f13924a82ae9bbfa9141989d37d",
+                "reference": "dab78e79e3c53f13924a82ae9bbfa9141989d37d",
                 "shasum": ""
             },
             "require": {
@@ -1719,22 +1719,22 @@
             ],
             "support": {
                 "issues": "https://github.com/IchHabRecht/content_defender/issues",
-                "source": "https://github.com/IchHabRecht/content_defender/tree/3.5.2"
+                "source": "https://github.com/IchHabRecht/content_defender/tree/3.5.3"
             },
-            "time": "2025-02-16T13:03:18+00:00"
+            "time": "2025-03-27T00:37:47+00:00"
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "1.12.10",
+            "version": "1.12.11",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/a11y_backend.git",
-                "reference": "8082930915915e13032075d6936958ea8574a25b"
+                "reference": "fed8d1a9fd27507ba1447f57b69afe54963f454f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=8082930915915e13032075d6936958ea8574a25b",
-                "reference": "8082930915915e13032075d6936958ea8574a25b",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/19/packages/composer/archives/itzbund/a11y-backend.zip?sha=fed8d1a9fd27507ba1447f57b69afe54963f454f",
+                "reference": "fed8d1a9fd27507ba1447f57b69afe54963f454f",
                 "shasum": ""
             },
             "require": {
@@ -1862,16 +1862,16 @@
         },
         {
             "name": "itzbund/gsb-clustered-caching",
-            "version": "1.2.13",
+            "version": "1.2.14",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_clustered_caching.git",
-                "reference": "e239537f253335ffc162c0c50aac8ff9608b55de"
+                "reference": "31fd785201ff8a4e065fbcab39473649c6b0a179"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=e239537f253335ffc162c0c50aac8ff9608b55de",
-                "reference": "e239537f253335ffc162c0c50aac8ff9608b55de",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/95/packages/composer/archives/itzbund/gsb-clustered-caching.zip?sha=31fd785201ff8a4e065fbcab39473649c6b0a179",
+                "reference": "31fd785201ff8a4e065fbcab39473649c6b0a179",
                 "shasum": ""
             },
             "require": {
@@ -1978,16 +1978,16 @@
         },
         {
             "name": "itzbund/gsb-consent",
-            "version": "1.4.1",
+            "version": "1.4.2",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_consent.git",
-                "reference": "cda9e20c56d9571f74f76d370522034cf06bc451"
+                "reference": "f1b4c82a6da65d0042a7861dfcc2395865d8bd0a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/150/packages/composer/archives/itzbund/gsb-consent.zip?sha=cda9e20c56d9571f74f76d370522034cf06bc451",
-                "reference": "cda9e20c56d9571f74f76d370522034cf06bc451",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/150/packages/composer/archives/itzbund/gsb-consent.zip?sha=f1b4c82a6da65d0042a7861dfcc2395865d8bd0a",
+                "reference": "f1b4c82a6da65d0042a7861dfcc2395865d8bd0a",
                 "shasum": ""
             },
             "require": {
@@ -2095,22 +2095,22 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "3.8.0",
+            "version": "3.9.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_core.git",
-                "reference": "4bd8dca400d901c5f43023ce70ad7b3e2415c5f0"
+                "reference": "d372f2c3892cffbb81288c205ca24ff24ee34297"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=4bd8dca400d901c5f43023ce70ad7b3e2415c5f0",
-                "reference": "4bd8dca400d901c5f43023ce70ad7b3e2415c5f0",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/17/packages/composer/archives/itzbund/gsb-core.zip?sha=d372f2c3892cffbb81288c205ca24ff24ee34297",
+                "reference": "d372f2c3892cffbb81288c205ca24ff24ee34297",
                 "shasum": ""
             },
             "require": {
                 "b13/container": "2.3.6",
                 "b13/permission-sets": "^0.1",
-                "ichhabrecht/content-defender": "3.5.2",
+                "ichhabrecht/content-defender": "3.5.3",
                 "kitzberger/form-mailtext": "^2.1",
                 "php": "^8.1",
                 "pixelant/interest": "^2.1.2",
@@ -2274,16 +2274,16 @@
         },
         {
             "name": "itzbund/gsb-csp",
-            "version": "1.4.0",
+            "version": "1.4.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_csp.git",
-                "reference": "9cffa54009ea8178a820101017c3473c61df2ce7"
+                "reference": "9ee1a5feed8d19ba3d9109c19bcc8c39962ebd22"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=9cffa54009ea8178a820101017c3473c61df2ce7",
-                "reference": "9cffa54009ea8178a820101017c3473c61df2ce7",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/107/packages/composer/archives/itzbund/gsb-csp.zip?sha=9ee1a5feed8d19ba3d9109c19bcc8c39962ebd22",
+                "reference": "9ee1a5feed8d19ba3d9109c19bcc8c39962ebd22",
                 "shasum": ""
             },
             "require": {
@@ -2398,16 +2398,16 @@
         },
         {
             "name": "itzbund/gsb-metadata-cleaner",
-            "version": "1.3.18",
+            "version": "1.3.19",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_metadata_cleaner.git",
-                "reference": "9b92a3597c0902320e2f7544e5f4fcdf2a66ba2a"
+                "reference": "b16fa9f27e340333f23c805294499eb3e282a9ae"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=9b92a3597c0902320e2f7544e5f4fcdf2a66ba2a",
-                "reference": "9b92a3597c0902320e2f7544e5f4fcdf2a66ba2a",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/26/packages/composer/archives/itzbund/gsb-metadata-cleaner.zip?sha=b16fa9f27e340333f23c805294499eb3e282a9ae",
+                "reference": "b16fa9f27e340333f23c805294499eb3e282a9ae",
                 "shasum": ""
             },
             "require": {
@@ -2518,16 +2518,16 @@
         },
         {
             "name": "itzbund/gsb-nginx-proxy",
-            "version": "1.2.17",
+            "version": "1.2.18",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_nginx_proxy.git",
-                "reference": "2cb5ab150be394f2a30b22f2148176dfdf54fa41"
+                "reference": "ca9f7b863e1d750c5c8c89186f6763de384f6994"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=2cb5ab150be394f2a30b22f2148176dfdf54fa41",
-                "reference": "2cb5ab150be394f2a30b22f2148176dfdf54fa41",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/87/packages/composer/archives/itzbund/gsb-nginx-proxy.zip?sha=ca9f7b863e1d750c5c8c89186f6763de384f6994",
+                "reference": "ca9f7b863e1d750c5c8c89186f6763de384f6994",
                 "shasum": ""
             },
             "require": {
@@ -2634,16 +2634,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.13.0",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "37267aac543dbfdf4c37001330e991bd0061f6e3"
+                "reference": "9826cb246c577f1989f169ecb30b2213aa9a43d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=37267aac543dbfdf4c37001330e991bd0061f6e3",
-                "reference": "37267aac543dbfdf4c37001330e991bd0061f6e3",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=9826cb246c577f1989f169ecb30b2213aa9a43d2",
+                "reference": "9826cb246c577f1989f169ecb30b2213aa9a43d2",
                 "shasum": ""
             },
             "require": {
@@ -2653,13 +2653,13 @@
                 "helhum/config-loader": "^0.12.5",
                 "helhum/typo3-console": "^8.1",
                 "ichhabrecht/content-defender": "^3.4.0",
-                "itzbund/a11y-backend": "1.12.10",
-                "itzbund/gsb-clustered-caching": "1.2.13",
-                "itzbund/gsb-consent": "1.4.1",
-                "itzbund/gsb-core": "3.8.0",
-                "itzbund/gsb-csp": "1.4.0",
-                "itzbund/gsb-metadata-cleaner": "1.3.18",
-                "itzbund/gsb-nginx-proxy": "1.2.17",
+                "itzbund/a11y-backend": "1.12.11",
+                "itzbund/gsb-clustered-caching": "1.2.14",
+                "itzbund/gsb-consent": "1.4.2",
+                "itzbund/gsb-core": "3.9.0",
+                "itzbund/gsb-csp": "1.4.1",
+                "itzbund/gsb-metadata-cleaner": "1.3.19",
+                "itzbund/gsb-nginx-proxy": "1.2.18",
                 "leuchtfeuer/secure-downloads": "6.1.1",
                 "php": "^8.3",
                 "symfony/serializer-pack": "^1.3",

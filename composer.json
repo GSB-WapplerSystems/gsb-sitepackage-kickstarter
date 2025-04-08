@@ -12,7 +12,7 @@
 		}
 	],
 	"require": {
-		"itzbund/itzbund-mandatory": "1.13.0"
+		"itzbund/itzbund-mandatory": "1.14.0"
 	},
 	"require-dev": {
 		"codeception/codeception": "5.2.1",
