@@ -25,7 +25,7 @@
 		"itzbund/captainhook-hooks": "1.0.1",
 		"michielroos/typo3scan": "1.7.7",
 		"mockery/mockery": "1.6.12",
-		"php-coveralls/php-coveralls": "2.7.0",
+		"php-coveralls/php-coveralls": "2.8.0",
 		"phpmd/phpmd": "2.15.0",
 		"phpstan/extension-installer": "1.4.3",
 		"phpstan/phpstan": "1.12.24",
