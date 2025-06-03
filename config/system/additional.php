@@ -19,4 +19,4 @@ $GLOBALS['TYPO3_CONF_VARS'] = array_replace_recursive(
     $configLoader->load()
 );
 
-$GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern']= "gsb-sitepackage.ddev.site";
+$GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] = 'gsb-sitepackage.ddev.site';
