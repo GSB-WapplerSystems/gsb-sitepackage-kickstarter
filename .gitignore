@@ -1,8 +1,7 @@
 .idea/
 .build
-.composer
-.php-cs-fixer.cache
 vendor
+.php-cs-fixer.cache
 var
 devops/chart/charts
 gsb-base-config
