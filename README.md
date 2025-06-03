@@ -119,8 +119,8 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
    ```
 1. **Install GSB11**
    ```sh
-   ddev exec cp .composer/vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
-   ddev exec .composer/bin/typo3 setup --force \
+   ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
+   ddev exec vendor/bin/typo3 setup --force \
    --no-interaction \
    --server-type=apache \
    --driver=mysqli \
@@ -143,7 +143,7 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
 
 1. **Install extensions**
    ```sh
-   ddev exec .composer/bin/typo3 extension:setup
+   ddev exec vendor/bin/typo3 extension:setup
    ```
 
    
