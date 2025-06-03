@@ -68,7 +68,7 @@
     },
     "typo3/cms": {
       "extension-key": "gsb_sitepackage",
-      "web-dir": "vendor"
+      "web-dir": ".build/public"
     }
   },
   "scripts": {
