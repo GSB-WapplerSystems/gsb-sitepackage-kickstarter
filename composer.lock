@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c53d46afb386865159200c4e1836350b",
+    "content-hash": "2de016643905e811cde1f9856aa15aea",
     "packages": [
         {
             "name": "b13/container",
@@ -2757,16 +2757,16 @@
         },
         {
             "name": "itzbund/itzbund-mandatory",
-            "version": "1.18.0",
+            "version": "1.18.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/itzbund_mandatory.git",
-                "reference": "d2a8f5c174e271abe8636727180bc30d60f6ebee"
+                "reference": "62b7acd9a1daf28e29dd3f197bad2f89e8130495"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=d2a8f5c174e271abe8636727180bc30d60f6ebee",
-                "reference": "d2a8f5c174e271abe8636727180bc30d60f6ebee",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/139/packages/composer/archives/itzbund/itzbund-mandatory.zip?sha=62b7acd9a1daf28e29dd3f197bad2f89e8130495",
+                "reference": "62b7acd9a1daf28e29dd3f197bad2f89e8130495",
                 "shasum": ""
             },
             "require": {
@@ -2828,7 +2828,8 @@
             },
             "suggest": {
                 "itzbund/gsb-feusermanagement": "Contains the front-end user administration.",
-                "itzbund/gsb-frontend": "Contains the style guide incl. necessary fonts. Only available for the federal administration!",
+                "itzbund/gsb-private-frontend": "Contains federal administration fonts and icons. Only available for the federal administration!",
+                "itzbund/gsb-public-frontend": "Contains the style guide with public fonts.",
                 "itzbund/gsb-solr": "Search incl. specially customised indexer. Is required if a search or dynamic list is to be used on the page.",
                 "itzbund/gsb-widgets": "Widgets for the backend dashboard.",
                 "itzbund/siteconfig_impexp": "Export and import of the site configuration.",
