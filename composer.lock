@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9f2bd8109880e42893daadaace98c838",
+    "content-hash": "c8bee74c33189fe78ee7f74dba02ae76",
     "packages": [
         {
             "name": "b13/container",
@@ -15414,16 +15414,16 @@
         },
         {
             "name": "ssch/typo3-rector",
-            "version": "v2.14.2",
+            "version": "v2.14.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sabbelasichon/typo3-rector.git",
-                "reference": "cfe4762bc289b342362a5555397c185841c2d5d4"
+                "reference": "c3376d8269182ec8a1a34a5572be7956b946a8cf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/cfe4762bc289b342362a5555397c185841c2d5d4",
-                "reference": "cfe4762bc289b342362a5555397c185841c2d5d4",
+                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/c3376d8269182ec8a1a34a5572be7956b946a8cf",
+                "reference": "c3376d8269182ec8a1a34a5572be7956b946a8cf",
                 "shasum": ""
             },
             "require": {
@@ -15473,9 +15473,9 @@
                 },
                 "patches": {
                     "rector/rector": [
-                        "patches/rector-rector-src-phpparser-node-nodefactory-php.patch",
-                        "patches/rector-rector-rules-typedeclaration-nodeanalyzer-autowiredclassmethodorpropertyanalyzer-php.patch",
-                        "patches/rector-rector-src-nodemanipulator-classdependencymanipulator-php.patch"
+                        "https://raw.githubusercontent.com/sabbelasichon/typo3-rector/refs/heads/2.x/patches/rector-rector-rules-typedeclaration-nodeanalyzer-autowiredclassmethodorpropertyanalyzer-php.patch",
+                        "https://raw.githubusercontent.com/sabbelasichon/typo3-rector/refs/heads/2.x/patches/rector-rector-src-nodemanipulator-classdependencymanipulator-php.patch",
+                        "https://raw.githubusercontent.com/sabbelasichon/typo3-rector/refs/heads/2.x/patches/rector-rector-src-phpparser-node-nodefactory-php.patch"
                     ]
                 },
                 "branch-alias": {
@@ -15535,7 +15535,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-06-15T11:50:50+00:00"
+            "time": "2025-06-15T16:07:00+00:00"
         },
         {
             "name": "symfony/css-selector",
