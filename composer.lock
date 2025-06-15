@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3f26f1454b4b86bfdc5489a361745588",
+    "content-hash": "9f2bd8109880e42893daadaace98c838",
     "packages": [
         {
             "name": "b13/container",
@@ -15414,19 +15414,20 @@
         },
         {
             "name": "ssch/typo3-rector",
-            "version": "v2.14.1",
+            "version": "v2.14.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sabbelasichon/typo3-rector.git",
-                "reference": "e6c87f730353ead8301e1b068eb3fac2d4ca86ff"
+                "reference": "cfe4762bc289b342362a5555397c185841c2d5d4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/e6c87f730353ead8301e1b068eb3fac2d4ca86ff",
-                "reference": "e6c87f730353ead8301e1b068eb3fac2d4ca86ff",
+                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/cfe4762bc289b342362a5555397c185841c2d5d4",
+                "reference": "cfe4762bc289b342362a5555397c185841c2d5d4",
                 "shasum": ""
             },
             "require": {
+                "cweagans/composer-patches": "^1.7",
                 "ext-json": "*",
                 "league/flysystem": "^2.0 || ^3.0",
                 "league/flysystem-memory": "^2.0 || ^3.0",
@@ -15453,7 +15454,8 @@
                 "symfony/config": "^5.0 || ^6.0 || ^7.0",
                 "symfony/dependency-injection": "^5.4.36 || ^6.4.2 || ^7.0.2",
                 "symfony/http-kernel": "^5.4.37 || ^6.4.2 || ^7.0.2",
-                "symplify/easy-coding-standard": "^12.1.14"
+                "symplify/easy-coding-standard": "^12.1.14",
+                "symplify/vendor-patches": "^11.4"
             },
             "suggest": {
                 "ext-pdo": "*",
@@ -15467,6 +15469,13 @@
                 "rector": {
                     "includes": [
                         "config/config.php"
+                    ]
+                },
+                "patches": {
+                    "rector/rector": [
+                        "patches/rector-rector-src-phpparser-node-nodefactory-php.patch",
+                        "patches/rector-rector-rules-typedeclaration-nodeanalyzer-autowiredclassmethodorpropertyanalyzer-php.patch",
+                        "patches/rector-rector-src-nodemanipulator-classdependencymanipulator-php.patch"
                     ]
                 },
                 "branch-alias": {
@@ -15526,7 +15535,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-06-14T17:13:12+00:00"
+            "time": "2025-06-15T11:50:50+00:00"
         },
         {
             "name": "symfony/css-selector",
