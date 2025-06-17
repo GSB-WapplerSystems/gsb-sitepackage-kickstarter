@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0c5677ef9c4a20fe615ea8061e8124e8",
+    "content-hash": "ebf0bb5a735fce977024e7f0f08ec018",
     "packages": [
         {
             "name": "b13/container",
@@ -2760,16 +2760,16 @@
         },
         {
             "name": "itzbund/gsb-public-frontend",
-            "version": "1.0.1",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "git@git.gsb-itzbund.de:gsb11/extensions/gsb_public_frontend.git",
-                "reference": "12f5fe3421982f1b0e5f533337afe49c5823f031"
+                "reference": "47654e7476fdd126228d76cc64728dc8d6694759"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.gsb-itzbund.de/api/v4/projects/209/packages/composer/archives/itzbund/gsb-public-frontend.zip?sha=12f5fe3421982f1b0e5f533337afe49c5823f031",
-                "reference": "12f5fe3421982f1b0e5f533337afe49c5823f031",
+                "url": "https://git.gsb-itzbund.de/api/v4/projects/209/packages/composer/archives/itzbund/gsb-public-frontend.zip?sha=47654e7476fdd126228d76cc64728dc8d6694759",
+                "reference": "47654e7476fdd126228d76cc64728dc8d6694759",
                 "shasum": ""
             },
             "require": {
