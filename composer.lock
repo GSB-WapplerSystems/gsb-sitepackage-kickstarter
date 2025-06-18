@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb06aac46d844c6b3a867b6142ef7230",
+    "content-hash": "2798e004dfb6e5f55d53a91287274f82",
     "packages": [
         {
             "name": "b13/container",
@@ -15634,20 +15634,19 @@
         },
         {
             "name": "ssch/typo3-rector",
-            "version": "v2.14.3",
+            "version": "v2.14.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sabbelasichon/typo3-rector.git",
-                "reference": "c3376d8269182ec8a1a34a5572be7956b946a8cf"
+                "reference": "ba7043a1516247e39558209647544a03f17d0a10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/c3376d8269182ec8a1a34a5572be7956b946a8cf",
-                "reference": "c3376d8269182ec8a1a34a5572be7956b946a8cf",
+                "url": "https://api.github.com/repos/sabbelasichon/typo3-rector/zipball/ba7043a1516247e39558209647544a03f17d0a10",
+                "reference": "ba7043a1516247e39558209647544a03f17d0a10",
                 "shasum": ""
             },
             "require": {
-                "cweagans/composer-patches": "^1.7",
                 "ext-json": "*",
                 "league/flysystem": "^2.0 || ^3.0",
                 "league/flysystem-memory": "^2.0 || ^3.0",
@@ -15665,6 +15664,7 @@
                 "webmozart/assert": "^1.11.0"
             },
             "require-dev": {
+                "cweagans/composer-patches": "^1.7",
                 "ergebnis/composer-normalize": "^2.42.0",
                 "php-parallel-lint/php-parallel-lint": "^1.3.2",
                 "phpstan/extension-installer": "^1.3.1",
@@ -15755,7 +15755,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-06-15T16:07:00+00:00"
+            "time": "2025-06-18T18:18:27+00:00"
         },
         {
             "name": "symfony/css-selector",
