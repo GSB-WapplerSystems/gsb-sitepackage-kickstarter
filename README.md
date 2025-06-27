@@ -20,7 +20,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 # GSB11 Sitepackage Kickstarter
 
-The **GSB11 Sitepackage Kickstarter** will help you to get started with GSB11 tenant development. After completing the steps below, you will have a local development environment with sample content up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
+The **GSB11 Sitepackage Kickstarter** will help you to get started with GSB11 tenant development. After completing the steps below, you will have a local development environment up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
 
 ## What do I get?
 
@@ -37,7 +37,7 @@ Included after a successful setup are the core components of GSB11:
 
 ## What is missing?
 
-The frontend according to the federal style guide (gsb_private_frontend) is not published and is only accessible to authorities. Access can be requested at <https://produkt.gsb.bund.de/kontakt>. Pre-filled pages with showcases on how certain content is managed gsb_destribution.
+The frontend according to the federal style guide (gsb_privat_frontend) is not published and is only accessible to authorities. Access can be requested at <https://produkt.gsb.bund.de/kontakt>.
 
 ## Tenant Factsheet
 
@@ -47,44 +47,25 @@ Please have a first look into the [Tenant Factsheet](https://gitlab.opencode.de/
 
 You need a few things upfront:
 
-- [ddev][ddev-url] installed on your computer
-- php version 8.2 installed on your computer including the [required extensions][typo3-requirements-url]
-- [composer][composer-url] installed on your computer
-- Login details (Username, Password) to OpenCoDE
-
-## Preparation
-
-1. **Authenticate with OpenCoDE**
-
-   ```sh
-   composer config -g gitlab-domains gitlab.opencode.de
-   composer config -g repositories.gsb-sitepackage vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git
-   composer config -g repositories.a11y-backend vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend.git
-   composer config -g repositories.captainhook-hooks vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/captainhook-hooks.git
-   composer config -g repositories.gsb-core vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core.git
-   composer config -g repositories.gsb-feusermanagement vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_feusermanagement.git
-   composer config -g repositories.gsb-metadata-cleaner vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_metadata_cleaner.git
-   composer config -g repositories.gsb-widgets vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_widgets.git
-   composer config -g repositories.itzbund_mandatory vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/itzbund_mandatory.git
-   composer config -g repositories.gsb_solr vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_solr.git
-   composer config -g repositories.gsb_clustered_caching vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_clustered_caching.git
-   composer config -g repositories.gsb-csp vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-csp.git
-   composer config -g repositories.gsb-ngninx-proxy vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-ngninx-proxy.git
-   composer config -g repositories.siteconfig_impexp vcs https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp.git
-
-   ```
-
-   Set user and password (use your personal access token as password)
-
-   ```sh
-   composer config -g gitlab-token.gitlab.opencode.de <PASSWORD>
-   ```
+- one of the following supported operating systems
+  - [CentOS 9](https://www.centos.org/stream9/)
+  - [CentOS 10](https://www.centos.org/centos10/)
+  - [Debian 11 _(Bullseye)_](https://www.debian.org/releases/bullseye/)
+  - [Debian 12 _(Bookworm)_](https://www.debian.org/releases/bookworm/)
+  - [Fedora 42](https://docs.fedoraproject.org/en-US/fedora/f42/release-notes/)
+  - [macOS 15.5 _(Sequoia)_](https://developer.apple.com/documentation/macos-release-notes/macos-15_5-release-notes)
+  - [Ubuntu 22.04 _(Jammy Jellyfish)_](https://releases.ubuntu.com/jammy/)
+  - [Ubuntu 24.04 _(Noble Numbat)_](https://releases.ubuntu.com/noble/)
+- the following applications are installed
+  - [git](https://github.com/git/git/)
+  - [docker](https://docs.docker.com/engine/install/)
+  - [ddev](https://ddev.readthedocs.io/en/stable/users/install/ddev-installation/)
+  - [php](https://www.php.net/) `>=8.3` _(optional)_
+  - [composer](https://getcomposer.org/download/) _(optional)_
 
 ## Installation
 
 > **NOTE**
->
-> - We use Linux and macOS in our team, so the Windows setup may not work without errors.
 >
 > - If you are developing on Windows, use ddev in WSL2 and enter the following commands in the Linux shell.
 >
@@ -92,35 +73,17 @@ You need a few things upfront:
 
 Follow the steps to set up a GSB11 website with this sitepackage as a composer root package.
 
-1. **Create GSB11 project**
+1. **Create GSB11 project dir**
 
    ```sh
-   git clone https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter.git gsb11-mandant && cd gsb11-mandant
+   mkdir gsb11-mandant && cd $_
    ```
 
-   **If this command fails, try this workaround.**
+1. **Create GSB11 ddev config**
 
-    ```sh
-   cd gsb11-mandant
-   composer config --unset repositories.63
-   rm composer.lock
-   composer install
-   
+   ```sh
+   ddev config --php-version 8.3 --docroot .build/public --project-type typo3
    ```
-
-   **OR**
-   remove the folowing from the composer.json
-
-      ```json
-       "repositories": {
-            "63": {
-                "type": "composer",
-                "url": "https://git.gsb-itzbund.de/api/v4/group/63/-/packages/composer/packages.json"
-            }
-        }
-   ```
-
-    than run composer install
 
 1. **Start local development environment**
 
@@ -128,31 +91,37 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
    ddev start
    ```
 
+1. Install dependencies in ddev
+
+    ```shell
+    ddev composer create-project itzbund/gsb-sitepackage -y
+    ```
+
 1. **Install GSB11**
 
-   ```sh
-   ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
-   ddev exec vendor/bin/typo3 setup --force \
-   --no-interaction \
-   --server-type=apache \
-   --driver=mysqli \
-   --username=db \
-   --password=db \
-   --port=3306 \
-   --host=db \
-   --dbname=db \
-   --admin-username=admin \
-   --admin-user-password=Pas§§wor1 \
-   --admin-email='' \
-   --project-name="GSB11" \
-   --create-site="https://gsb-sitepackage.ddev.site"
-   ```
+    ```shell
+    ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
+    ddev typo3 setup --force \
+      --no-interaction \
+      --server-type=apache \
+      --driver=mysqli \
+      --username=db \
+      --password=db \
+      --port=3306 \
+      --host=db \
+      --dbname=db \
+      --admin-username=admin \
+      --admin-user-password=Pas§§wor1 \
+      --admin-email='' \
+      --project-name="GSB11" \
+      --create-site="https://gsb11-mandant.ddev.site"
+    ```
 
-   > **NOTE**
-   >
-   > This configuration is used exclusively in the local development environment.
-   > **The configuration is discarded in the deployment process!**
-   > Please use a secure password
+> **NOTE**
+>
+> This configuration is used exclusively in the local development environment.
+> **The configuration is discarded in the deployment process!**
+> Please use a secure password
 
 1. **Install extensions**
 
@@ -166,11 +135,11 @@ Follow the steps to set up a GSB11 website with this sitepackage as a composer r
    ddev launch
    ```
 
-you may need to configure $GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] to gsb-sitepackage.ddev.site
+you may need to configure $GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] to gsb11-mandant.ddev.site
 
 1. **Login Backend**
 
-   Visit <https://gsb-sitepackage.ddev.site/typo3> in your browser
+   Visit <https://gsb11-mandant.ddev.site/typo3> in your browser
    or use the
 
    ```sh
@@ -181,27 +150,7 @@ you may need to configure $GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPatter
    >
    > You defined Username and Password in step 4 "Install GSB11".
 
-1. **GSB11 GitLab only! Initialize Git and add remote repository**
-
-   ```sh
-   git init --initial-branch=main
-   git remote add origin https://git.gsb-itzbund.de/gsb11/sitepackages/<NAME OF YOUR TENANT SITEPACKAGE REPOSITORY>
-   git add .
-   git commit -m "Initial commit"
-   git push --set-upstream origin main
-   ```
-
 1. **Configure your GSB11 tenant** 🚀
-
-<!--
-1. **Login into the editor backend**
-TBD
-add Password
-1. **Remove extensions you don't need**
-TBD
-1. **Configure your GSB**
-TBD
--->
 
 ## Additional details
 
@@ -221,6 +170,3 @@ To get started, have a look at our [detailed contribution walkthrough](https://g
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[composer-url]: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
-[ddev-url]: https://ddev.readthedocs.io/en/stable/
-[typo3-requirements-url]: https://get.typo3.org/version/12#system-requirements
