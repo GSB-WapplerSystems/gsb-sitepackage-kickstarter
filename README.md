@@ -112,6 +112,7 @@ sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
     - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
     - TYPO3__SYS__features__brandingBackendLogin=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-749=true\
     - TYPO3__SYS__features__ITZBUNDPHP-1615=true\
     - TYPO3__SYS__features__ITZBUNDPHP-1996=true\
     - TYPO3__SYS__features__ITZBUNDPHP-2040=true\
@@ -122,14 +123,18 @@ sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
     - TYPO3__SYS__features__ITZBUNDPHP-3289=true\
     - TYPO3__SYS__features__ITZBUNDPHP-3327=true\
     - TYPO3__SYS__features__ITZBUNDPHP-3435=true\
-    - TYPO3__SYS__features__ITZBUNDPHP-3944=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3878=true\
     - TYPO3__SYS__features__ITZBUNDPHP-3969=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3979=true\
     - TYPO3__SYS__features__ITZBUNDPHP-4070=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4079=true\
     - TYPO3__SYS__features__ITZBUNDPHP-4083=true\
     - TYPO3__SYS__features__ITZBUNDPHP-4133=true\
-    - TYPO3__SYS__features__ITZBUNDPHP-4326=true\
     - TYPO3__SYS__features__ITZBUNDPHP-4329=true\
-    - TYPO3__SYS__features__ITZBUNDPHP-4379=true
+    - TYPO3__SYS__features__ITZBUNDPHP-4379=true\
+    - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
+    - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
+    - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
 }' .ddev/config.yaml
 ```
 
@@ -141,6 +146,7 @@ sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
 >     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
 >     - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
 >     - TYPO3__SYS__features__brandingBackendLogin=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-749=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-1615=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-1996=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-2040=true\
@@ -151,14 +157,18 @@ sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
 >     - TYPO3__SYS__features__ITZBUNDPHP-3289=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-3327=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-3435=true\
->     - TYPO3__SYS__features__ITZBUNDPHP-3944=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3878=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-3969=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3979=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-4070=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4079=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-4083=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-4133=true\
->     - TYPO3__SYS__features__ITZBUNDPHP-4326=true\
 >     - TYPO3__SYS__features__ITZBUNDPHP-4329=true\
->     - TYPO3__SYS__features__ITZBUNDPHP-4379=true
+>     - TYPO3__SYS__features__ITZBUNDPHP-4379=true\
+>     - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
+>     - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
+>     - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
 > }' .ddev/config.yaml
 > ```
 
