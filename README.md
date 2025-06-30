@@ -110,7 +110,26 @@ ddev config --php-version 8.3 --docroot .build/public --project-type typo3
 ```bash
 sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
-    - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+    - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
+    - TYPO3__SYS__features__brandingBackendLogin=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-1615=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-1996=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-2040=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-2328=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-2877=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3176=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3288=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3289=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3327=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3435=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3944=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-3969=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4070=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4083=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4133=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4326=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4329=true\
+    - TYPO3__SYS__features__ITZBUNDPHP-4379=true
 }' .ddev/config.yaml
 ```
 
@@ -120,7 +139,26 @@ sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
 > ```bash
 > sed -i '' '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
 >     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
->     - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+>     - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
+>     - TYPO3__SYS__features__brandingBackendLogin=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-1615=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-1996=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-2040=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-2328=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-2877=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3176=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3288=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3289=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3327=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3435=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3944=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-3969=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4070=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4083=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4133=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4326=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4329=true\
+>     - TYPO3__SYS__features__ITZBUNDPHP-4379=true
 > }' .ddev/config.yaml
 > ```
 

@@ -7,8 +7,6 @@ version: '3.6'
 services:
   web:
     environment:
-      - FRONTEND_DOMAIN=gsb11-tenant.ddev.site
-      - BACKEND_DOMAIN=gsb11-tenant.ddev.site
       - TYPO3__EXTENSIONS__backend__backendFavicon=EXT:gsb_core/Resources/Public/Favicons/favicon-32x32.png
       - TYPO3__EXTENSIONS__backend__backendLogo=EXT:gsb_core/Resources/Public/Favicons/favicon.ico
       - TYPO3__EXTENSIONS__backend__loginBackgroundImage=EXT:gsb_core/Resources/Public/Images/bg.jpg
@@ -20,24 +18,3 @@ services:
       - TYPO3__DB__Connections__Default__user=db
       - TYPO3__DB__Connections__Default__password=db
       - TYPO3__DB__Connections__Default__host=db
-      - TYPO3__SYS__features__brandingBackendLogin=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-1615=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-1996=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-2040=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-2328=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-2877=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3176=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3288=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3289=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3327=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3435=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3944=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3969=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-3979=%const(bool:false)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4070=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4083=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4133=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4326=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4329=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4379=%const(bool:true)%
-      - TYPO3__SYS__features__ITZBUNDPHP-4469=%const(bool:false)%
