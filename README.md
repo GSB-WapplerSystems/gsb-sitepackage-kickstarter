@@ -235,9 +235,7 @@ Alternatively, visit: [gsb11-tenant.ddev.site/typo3](https://gsb11-tenant.ddev.s
 
 ## Contributing
 
-We welcome your contributions! Please follow
-our [Contribution Walkthrough](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md)
-to get started.
+We welcome your contributions! Please follow our [Contribution Walkthrough](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md) to get started.
 
 ---
 
