@@ -20,153 +20,189 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 # GSB11 Sitepackage Kickstarter
 
-The **GSB11 Sitepackage Kickstarter** will help you to get started with GSB11 tenant development. After completing the steps below, you will have a local development environment up and running. You will be able to commit your tenant configuration and development to your tenant GitLab repository.
+## Table of Contents
 
-## What do I get?
+* [Overview](#overview)
+* [Features Included](#features-included)
+* [What's Not Included](#whats-not-included)
+* [Getting Started](#getting-started)
+* [Prerequisites](#prerequisites)
+* [Installation Steps](#installation-steps)
+* [Additional Resources](#additional-resources)
+* [Contributing](#contributing)
+* [License](#license)
 
-The purpose of the GSB11 Sitepackage Kickstarter is to provide developers with an easy entry into tenant development according to Option 2. See [Tenant Factsheet](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md).
+---
 
-Included after a successful setup are the core components of GSB11:
+## Overview
 
-- Basic configuration and core development components (gsb-core)
-- Accessibility improvements through a11y_backend
-- Enhanced user management and security adjustments (gsb-feusermanagement)
-- Prevention of phishing by removing metadata when uploading files (gsb-metadata-cleaner)
-- Display of favorites on the dashboard through gsb-widgets
-- the Accesable frontent without the federal style guide gsb_public_frontend
+The **GSB11 Sitepackage Kickstarter** is a Composer root package that streamlines the setup of a local GSB11 tenant
+development environment. Follow the steps below to:
 
-## What is missing?
+- Scaffold a new GSB11 project
+- Launch a Docker-based development setup with DDEV
+- Install and configure TYPO3 with core GSB11 extensions
+- Begin customizing your tenant configuration
 
-The frontend according to the federal style guide (gsb_privat_frontend) is not published and is only accessible to authorities. Access can be requested at <https://produkt.gsb.bund.de/kontakt>.
+---
 
-## Tenant Factsheet
+## Features Included
 
-Please have a first look into the [Tenant Factsheet](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md) upfront and use it as a reference for all questions regarding your tenant GSB11 project.
+After a successful setup, you'll have:
 
-## Prerequisites
+- **Core GSB11 components** (`gsb-core`) with basic configuration
+- **Accessibility enhancements** via `a11y_backend`
+- **Improved user management & security** through `gsb-feusermanagement`
+- **Metadata cleaning** to help prevent phishing (`gsb-metadata-cleaner`)
+- **Dashboard favorites** widget (`gsb-widgets`)
+- **Accessible frontend** (without the official federal style guide) via `gsb_public_frontend`
 
-You need a few things upfront:
+---
 
-- one of the following supported operating systems
-  - [CentOS 9](https://www.centos.org/stream9/)
-  - [CentOS 10](https://www.centos.org/centos10/)
-  - [Debian 11 _(Bullseye)_](https://www.debian.org/releases/bullseye/)
-  - [Debian 12 _(Bookworm)_](https://www.debian.org/releases/bookworm/)
-  - [Fedora 42](https://docs.fedoraproject.org/en-US/fedora/f42/release-notes/)
-  - [macOS 15.5 _(Sequoia)_](https://developer.apple.com/documentation/macos-release-notes/macos-15_5-release-notes)
-  - [Ubuntu 22.04 _(Jammy Jellyfish)_](https://releases.ubuntu.com/jammy/)
-  - [Ubuntu 24.04 _(Noble Numbat)_](https://releases.ubuntu.com/noble/)
-- the following applications are installed
-  - [git](https://github.com/git/git/)
-  - [docker](https://docs.docker.com/engine/install/)
-  - [ddev](https://ddev.readthedocs.io/en/stable/users/install/ddev-installation/)
-  - [php](https://www.php.net/) `>=8.3` _(optional)_
-  - [composer](https://getcomposer.org/download/) _(optional)_
+## What's Not Included
 
-## Installation
+- The official federal style-guide frontend (`gsb_privat_frontend`) is private to authorities.\
+  You can request access at: [https://produkt.gsb.bund.de/kontakt](https://produkt.gsb.bund.de/kontakt)
 
-> **NOTE**
+---
+
+## Getting Started
+
+### Prerequisites
+
+Ensure you have the following installed on your machine:
+
+#### Supported Operating Systems
+
+- CentOS 9 / CentOS 10
+- Debian 11 "Bullseye" / Debian 12 "Bookworm"
+- Fedora 42
+- macOS 15.5 "Sequoia"
+- Ubuntu 22.04 "Jammy Jellyfish" / Ubuntu 24.04 "Noble Numbat"
+
+#### Required Tools
+
+- [Git](https://git-scm.com/)
+- [Docker](https://docs.docker.com/)
+- [DDEV](https://ddev.readthedocs.io/) (_>= 1.24.2_)
+
+> [!IMPORTANT] Windows Users:
+> Run DDEV inside WSL2 and execute commands in the Linux shell.
+
+---
+
+### Installation Steps
+
+1. **Create project directory**
+
+```bash
+mkdir gsb11-tenant && cd $_
+```
+
+2. **Initialize DDEV configuration**
+
+```bash
+ddev config --php-version 8.3 --docroot .build/public --project-type typo3
+```
+
+3. **Set up environment variables**
+
+```bash
+sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
+    - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
+    - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+}' .ddev/config.yaml
+```
+
+> [!IMPORTANT] macOS users:
+> Use `-i ''` instead of `-i` for BSD sed in-place edits:
 >
-> - If you are developing on Windows, use ddev in WSL2 and enter the following commands in the Linux shell.
->
-> - If you notice an error, please [contribute](#contribute) your solution.
+> ```bash
+> sed -i '' '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
+>     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
+>     - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+> }' .ddev/config.yaml
+> ```
 
-Follow the steps to set up a GSB11 website with this sitepackage as a composer root package.
+4. **Start DDEV**
 
-1. **Create GSB11 project dir**
+```bash
+ddev start
+```
 
-   ```sh
-   mkdir gsb11-mandant && cd $_
-   ```
+5. **Install the sitepackage**
 
-1. **Create GSB11 ddev config**
+```bash
+ddev composer create-project -y itzbund/gsb-sitepackage
+```
 
-   ```sh
-   ddev config --php-version 8.3 --docroot .build/public --project-type typo3
-   ```
+6. **Setup TYPO3 & GSB11**
 
-1. **Start local development environment**
+```bash
+ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
+ddev typo3 setup --force \
+    --no-interaction \
+    --server-type='apache' \
+    --driver='mysqli' \
+    --username='db' \
+    --password='db' \
+    --port=3306 \
+    --host='db' \
+    --dbname='db' \
+    --project-name="GSB11" \
+    --create-site='https://gsb11-tenant.ddev.site' \
+    --admin-username='admin' \
+    --admin-user-password='§Chang3Me§' \
+    --admin-email=''
+```
 
-   ```sh
-   ddev start
-   ```
+> [!WARNING] Security Note:
+> This password is only for local development. Use a strong, secure password in production.
 
-1. Install dependencies in ddev
+7. **Enable all extensions**
 
-    ```shell
-    ddev composer create-project itzbund/gsb-sitepackage -y
-    ```
+```bash
+ddev exec vendor/bin/typo3 extension:setup
+```
 
-1. **Install GSB11**
+8. **Launch the site**
 
-    ```shell
-    ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess .build/public/.htaccess && \
-    ddev typo3 setup --force \
-      --no-interaction \
-      --server-type=apache \
-      --driver=mysqli \
-      --username=db \
-      --password=db \
-      --port=3306 \
-      --host=db \
-      --dbname=db \
-      --admin-username=admin \
-      --admin-user-password=Pas§§wor1 \
-      --admin-email='' \
-      --project-name="GSB11" \
-      --create-site="https://gsb11-mandant.ddev.site"
-    ```
+```bash
+ddev launch
+```
 
-> **NOTE**
->
-> This configuration is used exclusively in the local development environment.
-> **The configuration is discarded in the deployment process!**
-> Please use a secure password
+Alternatively, visit: [gsb11-tenant.ddev.site](https://gsb11-tenant.ddev.site)
 
-1. **Install extensions**
+9. **Access the TYPO3 backend**
 
-   ```sh
-   ddev exec vendor/bin/typo3 extension:setup
-   ```
+```bash
+ddev launch /typo3
+```
 
-1. **Launch project**
+Use the admin credentials from step 6. \
+Alternatively, visit: [gsb11-tenant.ddev.site/typo3](https://gsb11-tenant.ddev.site/typo3)
 
-   ```sh
-   ddev launch
-   ```
+10. **Start customizing!** 🚀
 
-you may need to configure $GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] to gsb11-mandant.ddev.site
+---
 
-1. **Login Backend**
+## Additional Resources
 
-   Visit <https://gsb11-mandant.ddev.site/typo3> in your browser
-   or use the
+- **Tenant Factsheet:**\
+  [https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/blob/main/FACTSHEET.md)
+- **Extension READMEs:** See each extension's own README for detailed usage.
+- **CI/CD & Caching Docs:** Available in the main GSB11 GitLab project.
 
-   ```sh
-   ddev launch /typo3
-   ```
+---
 
-   > NOTE
-   >
-   > You defined Username and Password in step 4 "Install GSB11".
+## Contributing
 
-1. **Configure your GSB11 tenant** 🚀
+We welcome your contributions! Please follow
+our [Contribution Walkthrough](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md)
+to get started.
 
-## Additional details
+---
 
-For further information, please refer to the readmes of the extensions. A list of available extensions is included in the Mandate Factsheet.
+## License
 
-### Development
-
-Explanations about caching in GSB11 and the CI/CD pipelines in development are stored in the GSB11 GitLab documentation project.
-
-To successfully release a mandate version of GSB11, the site package must be developed with trunk-based development, with `main` being the standard branch. A merge into `release` triggers a stable release. The branches `main` and `release` are mandatory.
-
-## Contribute
-
-As with TYPO3, we encourage you to join the project by submitting changes. Development of the GSB11 happens mainly in the GSB11 TYPO3 extensions.
-
-To get started, have a look at our [detailed contribution walkthrough](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md).
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+This project is licensed under the [GPL-3.0-or-later](https://spdx.org/licenses/GPL-3.0-or-later.html).
