@@ -5,25 +5,29 @@ SPDX-License-Identifier: GPL-3.0-or-later
 -->
 
 # Tenant Factsheet
-The GSB 11 tenant factsheet is the first information point for the provision, configuration and customisation of the GSB 11.
+
+The GSB 11 tenant factsheet is the first information point for the provision, configuration and customization of the GSB 11.
 
 ## Goals
-The aim of the tenant factsheet is to provide the developers with an initial clear and concise source of information regarding the provision, configuration and customisation of GSB 11. The factsheet shows the configuration and customisation options and points out any restrictions with regard to provision, configuration and operation.
+
+The aim of the tenant factsheet is to provide the developers with an initial clear and concise source of information regarding the provision, configuration and customization of GSB 11. The factsheet shows the configuration and customization options and points out any restrictions with regard to provision, configuration and operation.
 
 The potential target groups of the tenant factsheet can be the following stakeholders:
+
 - User of GSB 11 (government agencies)
 - Service provider of government agencies
 - Internal ITZBund Ops (IV B 2)
 - Interface/API-Partner (Stellenanzeigen, Newsletter-Dienste etc.)
 
 ## General assumptions
+
 - Only ITZBund hosting projects are considered
 - For local development, ddev is supplied via the Sitepackage Kickstarter extension. ddev makes it easy to create a local development environment on all common operating systems incl. Windows. The environment is hosted in Docker containers, so shell commands only.
 - Each tenant starts their development with the Kickstarter sitepackage
 - Each tenant versions their code on the GSB 11 Gitlab
 - TYPO3 core version is integrated as MAJOR.MINOR definition via gsb_core
 
-For the development of the GSB 11 distribution and the customised tenants, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for tenant development based on GitLab.
+For the development of the GSB 11 distribution and the customized tenants, a Microsoft Azure cloud computing platform is made available to the service provider by the ITZBund. The GSB 11 TYPO3 distribution is created and maintained in this Azure development environment. It also provides the infrastructure for tenant development based on GitLab.
 
 The Azure development environment and GSB Hosting are closely linked. It should be noted once again at this point that the development of the GSB 11 distribution and the tenant development takes place outside of ITZBund Hosting. The ITZBund hosting environment only accesses the so-called delivery items in the Azure development environment. This consists of images and Helm Charts. The tenant is included as a finished image in the Azure development environment.
 
@@ -34,10 +38,13 @@ The Azure development environment and GSB Hosting are closely linked. It should 
 - Hosting ITZBund: In the hosting environment, the delivery item is checked for security vulnerabilities and then deployed to ATU or, after approval, to production (deployment)
 
 ## Extension option 1 - Extension via configuration
-### Configuration items
-Extension option 1 is intended to provide tenants with a quick and easy way to configure and customise GSB 11. In this context, GSB 11 can be customised in the first step by simple configuration according to the individual requirements of the tenant.
+
+### Configuration items Option 1
+
+Extension option 1 is intended to provide tenants with a quick and easy way to configure and customize GSB 11. In this context, GSB 11 can be customized in the first step by simple configuration according to the individual requirements of the tenant.
 
 What can be configured using TYPO3's simple graphical user interface (UI)?
+
 - URL/Domain
 - Logo
 - Favicon
@@ -46,26 +53,31 @@ What can be configured using TYPO3's simple graphical user interface (UI)?
 - Copyright text in Footer
 - Page IDs (PIDs) of navigation
 - google-site-verification
-- facebook-domain-verification
+- Facebook-domain-verification
 - CSP
 - Colors
-- Bootstrapvariables
+- Bootstrapvariablen
 - Typ of navigation
+- Fonts
+- Color pallet for backgrounds of elements like teaser cards
 
 ### How are these settings made?
+
 - Via the backend module "Site Management → Sites" which is visible in the UI
 
 ## Extension option 2 - Extension via a site package
+
 Extension option 2 includes all the options from option 1.
 
 Extensions to GSB 11 are generally also possible for tenants. But don't experiment and don't look for shortcuts that compromise the overall quality. Get in touch with us and we will define a joint solution that can perhaps also be shared with other users.
 
 > **Shared responsibility**
 >
-> The principle of shared responsibility applies to customisation using Sitepackage!
-> As the tenant developer, you are responsible for extensions or customisations to GSB 11. This applies in particular to things that have a negative impact on the security and performance of the overall system. The GSB 11 team ensures and monitors the performance of the basic system. If a tenant is negatively affected by tenant-specific customisations, you as the tenant developer are responsible for rectifying the problem.
+> The principle of shared responsibility applies to customization using Sitepackage!
+> As the tenant developer, you are responsible for extensions or customizations to GSB 11. This applies in particular to things that have a negative impact on the security and performance of the overall system. The GSB 11 team ensures and monitors the performance of the basic system. If a tenant is negatively affected by tenant-specific customizations, you as the tenant developer are responsible for rectifying the problem.
 
-### Configuration items
+### Configuration items Option 2
+
 How and where can a developer make these settings from option 1 if a sitepackage is available?
 
 - The configuration can be carried out via the Sitepackage Extension in the form of a TYPO3 Site Config.
@@ -73,6 +85,7 @@ How and where can a developer make these settings from option 1 if a sitepackage
 - Location: config.yaml
 - The config of the Sitepackage Extension can be included in the /config/sites Config to avoid double maintenance.
 - The config.yaml contains concrete examples for all configurable elements.
+- the siteconfig import/export module let you transfer this settings.
 
 > **Notes**
 >
@@ -81,21 +94,26 @@ How and where can a developer make these settings from option 1 if a sitepackage
 > - Changes that require adjustments to the settings.php for local development will be announced via GSB 11 release notes.
 
 ### Extension functional scope
+
 #### PHP Packages/TYPO3 Extension
+
 - Additional PHP packages can be integrated via Composer.
 - Only certain packages are permitted (Allowlist). These are checked with every commit. See chapter Gitlab as gatekeeper for site packages.
 - The packages must be agreed with the GSB 11 team. Contact us if you have requirements that go beyond the GSB 11 functional scope.
 
 #### PHP Classes
+
 - PHP classes can be placed in the Classes/ folder of the sitepackage extension.
 - If suitable namespaces are used for the classes, the system can load these files automatically.
-- See also https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/ExtensionArchitecture/FileStructure/Classes/Index.html
+- See also <https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/ExtensionArchitecture/FileStructure/Classes/Index.html>
 
 ### Extension Template & Design
+
 #### Goals & framework conditions
+
 - GSB 11 strives for a frontend stack that can be updated efficiently, i.e. only a few npm packages are used.
 - The standard design and template system of GSB 11 (GSB 11 Frontend) is based on Bootstrap 5, i.e. the markup of GSB 11 follows the Bootstrap specifications and has been supplemented by TYPO3-specific markup and fluid variables. The official Bootstrap documentation is therefore very helpful when customising the template and design system.
-- All GSB 11 extensions and thus also the components of the GSB 11 frontend use SemVer 2.0, which means that minor and patch releases of gsb_core and gsb_frontend can be imported into all tenants without hesitation.
+- All GSB 11 extensions and thus also the components of the GSB 11 frontend use SemVer 2.0, which means that minor and patch releases of gsb_core and gsb_public_frontend/gsb_private_frontend can be imported into all tenants without hesitation.
 - Tenant developers receive a changelog for each frontend component, which can be used to assess
   - whether a component is affected by a change
   - whether it is a breaking change for this component
@@ -104,11 +122,15 @@ How and where can a developer make these settings from option 1 if a sitepackage
 - The GSB 11 markup does not contain any visual definitions and therefore enables a high degree of reusability, i.e. overwriting fluid templates should only rarely be necessary.
 
 #### Structure
-The definition of the template and design system supplied with GSB 11 can be found in the two extensions gsb_core and gsb_frontend.
+
+The definition of the template and design system supplied with GSB 11 can be found in the two extensions gsb_core and gsb_public_frontend/gsb_private_frontend.
+
 - gsb_core: TYPO3 Fluid Templates
-- gsb_frontend: (S)CSS, JavaScript
+- gsb_public_frontend: (S)CSS, JavaScript **without** styleguide of the Federal Government
+- gsb_private_frontend: (S)CSS, JavaScript **with** styleguide of the Federal Government
 
 In order to make tenant-specific customisations, it is NOT necessary to adapt these two extensions. All customisations are made in the tenant-specific sitepackage extension.
+
 - gsb_sitepackage
 
 GSB 11 provides a federal style guide-compliant and barrier-free template and design system. In order to benefit from GSB 11 in this area in the future, tenant-specific customisations must be made according to defined rules. Only then can it be ensured that updates, in particular patches according to SemVer 2.0 (see also GSB 11 patch concept), can be imported into the tenant version of GSB 11 without errors.
@@ -120,7 +142,7 @@ Adjustments can be made to the template and design system in the following place
   - Adjustments to e.g. logo, colours.
   - Activation of feature toggles to activate certain functions (incl. templates), e.g. search.
 - (S)CSS in /Resources/Public/StyleSheets
-  - Tenant-specific CSS definitions that supplement and/or overlay the GSB 11 stylesheet from the gsb_frontend extension.
+  - Tenant-specific CSS definitions that supplement and/or overlay the GSB 11 stylesheet from the gsb_public_frontend/gsb_private_frontend extension.
   - Expected output path: /Resources/Public/StyleSheets
   - Definition of the path via TypoScript in /Configuration/TypoScript/setup.typoscript
   - The build process can be defined on a tenant-specific basis as long as the output path is adhered to.
@@ -128,23 +150,26 @@ Adjustments can be made to the template and design system in the following place
   - Overlay tenant-specific JavaScript definitions that supplement the GSB 11 stylesheet
   - Output path: /Resources/Public/JavaScripts
 - package.json
-  - A tenant-specific node-based build stack can be defined.#
+  - A tenant-specific node-based build stack can be defined.
   - MUST: npm run build is defined to build the frontend.
 - Fluid Templates
-  - Fluid templates should NOT be overwritten, as this jeopardises the update capability of the gsb_core extension in particular.
+  - Fluid templates should NOT be overwritten, as this jeopardizes the update capability of the gsb_core extension in particular.
   - If templates/partials are overwritten, this should be done sparingly.
   - Overwriting templates/partials is done according to standard TYPO3 procedures.
 
 ### Documentation extensions
+
 - Tenant-specific extensions to the documentation can be placed as Markdown files in the Documentation/ sitepackage extension folder.
-- Example: https://git.gsb-itzbund.de/gsb11/extensions/gsb_core/-/tree/main/Documentation?ref_type=heads
+- Example: <https://git.gsb-itzbund.de/gsb11/extensions/gsb_core/-/tree/main/Documentation?ref_type=heads>
 
 ## Development Process
+
 ### Gitlab Organisation
+
 - Institution
-  - All tenant site packages are versioned at https://git.gsb-itzbund.de/gsb11/sitepackages.
-  - A subgroup is created for each institution. Example https://git.gsb-itzbund.de/gsb11/sitepackages/itzbund.
-  - A deploy token is created for each institution in the subgroup extension (https://git.gsb-itzbund.de/groups/gsb11/extensions/-/settings/repository) with username institution name (example: itzbund) and read_package_registry.
+  - All tenant site packages are versioned at <https://git.gsb-itzbund.de/gsb11/sitepackages>.
+  - A subgroup is created for each institution. Example <https://git.gsb-itzbund.de/gsb11/sitepackages/itzbund>.
+  - A deploy token is created for each institution in the subgroup extension (<https://git.gsb-itzbund.de/groups/gsb11/extensions/-/settings/repository>) with username institution name (example: itzbund) and read_package_registry.
   - All tokens within GitLabs expire after 12 months.
 - User
   - Developers of the institution are assigned to the subgroup of the institution.
@@ -167,10 +192,11 @@ Adjustments can be made to the template and design system in the following place
     - httpd container withComposer Package of the Sitepackage Extension. Storage in central container repository.
 
 - HelmCharts & Images
-  - A token with read authorisation for the HelmCharts registry is created.
+  - A token with read authorization for the HelmCharts registry is created.
   - Images (HTTPD) are mirrored in the tenants repo.
 
 ### Quality inspection & gatekeeping
+
 Quality and conformity are continuously ensured in an automated process. Developers receive the best possible support and are informed of quality and compliance problems at an early stage, usually by email from the Gitlab pipelines.
 
 The most important rules are already checked locally. This is implemented using Githooks (pre-commit).
@@ -179,10 +205,10 @@ After the commit and push to GSB 11 Gitlab, further checks and tests are carried
 
 The results of these tests are made available to the tenant development team on an ongoing basis.
 
-The basic components of GSB 11 are subjected to a BSI web check at regular intervals. These components can therefore be regarded as tested. However, adjustments/additions to PHP classes and JavaScript within a tenant site package in particular can trigger the need for a new check (simplified partial web check). These additions are recognised upon delivery and tenant developers may be informed of this within the Gitlab pipeline or by email.
-
+The basic components of GSB 11 are subjected to a BSI web check at regular intervals. These components can therefore be regarded as tested. However, adjustments/additions to PHP classes and JavaScript within a tenant site package in particular can trigger the need for a new check (simplified partial web check). These additions are recognized upon delivery and tenant developers may be informed of this within the Gitlab pipeline or by email.
 
 ### Gitlab as Gatekeeper for Sitepackages
+
 Each site package is subjected to checks and tests after each commit:
 
 - Typoscript Linter
@@ -196,6 +222,7 @@ Each site package is subjected to checks and tests after each commit:
 Failure of the CI pipeline leads to notification via e-mail or other self-configured Gitlab connections/integrations.
 
 ## Infrastructure
+
 ### Deployment of tenant test system on Azure
 
 - Helm structure
@@ -209,12 +236,14 @@ Failure of the CI pipeline leads to notification via e-mail or other self-config
 - Naming scheme: (question)
 
 ### Domains und Domain Aliases
+
 ITZBund only provides the main domain and a certain number of subdomains for the productive system.
 
 Aliases: (Sub)domains can be requested from an external service provider. These can then redirect to the main domain in ITZBund.
 
 ## Information for developers
-- The quality gates are based on the best practice recommendations for TYPO3 12 https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/CodingGuidelines/CglPhp/CodingBestPractices/Index.html
+
+- The quality gates are based on the best practice recommendations for TYPO3 12 <https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/CodingGuidelines/CglPhp/CodingBestPractices/Index.html>
 - The GSB 11 in the ITZBund is executed as a cluster, therefore it must be noted:
   - typo3temp is not used
   - the options CONFIG compressCss, compressJs, concatenateCss, concatenateJS are not used

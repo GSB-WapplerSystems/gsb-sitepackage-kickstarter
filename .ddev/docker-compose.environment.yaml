@@ -18,4 +18,3 @@ services:
       - TYPO3__DB__Connections__Default__user=db
       - TYPO3__DB__Connections__Default__password=db
       - TYPO3__DB__Connections__Default__host=db
-      - TYPO3__SYS__features__brandingBackendLogin=%const(bool:true)%
