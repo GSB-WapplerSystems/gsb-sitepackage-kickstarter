@@ -26,6 +26,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 * [Features Included](#features-included)
 * [What's Not Included](#whats-not-included)
 * [Getting Started](#getting-started)
+* [Simplified Installation via Install Script](#simplified-installation-via-install-script)
 * [Prerequisites](#prerequisites)
 * [Installation Steps](#installation-steps)
 * [Additional Resources](#additional-resources)
@@ -67,6 +68,23 @@ After a successful setup, you'll have:
 ---
 
 ## Getting Started
+
+### Simplified Installation via Install Script
+
+You can bootstrap your GSB11 tenant in one step by piping our install script to bash. This will download and run
+`install.sh` with sensible defaults:
+
+```bash
+# Using curl
+curl -sL https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/raw/main/install.sh?ref_type=heads | bash
+
+# Or using wget
+wget -qO- https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/raw/main/install.sh?ref_type=heads | bash
+```
+
+> [!TIP] Note:
+> `curl -sL https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter/-/raw/main/install.sh?ref_type=heads | bash -s -- -h`
+> will show the script's help menu (-h) without requiring you to download it first.
 
 ### Prerequisites
 
