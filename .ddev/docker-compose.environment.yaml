@@ -7,6 +7,10 @@ version: '3.6'
 services:
   web:
     environment:
+      - TYPO3__DB__Connections__Default__dbname=db
+      - TYPO3__DB__Connections__Default__host=db
+      - TYPO3__DB__Connections__Default__password=db
+      - TYPO3__DB__Connections__Default__user=db
       - TYPO3__EXTENSIONS__backend__backendFavicon=EXT:gsb_core/Resources/Public/Favicons/favicon-32x32.png
       - TYPO3__EXTENSIONS__backend__backendLogo=EXT:gsb_core/Resources/Public/Favicons/favicon.ico
       - TYPO3__EXTENSIONS__backend__loginBackgroundImage=EXT:gsb_core/Resources/Public/Images/bg.jpg
@@ -14,7 +18,26 @@ services:
       - TYPO3__EXTENSIONS__backend__loginHighlightColor=#004b76
       - TYPO3__EXTENSIONS__backend__loginLogo=EXT:gsb_core/Resources/Public/Favicons/android-chrome-192x192.png
       - TYPO3__EXTENSIONS__backend__loginLogoAlt=GSB - ITZBund
-      - TYPO3__DB__Connections__Default__dbname=db
-      - TYPO3__DB__Connections__Default__user=db
-      - TYPO3__DB__Connections__Default__password=db
-      - TYPO3__DB__Connections__Default__host=db
+      - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx
+      - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
+      - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'
+      - TYPO3__SYS__features__ITZBUNDPHP-1615=true
+      - TYPO3__SYS__features__ITZBUNDPHP-1996=true
+      - TYPO3__SYS__features__ITZBUNDPHP-2040=true
+      - TYPO3__SYS__features__ITZBUNDPHP-2328=true
+      - TYPO3__SYS__features__ITZBUNDPHP-2877=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3176=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3288=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3289=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3327=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3435=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3878=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3969=true
+      - TYPO3__SYS__features__ITZBUNDPHP-3979=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4070=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4079=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4083=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4133=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4329=true
+      - TYPO3__SYS__features__ITZBUNDPHP-4379=true
+      - TYPO3__SYS__features__ITZBUNDPHP-749=true
