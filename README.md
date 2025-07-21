@@ -51,19 +51,24 @@ development environment. Follow the steps below to:
 
 After a successful setup, you'll have:
 
-- **Core GSB11 components** (`gsb-core`) with basic configuration
-- **Accessibility enhancements** via `a11y_backend`
-- **Improved user management & security** through `gsb-feusermanagement`
-- **Metadata cleaning** to help prevent phishing (`gsb-metadata-cleaner`)
-- **Dashboard favorites** widget (`gsb-widgets`)
-- **Accessible frontend** (without the official federal style guide) via `gsb_public_frontend`
+- **Core GSB11 components** (`itzbund/gsb-core`) with basic configuration
+- **Accessibility enhancements** (`itzbund/a11y_backend`)
+- **Accessible frontend** (without the official federal style guide) (`itzbund/gsb_public_frontend`)
 
 ---
 
 ## What's Not Included
 
-- The official federal style-guide frontend (`gsb_privat_frontend`) is private to authorities.\
+The following packages are not included in the base installation but can be
+installed thereafter using composer
+
+- The official federal style-guide frontend (`itzbund/gsb_privat_frontend`) is private to authorities.\
   You can request access at: [https://produkt.gsb.bund.de/kontakt](https://produkt.gsb.bund.de/kontakt)
+- Consent Management (`itzbund/gsb-consent`)
+- Improved user management & security (`itzbund/gsb-feusermanagement`)
+- Metadata cleaning to help prevent phishing (`itzbund/gsb-metadata-cleaner`)
+- Search powered by Solr (`itzbund/gsb-solr`)
+- Dashboard favorites widget (`itzbund/gsb-widgets`)
 
 ---
 
