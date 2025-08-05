@@ -31,7 +31,7 @@
     "codeception/codeception": "5.3.2",
     "codeception/module-asserts": "3.2.0",
     "codeception/module-db": "3.2.2",
-    "doctrine/dbal": "3.10.0",
+    "doctrine/dbal": "3.10.1",
     "ergebnis/composer-normalize": "2.47.0",
     "friendsofphp/php-cs-fixer": "3.85.1",
     "helmich/typo3-typoscript-lint": "3.3.0",
