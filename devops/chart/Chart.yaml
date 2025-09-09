@@ -9,4 +9,4 @@ dependencies:
   - name: gsb11
     alias: base
     repository: https://git.gsb-itzbund.de/api/v4/projects/116/packages/helm/stable
-    version: 19.0.2
+    version: 19.0.4
