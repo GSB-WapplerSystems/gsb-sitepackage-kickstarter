@@ -24,8 +24,8 @@
     }
   ],
   "require": {
-    "itzbund/gsb-minimal": "1.1.5",
-    "itzbund/gsb-public-frontend": "1.5.0"
+    "itzbund/gsb-minimal": "1.1.6",
+    "itzbund/gsb-public-frontend": "1.5.1"
   },
   "require-dev": {
     "codeception/codeception": "5.3.2",
@@ -33,7 +33,7 @@
     "codeception/module-db": "3.2.2",
     "doctrine/dbal": "3.10.2",
     "ergebnis/composer-normalize": "2.48.2",
-    "friendsofphp/php-cs-fixer": "3.87.1",
+    "friendsofphp/php-cs-fixer": "3.87.2",
     "helmich/typo3-typoscript-lint": "3.3.0",
     "itzbund/captainhook-hooks": "1.0.1",
     "michielroos/typo3scan": "1.7.7",
@@ -44,7 +44,7 @@
     "phpstan/phpstan": "1.12.28",
     "phpstan/phpstan-phpunit": "1.4.2",
     "phpstan/phpstan-strict-rules": "1.6.2",
-    "phpunit/phpunit": "10.5.53",
+    "phpunit/phpunit": "10.5.54",
     "ramsey/conventional-commits": "1.6.0",
     "saschaegerer/phpstan-typo3": "1.10.2",
     "sbuerk/typo3-cmscomposerinstallers-testingframework-bridge": "0.1.3",
