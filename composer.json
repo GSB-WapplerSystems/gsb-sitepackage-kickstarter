@@ -41,7 +41,7 @@
     "php-coveralls/php-coveralls": "2.8.0",
     "phpmd/phpmd": "2.15.0",
     "phpstan/extension-installer": "1.4.3",
-    "phpstan/phpstan": "1.12.29",
+    "phpstan/phpstan": "1.12.31",
     "phpstan/phpstan-phpunit": "1.4.2",
     "phpstan/phpstan-strict-rules": "1.6.2",
     "phpunit/phpunit": "10.5.57",
