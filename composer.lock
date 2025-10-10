@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "753d3277048801563caf731fb1f368ba",
+    "content-hash": "aa41e800363f37a2a7cef13308ae59e6",
     "packages": [
         {
             "name": "b13/container",
@@ -13277,8 +13277,11 @@
         }
     ],
     "aliases": [],
-    "minimum-stability": "beta",
-    "stability-flags": {},
+    "minimum-stability": "RC",
+    "stability-flags": {
+        "itzbund/gsb-minimal": 5,
+        "itzbund/gsb-public-frontend": 5
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {},
