@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "aa41e800363f37a2a7cef13308ae59e6",
+    "content-hash": "084caf96a3f1826a8ab8c3fcf848ab4e",
     "packages": [
         {
             "name": "b13/container",
@@ -1889,16 +1889,16 @@
         },
         {
             "name": "itzbund/gsb-public-frontend",
-            "version": "v2.0.0-rc.5",
+            "version": "v2.0.0-rc.6",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend.git",
-                "reference": "894a45b5db158d4ff5cef5893eb8322c7ac06620"
+                "reference": "e11b0bdd425568e043c176c0da1af240d71a8fe0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=894a45b5db158d4ff5cef5893eb8322c7ac06620",
-                "reference": "894a45b5db158d4ff5cef5893eb8322c7ac06620",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=e11b0bdd425568e043c176c0da1af240d71a8fe0",
+                "reference": "e11b0bdd425568e043c176c0da1af240d71a8fe0",
                 "shasum": ""
             },
             "require": {
@@ -1953,9 +1953,9 @@
             ],
             "description": "GSB Public Frontend",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.5"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.6"
             },
-            "time": "2025-10-09T10:21:59+00:00"
+            "time": "2025-10-11T03:23:13+00:00"
         },
         {
             "name": "itzbund/siteconfig-impexp",
