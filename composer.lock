@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "084caf96a3f1826a8ab8c3fcf848ab4e",
+    "content-hash": "872e579a2207009058bdd4edd3ea3c0f",
     "packages": [
         {
             "name": "b13/container",
@@ -975,16 +975,16 @@
         },
         {
             "name": "featdd/dpn-glossary",
-            "version": "v6.1.1",
+            "version": "v6.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/featdd/dpn_glossary.git",
-                "reference": "68b2f3ec28e96a5def70dbbd78e6638970891293"
+                "reference": "c0026d7dc029e34580ecfca6dcf7493ac5e33493"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/featdd/dpn_glossary/zipball/68b2f3ec28e96a5def70dbbd78e6638970891293",
-                "reference": "68b2f3ec28e96a5def70dbbd78e6638970891293",
+                "url": "https://api.github.com/repos/featdd/dpn_glossary/zipball/c0026d7dc029e34580ecfca6dcf7493ac5e33493",
+                "reference": "c0026d7dc029e34580ecfca6dcf7493ac5e33493",
                 "shasum": ""
             },
             "require": {
@@ -1018,9 +1018,9 @@
             "homepage": "https://extensions.typo3.org/extension/dpn_glossary",
             "support": {
                 "issues": "https://github.com/featdd/dpn_glossary/issues",
-                "source": "https://github.com/featdd/dpn_glossary/tree/v6.1.1"
+                "source": "https://github.com/featdd/dpn_glossary/tree/v6.1.2"
             },
-            "time": "2025-08-20T15:22:08+00:00"
+            "time": "2025-10-11T13:10:40+00:00"
         },
         {
             "name": "firebase/php-jwt",
@@ -1823,22 +1823,22 @@
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v2.0.0-rc.4",
+            "version": "v2.0.0-rc.5",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "c61e76876877338fbfa069e6f640983105779a49"
+                "reference": "00a8976ac15008e485fec4727b7236b3b038fb7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=c61e76876877338fbfa069e6f640983105779a49",
-                "reference": "c61e76876877338fbfa069e6f640983105779a49",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=00a8976ac15008e485fec4727b7236b3b038fb7e",
+                "reference": "00a8976ac15008e485fec4727b7236b3b038fb7e",
                 "shasum": ""
             },
             "require": {
                 "b13/host-variants": "1.3.0",
                 "derhansen/form_crshield": "2.0.1",
-                "featdd/dpn-glossary": "6.1.1",
+                "featdd/dpn-glossary": "6.1.2",
                 "helhum/config-loader": "^0.12.5",
                 "helhum/typo3-console": "^8.1",
                 "itzbund/gsb-core": "4.0.0-rc.5",
@@ -1883,9 +1883,9 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.4"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.5"
             },
-            "time": "2025-10-09T11:16:40+00:00"
+            "time": "2025-10-12T03:46:45+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
