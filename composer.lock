@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "89c0bdb4823f545725cc07da61a6909d",
+    "content-hash": "57f66cff14be499ad1f7a76509958006",
     "packages": [
         {
             "name": "b13/container",
@@ -1775,27 +1775,27 @@
         },
         {
             "name": "itzbund/gsb-public-frontend",
-            "version": "v2.0.0-rc.26",
+            "version": "v2.0.0-rc.27",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend.git",
-                "reference": "dbd04c42529f84b7eb78d88d6abfa2d9ca74bc92"
+                "reference": "ec073a90718a8a72b311bc4fd76c8aab9add4c0f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=dbd04c42529f84b7eb78d88d6abfa2d9ca74bc92",
-                "reference": "dbd04c42529f84b7eb78d88d6abfa2d9ca74bc92",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=ec073a90718a8a72b311bc4fd76c8aab9add4c0f",
+                "reference": "ec073a90718a8a72b311bc4fd76c8aab9add4c0f",
                 "shasum": ""
             },
             "require": {
                 "itzbund/gsb-core": "^4.0@rc || dev-main",
-                "php": "^8.3",
-                "typo3/cms-install": "^13.4"
+                "php": "^8.3"
             },
             "require-dev": {
                 "ergebnis/composer-normalize": "^2.47.0",
                 "helmich/typo3-typoscript-lint": "^3.3.0",
                 "phpmd/phpmd": "^2.13",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "ssch/typo3-rector": "^3.5",
                 "typo3/coding-standards": "^0.8",
                 "typo3/testing-framework": "^8.2"
@@ -1836,9 +1836,9 @@
             ],
             "description": "GSB Public Frontend",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.26"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.27"
             },
-            "time": "2025-10-27T07:38:45+00:00"
+            "time": "2025-10-27T18:09:14+00:00"
         },
         {
             "name": "itzbund/siteconfig-impexp",
