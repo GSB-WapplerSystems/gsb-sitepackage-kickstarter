@@ -24,8 +24,8 @@
     }
   ],
   "require": {
-    "itzbund/gsb-minimal": "2.0.0-rc.24",
-    "itzbund/gsb-public-frontend": "2.0.0-rc.31"
+    "itzbund/gsb-minimal": "2.0.0-rc.25",
+    "itzbund/gsb-public-frontend": "2.0.0-rc.32"
   },
   "require-dev": {
     "ergebnis/composer-normalize": "2.48.2",
