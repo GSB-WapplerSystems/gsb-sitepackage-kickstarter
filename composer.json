@@ -24,7 +24,7 @@
     }
   ],
   "require": {
-    "itzbund/gsb-minimal": "1.2.1",
+    "itzbund/gsb-minimal": "1.2.2",
     "itzbund/gsb-public-frontend": "1.6.5"
   },
   "require-dev": {
