@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "79c3c0ae8aff57ec6c959edf8cb2160e",
+    "content-hash": "f1438a6b42edbc8b08131a7076764e29",
     "packages": [
         {
             "name": "b13/container",
@@ -1598,16 +1598,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "v4.0.0-rc.38",
+            "version": "v4.0.0-rc.39",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core.git",
-                "reference": "1d65b4d7c6bbe6e4fe237ff8875be43eb3b41b3a"
+                "reference": "3475c6c039834de92e8cecf0597a467245628d0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_core/repository/archive.zip?sha=1d65b4d7c6bbe6e4fe237ff8875be43eb3b41b3a",
-                "reference": "1d65b4d7c6bbe6e4fe237ff8875be43eb3b41b3a",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_core/repository/archive.zip?sha=3475c6c039834de92e8cecf0597a467245628d0e",
+                "reference": "3475c6c039834de92e8cecf0597a467245628d0e",
                 "shasum": ""
             },
             "require": {
@@ -1715,27 +1715,27 @@
             ],
             "description": "Core functionality and base configuration for Government Site Builder (GSB) 11. This is part of the Government Site Builder (GSB) 11. The GSB 11 is a measure of the Dienstekonsolidierung Bund (DKB) of the Federal Ministry of the Interior and for Homeland (BMI) and is carried out on behalf of the Information Technology Center of the Federal Government (ITZBund).",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/tree/v4.0.0-rc.38"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/tree/v4.0.0-rc.39"
             },
-            "time": "2025-10-31T15:31:35+00:00"
+            "time": "2025-11-04T09:16:49+00:00"
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v2.0.0-rc.30",
+            "version": "v2.0.0-rc.31",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "d544cb1cc2186e67478befcb0c9d2a13324c5098"
+                "reference": "c923776bb51ee0092dd5b82a90cb6f9f14c4162c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=d544cb1cc2186e67478befcb0c9d2a13324c5098",
-                "reference": "d544cb1cc2186e67478befcb0c9d2a13324c5098",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=c923776bb51ee0092dd5b82a90cb6f9f14c4162c",
+                "reference": "c923776bb51ee0092dd5b82a90cb6f9f14c4162c",
                 "shasum": ""
             },
             "require": {
-                "itzbund/gsb-core": "4.0.0-rc.38",
-                "itzbund/siteconfig-impexp": "2.0.0-rc.15"
+                "itzbund/gsb-core": "4.0.0-rc.39",
+                "itzbund/siteconfig-impexp": "2.0.0-rc.16"
             },
             "require-dev": {
                 "ergebnis/composer-normalize": "^2.47"
@@ -1769,22 +1769,22 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.30"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.31"
             },
-            "time": "2025-10-31T16:15:18+00:00"
+            "time": "2025-11-04T10:15:14+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
-            "version": "v2.0.0-rc.40",
+            "version": "v2.0.0-rc.41",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend.git",
-                "reference": "41a749c0a6149a306aefaf34fc3206556caaccce"
+                "reference": "0f14aa9b8599b6f958ea4b433d2355e10f9d7a2c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=41a749c0a6149a306aefaf34fc3206556caaccce",
-                "reference": "41a749c0a6149a306aefaf34fc3206556caaccce",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=0f14aa9b8599b6f958ea4b433d2355e10f9d7a2c",
+                "reference": "0f14aa9b8599b6f958ea4b433d2355e10f9d7a2c",
                 "shasum": ""
             },
             "require": {
@@ -1836,22 +1836,22 @@
             ],
             "description": "GSB Public Frontend",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.40"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v2.0.0-rc.41"
             },
-            "time": "2025-11-04T04:40:31+00:00"
+            "time": "2025-11-04T09:39:38+00:00"
         },
         {
             "name": "itzbund/siteconfig-impexp",
-            "version": "v2.0.0-rc.15",
+            "version": "v2.0.0-rc.16",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp.git",
-                "reference": "1c762cf01d06018417b04420ff2f530e3212a473"
+                "reference": "84c03f1b6033c1cb515be20f4d1d3015e145f4d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fsiteconfig_impexp/repository/archive.zip?sha=1c762cf01d06018417b04420ff2f530e3212a473",
-                "reference": "1c762cf01d06018417b04420ff2f530e3212a473",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fsiteconfig_impexp/repository/archive.zip?sha=84c03f1b6033c1cb515be20f4d1d3015e145f4d0",
+                "reference": "84c03f1b6033c1cb515be20f4d1d3015e145f4d0",
                 "shasum": ""
             },
             "require": {
@@ -1898,9 +1898,9 @@
             ],
             "description": "Site configuration import and export functionality for Government Site Builder (GSB) 11. This is part of the Government Site Builder (GSB) 11. The GSB 11 is a measure of the Dienstekonsolidierung Bund (DKB) of the Federal Ministry of the Interior and for Homeland (BMI) and is carried out on behalf of the Information Technology Center of the Federal Government (ITZBund).",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp/-/tree/v2.0.0-rc.15"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp/-/tree/v2.0.0-rc.16"
             },
-            "time": "2025-10-27T18:36:42+00:00"
+            "time": "2025-11-04T09:46:14+00:00"
         },
         {
             "name": "kitzberger/form-mailtext",
