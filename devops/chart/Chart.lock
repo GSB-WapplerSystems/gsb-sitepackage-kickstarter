@@ -1,6 +1,6 @@
 dependencies:
 - name: gsb11
   repository: https://git.gsb-itzbund.de/api/v4/projects/116/packages/helm/stable
-  version: 19.7.3
-digest: sha256:6f402092a489dc89d137950fd1132ed1e5766051c691e6f266de52cc1e2206c9
-generated: "2025-11-07T12:36:08.830707901Z"
+  version: 19.8.0
+digest: sha256:cb3bc729ba5d838de478f8b3bc95193c8cc92fa1ab9fd5fac37ee800bec95e60
+generated: "2025-11-10T11:39:21.079586672Z"
