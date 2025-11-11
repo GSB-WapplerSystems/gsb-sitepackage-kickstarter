@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "62cd549bb9df828436389076168e1840",
+    "content-hash": "9f67b9eb1c4dcae43ea5b4d50074d265",
     "packages": [
         {
             "name": "b13/container",
@@ -1598,16 +1598,16 @@
         },
         {
             "name": "itzbund/gsb-core",
-            "version": "v4.0.0-rc.42",
+            "version": "v4.0.0-rc.43",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core.git",
-                "reference": "4d6c045b1f46bf00cf049dc57bb0f9c6fdce74c4"
+                "reference": "de46fe6f2c1e2090f67c40f0b78ae8e5390c143e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_core/repository/archive.zip?sha=4d6c045b1f46bf00cf049dc57bb0f9c6fdce74c4",
-                "reference": "4d6c045b1f46bf00cf049dc57bb0f9c6fdce74c4",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_core/repository/archive.zip?sha=de46fe6f2c1e2090f67c40f0b78ae8e5390c143e",
+                "reference": "de46fe6f2c1e2090f67c40f0b78ae8e5390c143e",
                 "shasum": ""
             },
             "require": {
@@ -1628,6 +1628,7 @@
                 "typo3/cms-dashboard": "^13.4",
                 "typo3/cms-extbase": "^13.4",
                 "typo3/cms-extensionmanager": "^13.4",
+                "typo3/cms-felogin": "^13.4",
                 "typo3/cms-filelist": "^13.4",
                 "typo3/cms-filemetadata": "^13.4",
                 "typo3/cms-fluid": "^13.4",
@@ -1715,26 +1716,26 @@
             ],
             "description": "Core functionality and base configuration for Government Site Builder (GSB) 11. This is part of the Government Site Builder (GSB) 11. The GSB 11 is a measure of the Dienstekonsolidierung Bund (DKB) of the Federal Ministry of the Interior and for Homeland (BMI) and is carried out on behalf of the Information Technology Center of the Federal Government (ITZBund).",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/tree/v4.0.0-rc.42"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_core/-/tree/v4.0.0-rc.43"
             },
-            "time": "2025-11-11T04:18:32+00:00"
+            "time": "2025-11-11T12:58:43+00:00"
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v2.0.0-rc.34",
+            "version": "v2.0.0-rc.35",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "3466338e79bd175241cc3d77ee9c04323f08ecff"
+                "reference": "4af8292485671ac096d5a617146d09e6cb3bb197"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=3466338e79bd175241cc3d77ee9c04323f08ecff",
-                "reference": "3466338e79bd175241cc3d77ee9c04323f08ecff",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=4af8292485671ac096d5a617146d09e6cb3bb197",
+                "reference": "4af8292485671ac096d5a617146d09e6cb3bb197",
                 "shasum": ""
             },
             "require": {
-                "itzbund/gsb-core": "4.0.0-rc.42",
+                "itzbund/gsb-core": "4.0.0-rc.43",
                 "itzbund/siteconfig-impexp": "2.0.0-rc.19"
             },
             "require-dev": {
@@ -1769,9 +1770,9 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.34"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.35"
             },
-            "time": "2025-11-11T05:15:35+00:00"
+            "time": "2025-11-11T13:15:24+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
@@ -6777,6 +6778,64 @@
             "support": {
                 "chat": "https://typo3.org/help",
                 "docs": "https://docs.typo3.org",
+                "issues": "https://forge.typo3.org",
+                "source": "https://github.com/typo3/typo3"
+            },
+            "time": "2025-10-14T10:53:30+00:00"
+        },
+        {
+            "name": "typo3/cms-felogin",
+            "version": "v13.4.19",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/TYPO3-CMS/felogin.git",
+                "reference": "1054289b99f1f6e0c52319f07550429f11d967a5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/TYPO3-CMS/felogin/zipball/1054289b99f1f6e0c52319f07550429f11d967a5",
+                "reference": "1054289b99f1f6e0c52319f07550429f11d967a5",
+                "shasum": ""
+            },
+            "require": {
+                "typo3/cms-core": "13.4.19"
+            },
+            "conflict": {
+                "typo3/cms": "*"
+            },
+            "type": "typo3-cms-framework",
+            "extra": {
+                "typo3/cms": {
+                    "Package": {
+                        "partOfFactoryDefault": true
+                    },
+                    "extension-key": "felogin"
+                },
+                "branch-alias": {
+                    "dev-main": "13.4.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "TYPO3\\CMS\\FrontendLogin\\": "Classes/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "TYPO3 Core Team",
+                    "email": "typo3cms@typo3.org",
+                    "role": "Developer"
+                }
+            ],
+            "description": "TYPO3 CMS Frontend Login - A template-based plugin to log in website users in the TYPO3 frontend.",
+            "homepage": "https://typo3.org",
+            "support": {
+                "chat": "https://typo3.org/help",
+                "docs": "https://docs.typo3.org/c/typo3/cms-felogin/main/en-us",
                 "issues": "https://forge.typo3.org",
                 "source": "https://github.com/typo3/typo3"
             },
