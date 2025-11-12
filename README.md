@@ -125,7 +125,7 @@ mkdir gsb11-tenant && cd $_
 2. **Initialize DDEV configuration**
 
 ```bash
-ddev config --php-version 8.3 --docroot .build/public --project-type typo3
+ddev config --php-version 8.3 --docroot .build/public --project-type typo3 --webimage-extra-packages "cron,exiftool,qpdf,php8.3-opentelemetry,php8.3-grpc"
 ```
 
 3. **Set up environment variables**

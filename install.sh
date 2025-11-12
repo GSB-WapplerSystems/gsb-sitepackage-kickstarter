@@ -353,7 +353,8 @@ bootstrap_project()
         --php-version "$php_version" \
         --docroot "$docroot" \
         --project-type "$project_type" \
-        --project-name "$project_name"
+        --project-name "$project_name" \
+        --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
     log_section "Patching .ddev/config.yaml"
     sed_i="-i"
