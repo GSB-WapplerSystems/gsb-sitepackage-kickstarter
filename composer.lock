@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "038eebd44ca3e33f0f5201a7e4354d02",
+    "content-hash": "fdc1fb51046e4c8a0d47dbb9d8754e8d",
     "packages": [
         {
             "name": "b13/container",
@@ -1722,16 +1722,16 @@
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v2.0.0-rc.36",
+            "version": "v2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "8f65661d8816ac608946042ed8f421840bb31042"
+                "reference": "d9f11037154ff9a8261a13b847ae9ebf619840ec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=8f65661d8816ac608946042ed8f421840bb31042",
-                "reference": "8f65661d8816ac608946042ed8f421840bb31042",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=d9f11037154ff9a8261a13b847ae9ebf619840ec",
+                "reference": "d9f11037154ff9a8261a13b847ae9ebf619840ec",
                 "shasum": ""
             },
             "require": {
@@ -1770,9 +1770,9 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0-rc.36"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.0.0"
             },
-            "time": "2025-11-12T12:05:44+00:00"
+            "time": "2025-11-12T12:38:18+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
@@ -13195,9 +13195,7 @@
     ],
     "aliases": [],
     "minimum-stability": "RC",
-    "stability-flags": {
-        "itzbund/gsb-minimal": 5
-    },
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {},
