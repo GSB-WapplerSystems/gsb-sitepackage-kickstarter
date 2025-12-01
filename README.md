@@ -164,7 +164,7 @@ ddev start
 5. **Install the sitepackage**
 
 ```bash
-ddev composer create-project -y itzbund/gsb-sitepackage
+ddev composer create-project --remove-vcs itzbund/gsb-sitepackage
 ```
 
 6. **Setup TYPO3 & GSB11**
