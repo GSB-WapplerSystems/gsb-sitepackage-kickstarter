@@ -24,16 +24,16 @@
     }
   ],
   "require": {
-    "itzbund/gsb-minimal": "2.0.0",
-    "itzbund/gsb-public-frontend": "2.0.0"
+    "itzbund/gsb-minimal": "2.1.0",
+    "itzbund/gsb-public-frontend": "2.1.0"
   },
   "require-dev": {
     "ergebnis/composer-normalize": "2.48.2",
     "helmich/typo3-typoscript-lint": "3.3.0",
     "phpmd/phpmd": "2.15.0",
-    "ssch/typo3-rector": "3.8.0",
+    "ssch/typo3-rector": "3.9.0",
     "typo3/coding-standards": "0.8.0",
-    "typo3/testing-framework": "8.3.0"
+    "typo3/testing-framework": "8.3.1"
   },
   "autoload": {
     "psr-4": {
