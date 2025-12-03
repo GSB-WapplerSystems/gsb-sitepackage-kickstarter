@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6fdd04d0311fb0172856c9689fb9e4a4",
+    "content-hash": "ffe858016bae53f85326c4f36fb65239",
     "packages": [
         {
             "name": "b13/container",
@@ -1952,16 +1952,16 @@
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v1.5.2",
+            "version": "v1.5.3",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "5b112b89d7a1aa3a7386f96cc716c4efc5d92f6e"
+                "reference": "cd479ead767065235b7b6690f55f1e672e76fb0b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=5b112b89d7a1aa3a7386f96cc716c4efc5d92f6e",
-                "reference": "5b112b89d7a1aa3a7386f96cc716c4efc5d92f6e",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=cd479ead767065235b7b6690f55f1e672e76fb0b",
+                "reference": "cd479ead767065235b7b6690f55f1e672e76fb0b",
                 "shasum": ""
             },
             "require": {
@@ -1972,7 +1972,7 @@
                 "helhum/typo3-console": "^8.1",
                 "itzbund/a11y-backend": "1.12.32",
                 "itzbund/gsb-core": "3.19.2",
-                "itzbund/siteconfig-impexp": "1.1.32",
+                "itzbund/siteconfig-impexp": "1.1.33",
                 "leuchtfeuer/secure-downloads": "6.1.2",
                 "php": "^8.3",
                 "typo3/cms-core": "12.4.39",
@@ -2013,9 +2013,9 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v1.5.2"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v1.5.3"
             },
-            "time": "2025-11-28T14:15:45+00:00"
+            "time": "2025-12-03T13:15:47+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
@@ -2105,16 +2105,16 @@
         },
         {
             "name": "itzbund/siteconfig-impexp",
-            "version": "v1.1.32",
+            "version": "v1.1.33",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp.git",
-                "reference": "a50e622a91a5db44d0314beff46bd2ca8507e2d3"
+                "reference": "9fafbec9b56c478c63126f8fd45a18c127d24551"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fsiteconfig_impexp/repository/archive.zip?sha=a50e622a91a5db44d0314beff46bd2ca8507e2d3",
-                "reference": "a50e622a91a5db44d0314beff46bd2ca8507e2d3",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fsiteconfig_impexp/repository/archive.zip?sha=9fafbec9b56c478c63126f8fd45a18c127d24551",
+                "reference": "9fafbec9b56c478c63126f8fd45a18c127d24551",
                 "shasum": ""
             },
             "require": {
@@ -2144,7 +2144,6 @@
                 "phpunit/phpunit": "^10.0 || ^11.0",
                 "ramsey/conventional-commits": "^1.5",
                 "saschaegerer/phpstan-typo3": "^1.8",
-                "sbuerk/typo3-cmscomposerinstallers-testingframework-bridge": "^0.1.2",
                 "seld/jsonlint": "^1.9",
                 "squizlabs/php_codesniffer": "^4.0",
                 "ssch/typo3-rector": "^1.1 || ^2.0",
@@ -2164,9 +2163,6 @@
                     "web-dir": "vendor",
                     "extension-key": "siteconfig_impexp",
                     "cms-package-dir": "{$vendor-dir}/typo3/cms"
-                },
-                "branch-alias": {
-                    "dev-main": "1.x-dev"
                 }
             },
             "autoload": {
@@ -2187,9 +2183,9 @@
             ],
             "description": "Siteconfig Import-Export. This is Part of the Goverment Site Build (GSB) 11. Der GSB 11 ist eine Maßnahme der Dienstekonsolidierung Bund (DKB) des Bundesministeriums des Innern und für Heimat (BMI) und wird im Auftrag des Informationstechnikzentrums Bund (ITZBund) durchgeführt.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp/-/tree/v1.1.32"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/siteconfig_impexp/-/tree/v1.1.33"
             },
-            "time": "2025-10-07T06:59:10+00:00"
+            "time": "2025-12-03T13:07:01+00:00"
         },
         {
             "name": "kitzberger/form-mailtext",
