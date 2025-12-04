@@ -7,6 +7,10 @@ version: '3.6'
 services:
   web:
     environment:
+      - FRONTEND_DOMAIN=gsb11-tenant.ddev.site
+      - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+      - TYPO3__SYS__features__brandingBackendLogin=true
+      - TYPO3__APPLICATION__context=Development/Local
       - TYPO3__DB__Connections__Default__dbname=db
       - TYPO3__DB__Connections__Default__host=db
       - TYPO3__DB__Connections__Default__password=db
@@ -16,7 +20,7 @@ services:
       - TYPO3__EXTENSIONS__backend__loginBackgroundImage=EXT:gsb_core/Resources/Public/Images/bg.jpg
       - TYPO3__EXTENSIONS__backend__loginFootnote=© GSB - ITZBund
       - TYPO3__EXTENSIONS__backend__loginHighlightColor=#004b76
-      - TYPO3__EXTENSIONS__backend__loginLogo=EXT:gsb_core/Resources/Public/Favicons/android-chrome-192x192.png
+      - TYPO3__EXTENSIONS__backend__loginLogo=EXT:gsb_core/Resources/Public/Favicons/web-app-manifest-192x192.png
       - TYPO3__EXTENSIONS__backend__loginLogoAlt=GSB - ITZBund
       - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx
       - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'

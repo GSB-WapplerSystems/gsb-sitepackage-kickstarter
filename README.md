@@ -128,43 +128,23 @@ mkdir gsb11-tenant && cd $_
 ddev config --php-version 8.3 --docroot .build/public --project-type typo3 --webimage-extra-packages "cron,exiftool,qpdf,php8.3-opentelemetry,php8.3-grpc"
 ```
 
-3. **Set up environment variables**
 
-```bash
-sed -i '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
-    - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
-    - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
-    - TYPO3__SYS__features__brandingBackendLogin=true\
-    - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
-    - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
-    - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
-}' .ddev/config.yaml
-```
-
-> [!IMPORTANT] macOS users:
-> Use `-i ''` instead of `-i` for BSD sed in-place edits:
->
-> ```bash
-> sed -i '' '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
->     - FRONTEND_DOMAIN=gsb11-tenant.ddev.site\
->     - BACKEND_DOMAIN=gsb11-tenant.ddev.site\
->     - TYPO3__SYS__features__brandingBackendLogin=true\
->     - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
->     - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
->     - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
-> }' .ddev/config.yaml
-> ```
-
-4. **Start DDEV**
+3. **Start DDEV**
 
 ```bash
 ddev start
 ```
 
-5. **Install the sitepackage**
+4. **Install the sitepackage**
 
 ```bash
 ddev composer create-project --remove-vcs itzbund/gsb-sitepackage
+```
+
+5. **restart to apply enviroment**
+
+```bash
+ddev restart
 ```
 
 6. **Setup TYPO3 & GSB11**
@@ -181,7 +161,6 @@ ddev typo3 setup --force \
     --host='db' \
     --dbname='db' \
     --project-name="GSB11" \
-    --create-site='https://gsb11-tenant.ddev.site' \
     --admin-username='admin' \
     --admin-user-password='§Chang3Me§' \
     --admin-email=''

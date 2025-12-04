@@ -356,18 +356,6 @@ bootstrap_project()
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
-    log_section "Patching .ddev/config.yaml"
-    sed_i="-i"
-    [[ "$(uname -s)" == "Darwin" ]] && sed_i="-i ''"
-    exec_cmd "Patch config.yaml" sed "${sed_i}" '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
-    - FRONTEND_DOMAIN='"$frontend_domain"'\
-    - BACKEND_DOMAIN='"$backend_domain"'\
-    - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
-    - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
-    - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
-    }' .ddev/config.yaml
-    unset sed_i
-
     log_section "Starting DDEV environment"
     exec_cmd "ddev start" ddev start
 
@@ -391,7 +379,6 @@ bootstrap_project()
         --host='db' \
         --dbname='db' \
         --project-name="$project_name" \
-        --create-site="https://$frontend_domain" \
         --admin-username='admin' \
         --admin-user-password="$admin_user_password" \
         --admin-email=''
