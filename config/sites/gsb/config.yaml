@@ -7,6 +7,8 @@ baseVariants:
   -
     base: 'https://%env(BACKEND_DOMAIN)%/'
     condition: 'host == "%env(BACKEND_DOMAIN)%"'
+dependencies:
+  - itzbund-gsb/default
 errorHandling:
   -
     errorCode: 404
@@ -67,8 +69,6 @@ routes:
     route: robots.txt
     type: staticText
     content: "User-agent: *\r\nDisallow: /typo3/\r\nDisallow: /typo3_src/\r\nAllow: /typo3/sysext/frontend/Resources/Public/*\r\n"
-search: true
-sitePackage: gsb_core
 solr_enabled_read: true
 solr_host_read: '%env(SOLR_USERNAME)%:%env(SOLR_PASSWORD)%@%env(SOLR_HOST)%'
 solr_path_read: '%env(SOLR_PATH)%'

@@ -356,17 +356,12 @@ bootstrap_project()
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
-    log_section "Patching .ddev/config.yaml"
-    sed_i="-i"
-    [[ "$(uname -s)" == "Darwin" ]] && sed_i="-i ''"
-    exec_cmd "Patch config.yaml" sed "${sed_i}" '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
-    - FRONTEND_DOMAIN='"$frontend_domain"'\
-    - BACKEND_DOMAIN='"$backend_domain"'\
-    - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
-    - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
-    - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
-    }' .ddev/config.yaml
-    unset sed_i
+    log_section "Apply configuration patches to .ddev/docker-compose.environment.yaml"
+    exec_cmd "sed" sed -i \
+        -e "s|FRONTEND_DOMAIN=gsb11-tenant.ddev.site|FRONTEND_DOMAIN=$frontend_domain|g" \
+        -e "s|BACKEND_DOMAIN=gsb11-tenant.ddev.site|BACKEND_DOMAIN=$backend_domain|g" \
+        -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
+        .ddev/docker-compose.environment.yaml
 
     log_section "Starting DDEV environment"
     exec_cmd "ddev start" ddev start
@@ -391,7 +386,6 @@ bootstrap_project()
         --host='db' \
         --dbname='db' \
         --project-name="$project_name" \
-        --create-site="https://$frontend_domain" \
         --admin-username='admin' \
         --admin-user-password="$admin_user_password" \
         --admin-email=''
