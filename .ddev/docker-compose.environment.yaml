@@ -9,6 +9,7 @@ services:
     environment:
       - FRONTEND_DOMAIN=gsb11-tenant.ddev.site
       - BACKEND_DOMAIN=gsb11-tenant.ddev.site
+      - TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site
       - TYPO3__SYS__features__brandingBackendLogin=true
       - TYPO3__APPLICATION__context=Development/Local
       - TYPO3__DB__Connections__Default__dbname=db
