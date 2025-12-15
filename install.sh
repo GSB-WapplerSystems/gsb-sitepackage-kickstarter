@@ -356,6 +356,12 @@ bootstrap_project()
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
+    log_section "Starting DDEV environment"
+    exec_cmd "ddev start" ddev start
+
+    log_section "Create sitepackage via Composer"
+    exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
+
     log_section "Apply configuration patches to .ddev/docker-compose.environment.yaml"
     exec_cmd "sed" sed -i \
         -e "s|FRONTEND_DOMAIN=gsb11-tenant.ddev.site|FRONTEND_DOMAIN=$frontend_domain|g" \
@@ -363,20 +369,11 @@ bootstrap_project()
         -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
         .ddev/docker-compose.environment.yaml
 
-    log_section "Starting DDEV environment"
-    exec_cmd "ddev start" ddev start
-
-    log_section "Create sitepackage via Composer"
-    exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
-
-    log_section "Restarting DDEV environment to apply changes"
-    exec_cmd "ddev restart" ddev start
-
     log_section "Copy TYPO3 htaccess template"
     exec_cmd "Copy htaccess" ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess "$docroot/.htaccess"
 
     log_section "Running TYPO3 initial setup"
-    exec_cmd "TYPO3 setup" ddev exec typo3 setup --force \
+    exec_cmd "TYPO3 setup" ddev typo3 setup --force \
         --no-interaction \
         --server-type='apache' \
         --driver='mysqli' \
@@ -393,7 +390,10 @@ bootstrap_project()
     log_step "Security Note" "default admin password is for local dev only" "${COLOR_RED}"
 
     log_section "Enabling TYPO3 extensions"
-    exec_cmd "Extension setup" ddev exec vendor/bin/typo3 extension:setup
+    exec_cmd "Extension setup" ddev typo3 extension:setup
+
+    log_section "Restarting DDEV environment to apply changes"
+    exec_cmd "ddev restart" ddev start
 
     log_section "Launching site"
     if ! ddev launch /typo3 > /dev/null 2>&1; then
