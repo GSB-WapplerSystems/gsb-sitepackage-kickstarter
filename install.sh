@@ -369,14 +369,11 @@ bootstrap_project()
         -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
         .ddev/docker-compose.environment.yaml
 
-    log_section "Restarting DDEV environment to apply changes"
-    exec_cmd "ddev restart" ddev start
-
     log_section "Copy TYPO3 htaccess template"
     exec_cmd "Copy htaccess" ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess "$docroot/.htaccess"
 
     log_section "Running TYPO3 initial setup"
-    exec_cmd "TYPO3 setup" ddev exec typo3 setup --force \
+    exec_cmd "TYPO3 setup" ddev typo3 setup --force \
         --no-interaction \
         --server-type='apache' \
         --driver='mysqli' \
@@ -394,6 +391,9 @@ bootstrap_project()
 
     log_section "Enabling TYPO3 extensions"
     exec_cmd "Extension setup" ddev exec vendor/bin/typo3 extension:setup
+    
+    log_section "Restarting DDEV environment to apply changes"
+    exec_cmd "ddev restart" ddev start
 
     log_section "Launching site"
     if ! ddev launch /typo3 > /dev/null 2>&1; then
