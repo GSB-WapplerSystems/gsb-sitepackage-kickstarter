@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "58ae77dd4ff4a30ca5919046eba87b3a",
+    "content-hash": "a931930e3ee4c3024779f4aa55e87c4f",
     "packages": [
         {
             "name": "b13/container",
@@ -1714,16 +1714,16 @@
         },
         {
             "name": "itzbund/a11y-backend",
-            "version": "v1.12.33",
+            "version": "v1.12.34",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend.git",
-                "reference": "46feceeafbc3a927d5007bc22fc85abe5df8bc6e"
+                "reference": "e554f2dba771cf77732a38bc423b2ce8c1caa33f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fa11y_backend/repository/archive.zip?sha=46feceeafbc3a927d5007bc22fc85abe5df8bc6e",
-                "reference": "46feceeafbc3a927d5007bc22fc85abe5df8bc6e",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fa11y_backend/repository/archive.zip?sha=e554f2dba771cf77732a38bc423b2ce8c1caa33f",
+                "reference": "e554f2dba771cf77732a38bc423b2ce8c1caa33f",
                 "shasum": ""
             },
             "require": {
@@ -1805,9 +1805,9 @@
             ],
             "description": "A11y Backend",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend/-/tree/v1.12.33"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/a11y_backend/-/tree/v1.12.34"
             },
-            "time": "2025-12-03T13:39:06+00:00"
+            "time": "2025-12-15T09:10:10+00:00"
         },
         {
             "name": "itzbund/gsb-core",
@@ -1950,16 +1950,16 @@
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v1.5.6",
+            "version": "v1.5.7",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "1267a39f998c854b6f3b6cb35e2bf88e7e839b87"
+                "reference": "1537e8e6c16851af2317b7b22602bd418d1c0832"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=1267a39f998c854b6f3b6cb35e2bf88e7e839b87",
-                "reference": "1267a39f998c854b6f3b6cb35e2bf88e7e839b87",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=1537e8e6c16851af2317b7b22602bd418d1c0832",
+                "reference": "1537e8e6c16851af2317b7b22602bd418d1c0832",
                 "shasum": ""
             },
             "require": {
@@ -1968,7 +1968,7 @@
                 "featdd/dpn-glossary": "5.3.2",
                 "helhum/config-loader": "^0.12.5",
                 "helhum/typo3-console": "^8.1",
-                "itzbund/a11y-backend": "1.12.33",
+                "itzbund/a11y-backend": "1.12.34",
                 "itzbund/gsb-core": "3.19.3",
                 "itzbund/siteconfig-impexp": "1.1.33",
                 "leuchtfeuer/secure-downloads": "6.1.2",
@@ -2011,22 +2011,22 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v1.5.6"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v1.5.7"
             },
-            "time": "2025-12-04T14:11:58+00:00"
+            "time": "2025-12-15T09:15:54+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
-            "version": "v1.7.1",
+            "version": "v1.7.2",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend.git",
-                "reference": "e409daaf7fa59c33ed085522139ca3bedb60e026"
+                "reference": "af2624297a6483b48f5922c896cbd3051960fa8d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=e409daaf7fa59c33ed085522139ca3bedb60e026",
-                "reference": "e409daaf7fa59c33ed085522139ca3bedb60e026",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_public_frontend/repository/archive.zip?sha=af2624297a6483b48f5922c896cbd3051960fa8d",
+                "reference": "af2624297a6483b48f5922c896cbd3051960fa8d",
                 "shasum": ""
             },
             "require": {
@@ -2096,9 +2096,9 @@
             ],
             "description": "GSB Public Frontend",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v1.7.1"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend/-/tree/v1.7.2"
             },
-            "time": "2025-12-03T13:38:59+00:00"
+            "time": "2025-12-15T09:10:26+00:00"
         },
         {
             "name": "itzbund/siteconfig-impexp",
