@@ -390,8 +390,8 @@ bootstrap_project()
     log_step "Security Note" "default admin password is for local dev only" "${COLOR_RED}"
 
     log_section "Enabling TYPO3 extensions"
-    exec_cmd "Extension setup" ddev exec vendor/bin/typo3 extension:setup
-    
+    exec_cmd "Extension setup" ddev typo3 extension:setup
+
     log_section "Restarting DDEV environment to apply changes"
     exec_cmd "ddev restart" ddev start
 
