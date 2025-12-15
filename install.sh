@@ -356,18 +356,18 @@ bootstrap_project()
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
+    log_section "Starting DDEV environment"
+    exec_cmd "ddev start" ddev start
+
+    log_section "Create sitepackage via Composer"
+    exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
+
     log_section "Apply configuration patches to .ddev/docker-compose.environment.yaml"
     exec_cmd "sed" sed -i \
         -e "s|FRONTEND_DOMAIN=gsb11-tenant.ddev.site|FRONTEND_DOMAIN=$frontend_domain|g" \
         -e "s|BACKEND_DOMAIN=gsb11-tenant.ddev.site|BACKEND_DOMAIN=$backend_domain|g" \
         -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
         .ddev/docker-compose.environment.yaml
-
-    log_section "Starting DDEV environment"
-    exec_cmd "ddev start" ddev start
-
-    log_section "Create sitepackage via Composer"
-    exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
 
     log_section "Restarting DDEV environment to apply changes"
     exec_cmd "ddev restart" ddev start
