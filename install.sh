@@ -356,32 +356,24 @@ bootstrap_project()
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
-    log_section "Patching .ddev/config.yaml"
-    sed_i="-i"
-    [[ "$(uname -s)" == "Darwin" ]] && sed_i="-i ''"
-    exec_cmd "Patch config.yaml" sed "${sed_i}" '/^web_environment:[[:space:]]*\[\]/{s/\[\]//;a\
-    - FRONTEND_DOMAIN='"$frontend_domain"'\
-    - BACKEND_DOMAIN='"$backend_domain"'\
-    - TYPO3__EXTENSIONS__gsb_core__additionalAllowedFileExtensionsForUploadsElement=docx,xlsx\
-    - TYPO3__EXTENSIONS__gsb_core__allowedVideoDomains='*.bund.de'\
-    - TYPO3__EXTENSIONS__gsb_core__allowedAudioDomains='*.bund.de'
-    }' .ddev/config.yaml
-    unset sed_i
-
     log_section "Starting DDEV environment"
     exec_cmd "ddev start" ddev start
 
     log_section "Create sitepackage via Composer"
     exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
 
-    log_section "Restarting DDEV environment to apply changes"
-    exec_cmd "ddev restart" ddev start
+    log_section "Apply configuration patches to .ddev/docker-compose.environment.yaml"
+    exec_cmd "sed" sed -i \
+        -e "s|FRONTEND_DOMAIN=gsb11-tenant.ddev.site|FRONTEND_DOMAIN=$frontend_domain|g" \
+        -e "s|BACKEND_DOMAIN=gsb11-tenant.ddev.site|BACKEND_DOMAIN=$backend_domain|g" \
+        -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
+        .ddev/docker-compose.environment.yaml
 
     log_section "Copy TYPO3 htaccess template"
     exec_cmd "Copy htaccess" ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess "$docroot/.htaccess"
 
     log_section "Running TYPO3 initial setup"
-    exec_cmd "TYPO3 setup" ddev exec typo3 setup --force \
+    exec_cmd "TYPO3 setup" ddev typo3 setup --force \
         --no-interaction \
         --server-type='apache' \
         --driver='mysqli' \
@@ -391,7 +383,6 @@ bootstrap_project()
         --host='db' \
         --dbname='db' \
         --project-name="$project_name" \
-        --create-site="https://$frontend_domain" \
         --admin-username='admin' \
         --admin-user-password="$admin_user_password" \
         --admin-email=''
@@ -399,7 +390,10 @@ bootstrap_project()
     log_step "Security Note" "default admin password is for local dev only" "${COLOR_RED}"
 
     log_section "Enabling TYPO3 extensions"
-    exec_cmd "Extension setup" ddev exec vendor/bin/typo3 extension:setup
+    exec_cmd "Extension setup" ddev typo3 extension:setup
+
+    log_section "Restarting DDEV environment to apply changes"
+    exec_cmd "ddev restart" ddev start
 
     log_section "Launching site"
     if ! ddev launch /typo3 > /dev/null 2>&1; then
