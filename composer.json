@@ -19,7 +19,7 @@
   ],
   "require": {
     "itzbund/gsb-minimal": "1.5.16",
-    "itzbund/gsb-public-frontend": "1.7.9"
+    "itzbund/gsb-public-frontend": "1.7.10"
   },
   "require-dev": {
     "codeception/codeception": "5.3.3",
