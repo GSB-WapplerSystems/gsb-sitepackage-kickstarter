@@ -45,7 +45,7 @@
     "seld/jsonlint": "1.11.0",
     "squizlabs/php_codesniffer": "4.0.0",
     "ssch/typo3-rector": "2.15.2",
-    "symfony/yaml": "7.3.3",
+    "symfony/yaml": "7.4.1",
     "typo3/coding-standards": "0.8.0",
     "typo3/testing-framework": "8.2.7"
   },
