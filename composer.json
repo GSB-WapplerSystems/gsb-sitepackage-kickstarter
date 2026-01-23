@@ -22,7 +22,7 @@
     "itzbund/gsb-public-frontend": "1.7.12"
   },
   "require-dev": {
-    "codeception/codeception": "5.3.3",
+    "codeception/codeception": "5.3.4",
     "codeception/module-asserts": "3.2.0",
     "codeception/module-db": "3.2.2",
     "doctrine/dbal": "3.10.2",
