@@ -24,8 +24,7 @@ readonly DEFAULT_PROJECT_NAME="gsb11-tenant"
 readonly DEFAULT_PHP_VERSION="8.3"
 readonly DEFAULT_DOCROOT=".build/public"
 readonly DEFAULT_PROJECT_TYPE="typo3"
-readonly DEFAULT_FRONTEND_DOMAIN="gsb11-tenant.ddev.site"
-readonly DEFAULT_BACKEND_DOMAIN="gsb11-tenant.ddev.site"
+readonly DEFAULT_DDEV_TLD="ddev.site"
 readonly MIN_DDEV_VERSION="1.24.2"
 readonly DEFAULT_ADMIN_USER_PASSWORD='§Chang3Me§'
 
@@ -36,18 +35,15 @@ readonly COLOR_YELLOW=$'\e[33m'
 readonly COLOR_BLUE=$'\e[34m'
 readonly COLOR_RED=$'\e[31m'
 readonly RESET=$'\e[0m'
-readonly DEFAULT_VERBOSE="false"
 
 project_dir="${PROJECT_DIR:-$DEFAULT_PROJECT_DIR}"
 project_name="${PROJECT_NAME:-$DEFAULT_PROJECT_NAME}"
 php_version="${PHP_VERSION:-$DEFAULT_PHP_VERSION}"
-docroot="${DOCROOT:-$DEFAULT_DOCROOT}"
-project_type="${PROJECT_TYPE:-$DEFAULT_PROJECT_TYPE}"
-frontend_domain="${FRONTEND_DOMAIN:-$DEFAULT_FRONTEND_DOMAIN}"
-backend_domain="${BACKEND_DOMAIN:-$DEFAULT_BACKEND_DOMAIN}"
-unattended="${UNATTENDED:-false}"
-verbose="${VERBOSE:-$DEFAULT_VERBOSE}"
 admin_user_password="${ADMIN_USER_PASSWORD:-$DEFAULT_ADMIN_USER_PASSWORD}"
+frontend_domain=""
+backend_domain=""
+unattended="${UNATTENDED:-false}"
+verbose="${VERBOSE:-false}"
 
 timestamp()
 {
@@ -174,9 +170,11 @@ Usage:
 
 Options:
     --project-dir DIR           Project directory (env: PROJECT_DIR)
-                                Default: $project_dir
+                                Default: $DEFAULT_PROJECT_DIR
+    --project-name NAME         Project name and subdomain for URL (env: PROJECT_NAME)
+                                Default: $DEFAULT_PROJECT_NAME
     --php-version VER           PHP version for DDEV (env: PHP_VERSION)
-                                Default: $php_version
+                                Default: $DEFAULT_PHP_VERSION
     --admin-user-password PASS  Admin user password (env: ADMIN_USER_PASSWORD)
                                 Default: $DEFAULT_ADMIN_USER_PASSWORD
     -u, --unattended            Skip interactive prompts (env: UNATTENDED=true)
@@ -201,6 +199,10 @@ parse_args()
                 project_dir="$2"
                 shift 2
                 ;;
+            --project-name)
+                project_name="$2"
+                shift 2
+                ;;
             --php-version)
                 php_version="$2"
                 shift 2
@@ -215,6 +217,7 @@ parse_args()
                 ;;
             *)
                 log_step "Unknown option" "$1" "${COLOR_RED}"
+                print_help
                 exit 0
                 ;;
         esac
@@ -247,6 +250,10 @@ prompt_parameters()
                 exit 1
             fi
         fi
+
+        log_step "DDEV Project name" "DDEV project name and subdomain '[SUBDOMAIN].${DEFAULT_DDEV_TLD}'" "${COLOR_YELLOW}"
+        echo -ne "[${COLOR_GRAY}${project_name}${RESET}] " && read -r -p "> " input < /dev/tty
+        project_name="${input:-project_name}"
 
         log_step "PHP version" "specify the PHP version to be used" "${COLOR_YELLOW}"
         echo -ne "[${COLOR_GRAY}${php_version}${RESET}] " && read -r -p "> " input < /dev/tty
@@ -351,8 +358,8 @@ bootstrap_project()
     log_section "Initializing DDEV configuration"
     exec_cmd "DDEV config" ddev config \
         --php-version "$php_version" \
-        --docroot "$docroot" \
-        --project-type "$project_type" \
+        --docroot "$DEFAULT_DOCROOT" \
+        --project-type "$DEFAULT_PROJECT_TYPE" \
         --project-name "$project_name" \
         --webimage-extra-packages "cron,exiftool,qpdf,php$php_version-opentelemetry,php$php_version-grpc"
 
@@ -362,15 +369,8 @@ bootstrap_project()
     log_section "Create sitepackage via Composer"
     exec_cmd "Composer create-project" ddev composer create-project -y itzbund/gsb-sitepackage
 
-    log_section "Apply configuration patches to .ddev/docker-compose.environment.yaml"
-    exec_cmd "sed" sed -i \
-        -e "s|FRONTEND_DOMAIN=gsb11-tenant.ddev.site|FRONTEND_DOMAIN=$frontend_domain|g" \
-        -e "s|BACKEND_DOMAIN=gsb11-tenant.ddev.site|BACKEND_DOMAIN=$backend_domain|g" \
-        -e "s|TYPO3__SYS__trustedHostsPattern=gsb11-tenant.ddev.site|TYPO3__SYS__trustedHostsPattern=$frontend_domain|g" \
-        .ddev/docker-compose.environment.yaml
-
     log_section "Copy TYPO3 htaccess template"
-    exec_cmd "Copy htaccess" ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess "$docroot/.htaccess"
+    exec_cmd "Copy htaccess" ddev exec cp vendor/typo3/cms-install/Resources/Private/FolderStructureTemplateFiles/root-htaccess "$DEFAULT_DOCROOT/.htaccess"
 
     log_section "Running TYPO3 initial setup"
     exec_cmd "TYPO3 setup" ddev typo3 setup --force \
@@ -389,6 +389,10 @@ bootstrap_project()
 
     log_step "Security Note" "default admin password is for local dev only" "${COLOR_RED}"
 
+    log_section "Importing initial DB for TYPO3"
+    exec_cmd "ddev import-db" ddev import-db --file=.ddev/initial-setup/mysql-db.sql
+    exec_cmd "ddev database-update-schema" ddev typo3 database:updateschema
+
     log_section "Enabling TYPO3 extensions"
     exec_cmd "Extension setup" ddev typo3 extension:setup
 
@@ -399,7 +403,7 @@ bootstrap_project()
     if ! ddev launch /typo3 > /dev/null 2>&1; then
         printf "\nLinks (launch failed - please open manually):\n"
         printf " Frontend: https://%s\n" "$frontend_domain"
-        printf " Backend: https://%s/typo3\n\n" "$frontend_domain"
+        printf " Backend: https://%s/typo3\n\n" "$backend_domain"
         log_step "Launch" "manual required" "${COLOR_RED}"
     else
         log_step "Launch" "ok" "${COLOR_GREEN}"
@@ -421,7 +425,6 @@ sanitize_project_name()
         project_dir="$(realpath "$project_dir")"
     fi
 
-    project_name="$(basename "$project_dir")"
     project_name_candidate="$project_name"
     project_name_suffix=0
 
@@ -431,8 +434,8 @@ sanitize_project_name()
     done
 
     project_name="$project_name_candidate"
-    frontend_domain="$project_name.ddev.site"
-    backend_domain="$project_name.ddev.site"
+    frontend_domain="$project_name.$DEFAULT_DDEV_TLD"
+    backend_domain="$project_name-backend.$DEFAULT_DDEV_TLD"
 }
 
 main()
