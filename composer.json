@@ -28,7 +28,7 @@
     "itzbund/gsb-public-frontend": "2.2.0"
   },
   "require-dev": {
-    "ergebnis/composer-normalize": "2.48.2",
+    "ergebnis/composer-normalize": "2.49.0",
     "helmich/typo3-typoscript-lint": "3.3.0",
     "phpmd/phpmd": "2.15.0",
     "ssch/typo3-rector": "3.11.0",
