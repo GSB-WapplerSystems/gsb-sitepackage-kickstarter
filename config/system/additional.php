@@ -14,9 +14,8 @@ $configLoader = new \Helhum\ConfigLoader\ConfigurationLoader(
         new \Helhum\ConfigLoader\Processor\PlaceholderValue(),
     ]
 );
+
 $GLOBALS['TYPO3_CONF_VARS'] = array_replace_recursive(
     $GLOBALS['TYPO3_CONF_VARS'],
     $configLoader->load()
 );
-
-$GLOBALS['TYPO3_CONF_VARS']['SYS']['trustedHostsPattern'] = getenv('BACKEND_DOMAIN');

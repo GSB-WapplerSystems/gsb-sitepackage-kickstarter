@@ -13,6 +13,5 @@
 page {
   includeCSS {
     mandant = EXT:gsb_sitepackage/Resources/Public/StyleSheets/mandant.css
-
   }
 }

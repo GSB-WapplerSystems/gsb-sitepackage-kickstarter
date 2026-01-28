@@ -24,14 +24,14 @@
     }
   ],
   "require": {
-    "itzbund/gsb-minimal": "2.3.0",
-    "itzbund/gsb-public-frontend": "2.2.0"
+    "itzbund/gsb-minimal": "2.4.1",
+    "itzbund/gsb-public-frontend": "2.3.0"
   },
   "require-dev": {
-    "ergebnis/composer-normalize": "2.48.2",
+    "ergebnis/composer-normalize": "2.49.0",
     "helmich/typo3-typoscript-lint": "3.3.0",
     "phpmd/phpmd": "2.15.0",
-    "ssch/typo3-rector": "3.10.2",
+    "ssch/typo3-rector": "3.11.0",
     "typo3/coding-standards": "0.8.0",
     "typo3/testing-framework": "8.3.1"
   },

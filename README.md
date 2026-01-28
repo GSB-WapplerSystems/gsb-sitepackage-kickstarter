@@ -169,13 +169,28 @@ ddev typo3 setup --force \
 > [!WARNING] Security Note:
 > This password is only for local development. Use a strong, secure password in production.
 
-7. **Enable all extensions**
+7. **Import initial database and update schema**
+
+```bash
+ddev import-db --file=.ddev/initial-setup/mysql-db.sql --no-drop && \
+ddev typo3 database:updateschema
+```
+
+8. **Enable all extensions**
 
 ```bash
 ddev exec vendor/bin/typo3 extension:setup
 ```
 
-8. **Launch the site**
+9. **Copy placeholder image**
+
+```bash
+ddev exec mkdir -p ".build/public/fileadmin/user_upload" && \
+ddev exec chmod -R 2775 ".build/public/fileadmin" && \
+ddev exec cp Resources/Public/Images/placeholder_image.jpg ".build/public/fileadmin/user_upload/placeholder_image.jpg"
+```
+
+10. **Launch the site**
 
 ```bash
 ddev launch
@@ -183,7 +198,7 @@ ddev launch
 
 Alternatively, visit: [gsb11-tenant.ddev.site](https://gsb11-tenant.ddev.site)
 
-9. **Access the TYPO3 backend**
+11. **Access the TYPO3 backend**
 
 ```bash
 ddev launch /typo3
