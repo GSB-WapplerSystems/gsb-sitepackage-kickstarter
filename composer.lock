@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b5d061afa8abcefd1f3fe01b22d9c256",
+    "content-hash": "b20efa6afb7159d83083e0dfd724976b",
     "packages": [
         {
             "name": "b13/container",
@@ -1727,16 +1727,16 @@
         },
         {
             "name": "itzbund/gsb-minimal",
-            "version": "v2.4.1",
+            "version": "v2.4.2",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal.git",
-                "reference": "e265065daeacce1fe85652005e4d452aa4f2aa7c"
+                "reference": "dbac8cb9c9e08722404d8148076c95908df5bd0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=e265065daeacce1fe85652005e4d452aa4f2aa7c",
-                "reference": "e265065daeacce1fe85652005e4d452aa4f2aa7c",
+                "url": "https://gitlab.opencode.de/api/v4/projects/bmi%2Fgovernment-site-builder-11%2Fextensions%2Fgsb_minimal/repository/archive.zip?sha=dbac8cb9c9e08722404d8148076c95908df5bd0c",
+                "reference": "dbac8cb9c9e08722404d8148076c95908df5bd0c",
                 "shasum": ""
             },
             "require": {
@@ -1775,9 +1775,9 @@
             ],
             "description": "Metapackage of the minimal set of packages required for running Government Site Builder 11.",
             "support": {
-                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.4.1"
+                "source": "https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_minimal/-/tree/v2.4.2"
             },
-            "time": "2026-01-28T09:16:23+00:00"
+            "time": "2026-02-02T11:59:02+00:00"
         },
         {
             "name": "itzbund/gsb-public-frontend",
